@@ -59,10 +59,19 @@ TRANSFERMARKT_API = os.environ.get("TRANSFERMARKT_API", "http://localhost:8000")
 APIFOOTBALL_KEY = os.environ.get("APIFOOTBALL_KEY", "")
 APIFOOTBALL_API = "https://v3.football.api-sports.io"
 
+# ESPN — unofficial, undocumented public JSON API (no key). Can change without
+# notice, so it's best-effort only. Charlotte FC's ESPN team id is resolved at
+# runtime from the MLS teams list; ESPN_LEAGUES are the competition slugs whose
+# per-season stats we pull for each athlete.
+ESPN_SITE_API = "https://site.api.espn.com/apis/site/v2/sports/soccer"
+ESPN_WEB_API = "https://site.web.api.espn.com/apis/common/v3"
+ESPN_CORE_API = "https://sports.core.api.espn.com/v2/sports/soccer"
+ESPN_MLS = "usa.1"
+
 # Order used when collapsing bio fields from multiple sources into one value.
 # Earlier = higher trust. (Season stat rows are never collapsed — every source's
 # rows are kept and tagged so the app can compare them.)
-BIO_SOURCE_PRECEDENCE = ("transfermarkt", "wikidata", "asa", "thesportsdb", "apifootball")
+BIO_SOURCE_PRECEDENCE = ("transfermarkt", "wikidata", "asa", "thesportsdb", "espn", "apifootball")
 
 # Seasons to pull. Extend the upper bound each year (or compute from date).
 SEASONS = [str(y) for y in range(CLUB_FIRST_SEASON, 2027)]
