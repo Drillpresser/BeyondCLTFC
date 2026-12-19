@@ -37,5 +37,6 @@ optional fetch_wikidata.py
 optional fetch_thesportsdb.py
 optional fetch_apifootball.py
 optional fetch_worldfootball.py
+optional fetch_espn.py
 
 required build_players.py

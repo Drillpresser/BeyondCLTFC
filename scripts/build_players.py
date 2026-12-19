@@ -303,6 +303,27 @@ def worldfootball_season_rows(name: str, wf: dict, tenure: dict) -> list[dict]:
     return rows
 
 
+def espn_season_rows(name: str, espn: dict, tenure: dict) -> list[dict]:
+    """ESPN per-competition/season rows (all leagues incl. MLS, for cross-checks)."""
+    rows = []
+    for r in (espn.get(name, {}) or {}).get("seasons", []) or []:
+        year = r.get("season")
+        if year is None:
+            continue
+        rows.append(
+            {
+                "season": year,
+                "season_label": r.get("season_label"),
+                "team": r.get("team"),
+                "league": r.get("league"),
+                "source": "espn",
+                "phase": config.phase_for(year, tenure["start"], tenure["end"]),
+                "espn": {k: r.get(k) for k in ("apps", "starts", "goals", "assists", "minutes")},
+            }
+        )
+    return rows
+
+
 def merge_bios(per_source: dict[str, dict]) -> dict:
     """Collapse per-source bios into one, highest-trust-source-first per field."""
     merged: dict = {}
@@ -361,6 +382,7 @@ def main() -> None:
     worldfootball = load_map("worldfootball.json")
     wikidata = load_map("wikidata.json")
     thesportsdb = load_map("thesportsdb.json")
+    espn = load_map("espn.json")
 
     # (player_id, season, team_id) -> merged season row
     merged: dict[tuple, dict] = {}
@@ -413,6 +435,7 @@ def main() -> None:
         seasons.extend(tm_season_rows(name, transfermarkt, tenure))
         seasons.extend(apifootball_season_rows(name, apifootball, tenure))
         seasons.extend(worldfootball_season_rows(name, worldfootball, tenure))
+        seasons.extend(espn_season_rows(name, espn, tenure))
 
         # Aggregate bio from every source (precedence in config); keep the raw
         # per-source bios alongside so mismatches can be inspected.
@@ -422,6 +445,7 @@ def main() -> None:
             "wikidata": (wikidata.get(name, {}) or {}).get("bio", {}),
             "thesportsdb": (thesportsdb.get(name, {}) or {}).get("bio", {}),
             "worldfootball": (worldfootball.get(name, {}) or {}).get("bio", {}),
+            "espn": (espn.get(name, {}) or {}).get("bio", {}),
         }
         bio_sources = {k: v for k, v in bio_sources.items() if v}
 
@@ -456,7 +480,7 @@ def main() -> None:
         "club": config.CLUB_NAME,
         "sources": [
             "asa", "wikipedia", "fbref", "transfermarkt",
-            "apifootball", "worldfootball", "wikidata", "thesportsdb",
+            "apifootball", "worldfootball", "wikidata", "thesportsdb", "espn",
         ],
         "player_count": len(players),
         "players": players,

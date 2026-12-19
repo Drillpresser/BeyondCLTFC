@@ -21,6 +21,7 @@ scheduled commit is a snapshot, so **git history is the time series** — no dat
 | [TheSportsDB](https://www.thesportsdb.com) | Bio, photos, former teams, honours | Free JSON API |
 | [API-FOOTBALL](https://www.api-football.com) | Sanctioned MLS/Liga MX/Europe per-season backstop | REST API (free key, 100 req/day) |
 | [worldfootballR](https://github.com/JaseZiv/worldfootballR) | Independent FBref + Transfermarkt cross-read (R) | R package via `Rscript` |
+| [ESPN](https://www.espn.com/soccer/) | Per-competition season stats (apps, starts, minutes, goals, assists, cards, GK) + bio/headshot | Unofficial public JSON API (no key) |
 | [FBref](https://fbref.com) | Extra career context (apps, goals, minutes), best-effort | Scraped player pages (`curl_cffi`) |
 
 > **Aggregation, on purpose.** This project deliberately pulls the *same* facts
@@ -57,6 +58,12 @@ fill gaps for academy/fringe players. Every source except ASA/Wikipedia/build is
 >   for photos/bio/former-teams.
 > - **worldfootballR** (R) is an independent read of FBref + Transfermarkt for corroboration;
 >   skipped unless `Rscript` + the package are installed.
+> - **ESPN** has no official API; `fetch_espn.py` uses the undocumented JSON endpoints
+>   behind espn.com (`site.api`, `site.web.api`, `sports.core.api.espn.com`), which can
+>   change without notice. IDs come from Charlotte FC's ESPN rosters (search fallback only
+>   on an exact birth-date match). Coverage is strong for MLS/USL/major European leagues and
+>   cups, shallow for academy years. ESPN sometimes **merges namesakes under one id** (e.g.
+>   two Ashley Westwoods) — rows before age 15 are dropped; any other overlap stays visible.
 > - **FBref** sits behind Cloudflare and is frequently **403-blocked** from datacenter IPs
 >   even with `curl_cffi`. With xG removed it's demoted to a best-effort cross-check.
 
@@ -72,6 +79,7 @@ scripts/                 Python fetch + build pipeline
   fetch_wikidata.py      Wikidata SPARQL-> data/raw/wikidata.json (bio + club timelines)
   fetch_thesportsdb.py   TheSportsDB    -> data/raw/thesportsdb.json (bio, former teams)
   fetch_apifootball.py   API-FOOTBALL   -> data/raw/apifootball.json (needs APIFOOTBALL_KEY)
+  fetch_espn.py          ESPN           -> data/raw/espn.json (unofficial API, no key)
   fetch_worldfootball.py → fetch_worldfootball.R -> data/raw/worldfootball.json (needs R)
   fetch_fbref.py         FBref          -> data/raw/fbref_careers.json (best-effort)
   build_players.py       merge raw      -> data/players.json (site consumes this)
@@ -104,6 +112,7 @@ python fetch_transfermarkt.py            # uses TRANSFERMARKT_API (default local
 
 # Optional cross-checks (skip cleanly if unavailable):
 APIFOOTBALL_KEY=xxx python fetch_apifootball.py   # sanctioned API; free key, 100 req/day
+python fetch_espn.py                     # unofficial ESPN API; no key
 python fetch_worldfootball.py            # needs R + install.packages(c("worldfootballR","jsonlite"))
 python fetch_fbref.py                    # best-effort; may be Cloudflare-blocked
 
@@ -122,6 +131,14 @@ API-FOOTBALL in CI; leave it unset to skip that source.
 
 In production the `deploy-site.yml` workflow copies `data/` into the build, so the
 site fetches `./data/players.json` in both dev and prod.
+
+## Ad-hoc lookups via MCP (ESPN)
+
+`.mcp.json` registers the [Pipeworx ESPN MCP server](https://glama.ai/mcp/servers/pipeworx-io/mcp-espn)
+(`https://gateway.pipeworx.io/espn/mcp`), so Claude Code opened in this repo can query ESPN
+live — scores, rosters, athlete lookups — without running the pipeline. It's keyless
+(anonymous use is rate-limited, ~50 calls/day) and is for exploration only: the
+committed data still comes exclusively from `fetch_espn.py`.
 
 ## Editing player records (the wizard)
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "espn": {
+      "type": "http",
+      "url": "https://gateway.pipeworx.io/espn/mcp"
+    }
+  }
+}
