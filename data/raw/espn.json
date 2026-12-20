@@ -9,6 +9,32 @@
       "weight": "172 lbs"
     },
     "id": "287360",
+    "profile": {
+      "age": 24,
+      "citizenship": "USA",
+      "dateOfBirth": "2002-09-27T07:00Z",
+      "defaultLeague": {
+        "id": "19915",
+        "name": "USL League One",
+        "slug": "usa.usl.l1"
+      },
+      "defaultTeam": {
+        "abbreviation": "POR",
+        "displayName": "Portland Hearts of Pine",
+        "id": "22528"
+      },
+      "firstName": "Adam",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/287360.png",
+      "height": 71.0,
+      "id": "287360",
+      "lastName": "Armour",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 172.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -148,6 +174,32 @@
       "weight": "163 lbs"
     },
     "id": "312130",
+    "profile": {
+      "age": 25,
+      "citizenship": "France",
+      "dateOfBirth": "2001-10-29T08:00Z",
+      "defaultLeague": {
+        "id": "3914",
+        "name": "English League Championship",
+        "slug": "eng.2"
+      },
+      "defaultTeam": {
+        "abbreviation": "MID",
+        "displayName": "Middlesbrough",
+        "id": "369"
+      },
+      "firstName": "Adilson",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/312130.png",
+      "height": 73.0,
+      "id": "312130",
+      "lastName": "Malanda",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 163.0
+    },
     "seasons": [
       {
         "apps": 32,
@@ -511,6 +563,32 @@
   "Alan Steven Franco": {
     "bio": {},
     "id": "262111",
+    "profile": {
+      "age": 28,
+      "citizenship": "Ecuador",
+      "dateOfBirth": "1998-08-21T07:00Z",
+      "defaultLeague": {
+        "id": "630",
+        "name": "Brazilian Serie A",
+        "slug": "bra.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CAM",
+        "displayName": "Atlético-MG",
+        "id": "7632"
+      },
+      "firstName": "Alan",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/262111.png",
+      "height": 69.0,
+      "id": "262111",
+      "lastName": "Franco",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 168.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -1384,6 +1462,32 @@
       "weight": "148 lbs"
     },
     "id": "193281",
+    "profile": {
+      "age": 29,
+      "citizenship": "France",
+      "dateOfBirth": "1997-03-12T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Allan",
+      "headshot": null,
+      "height": 68.0,
+      "id": "193281",
+      "lastName": "Saint-Maximin",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 148.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -2237,6 +2341,32 @@
       "weight": "150 lbs"
     },
     "id": "230239",
+    "profile": {
+      "age": 29,
+      "citizenship": "Brazil",
+      "dateOfBirth": "1997-06-11T07:00Z",
+      "defaultLeague": {
+        "id": "20221",
+        "name": "UEFA Conference League Qualifying",
+        "slug": "uefa.europa.conf_qual"
+      },
+      "defaultTeam": {
+        "abbreviation": "ARD",
+        "displayName": "Arda",
+        "id": "21003"
+      },
+      "firstName": "Andre",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/230239.png",
+      "height": 69.0,
+      "id": "230239",
+      "lastName": "Shinyashiki",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 150.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -2502,6 +2632,32 @@
       "weight": "172 lbs"
     },
     "id": "319014",
+    "profile": {
+      "age": 26,
+      "citizenship": "USA",
+      "dateOfBirth": "2000-08-02T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Andrew",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/319014.png",
+      "height": 73.0,
+      "id": "319014",
+      "lastName": "Privett",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 172.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -2851,6 +3007,32 @@
       "weight": "181 lbs"
     },
     "id": "240101",
+    "profile": {
+      "age": 29,
+      "citizenship": "England",
+      "dateOfBirth": "1997-02-08T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Anton",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/240101.png",
+      "height": 74.0,
+      "id": "240101",
+      "lastName": "Walkes",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 181.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -3282,6 +3464,32 @@
       "position": "Forward"
     },
     "id": "314343",
+    "profile": {
+      "age": 22,
+      "citizenship": "Australia",
+      "dateOfBirth": "2004-11-07T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Archie",
+      "headshot": null,
+      "height": 72.0,
+      "id": "314343",
+      "lastName": "Goodwin",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 7,
@@ -3502,6 +3710,32 @@
       "position": "Midfielder"
     },
     "id": "381698",
+    "profile": {
+      "age": 20,
+      "citizenship": "USA",
+      "dateOfBirth": "2006-04-03T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Aron",
+      "headshot": null,
+      "height": null,
+      "id": "381698",
+      "lastName": "John",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 1,
@@ -3578,6 +3812,32 @@
       "weight": "174 lbs"
     },
     "id": "7567",
+    "profile": {
+      "age": 36,
+      "citizenship": "England",
+      "dateOfBirth": "1990-04-01T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Ashley",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/7567.png",
+      "height": 69.0,
+      "id": "7567",
+      "lastName": "Westwood",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 174.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -5122,6 +5382,32 @@
       "position": "Midfielder"
     },
     "id": "372070",
+    "profile": {
+      "age": 20,
+      "citizenship": "Mali",
+      "dateOfBirth": "2006-01-08T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Baye",
+      "headshot": null,
+      "height": 72.0,
+      "id": "372070",
+      "lastName": "Coulibaly",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 7,
@@ -5218,6 +5504,32 @@
       "position": "Midfielder"
     },
     "id": "288060",
+    "profile": {
+      "age": 25,
+      "citizenship": "USA",
+      "dateOfBirth": "2001-03-07T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "PHI",
+        "displayName": "Philadelphia Union",
+        "id": "10739"
+      },
+      "firstName": "Ben",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/288060.png",
+      "height": 72.0,
+      "id": "288060",
+      "lastName": "Bender",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 28,
@@ -5504,6 +5816,32 @@
       "weight": "172 lbs"
     },
     "id": "159461",
+    "profile": {
+      "age": 31,
+      "citizenship": "New Zealand",
+      "dateOfBirth": "1995-03-27T08:00Z",
+      "defaultLeague": {
+        "id": "3906",
+        "name": "Australian A-League Men",
+        "slug": "aus.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "WEL",
+        "displayName": "Wellington Phoenix",
+        "id": "8352"
+      },
+      "firstName": "Bill",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/159461.png",
+      "height": 70.0,
+      "id": "159461",
+      "lastName": "Tuiloma",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 172.0
+    },
     "seasons": [
       {
         "apps": 4,
@@ -6273,6 +6611,32 @@
       "weight": "183 lbs"
     },
     "id": "356108",
+    "profile": {
+      "age": 24,
+      "citizenship": "Canada",
+      "dateOfBirth": "2002-02-09T08:00Z",
+      "defaultLeague": {
+        "id": "4002",
+        "name": "USL Championship",
+        "slug": "usa.usl.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "OCSC",
+        "displayName": "Orange County SC",
+        "id": "18455"
+      },
+      "firstName": "Brandon",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/356108.png",
+      "height": 72.0,
+      "id": "356108",
+      "lastName": "Cambridge",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 183.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -6538,6 +6902,32 @@
       "weight": "152 lbs"
     },
     "id": "246371",
+    "profile": {
+      "age": 31,
+      "citizenship": "USA",
+      "dateOfBirth": "1995-06-20T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Brandt",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/246371.png",
+      "height": 69.0,
+      "id": "246371",
+      "lastName": "Bronico",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 152.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -7096,6 +7486,32 @@
       "weight": "157 lbs"
     },
     "id": "195532",
+    "profile": {
+      "age": 35,
+      "citizenship": "Belgium",
+      "dateOfBirth": "1991-05-29T07:00Z",
+      "defaultLeague": {
+        "id": "3901",
+        "name": "Belgian Pro League",
+        "slug": "bel.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "KVK",
+        "displayName": "KV Kortrijk",
+        "id": "5786"
+      },
+      "firstName": "Brecht",
+      "headshot": null,
+      "height": 68.0,
+      "id": "195532",
+      "lastName": "Dejaegere",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 157.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -7655,6 +8071,32 @@
       "weight": "194 lbs"
     },
     "id": "37323",
+    "profile": {
+      "age": 40,
+      "citizenship": "Austria",
+      "dateOfBirth": "1986-04-07T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Christian",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/37323.png",
+      "height": 74.0,
+      "id": "37323",
+      "lastName": "Fuchs",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 194.0
+    },
     "seasons": [
       {
         "apps": 31,
@@ -8900,6 +9342,32 @@
   "Christian Makoun": {
     "bio": {},
     "id": "241486",
+    "profile": {
+      "age": 26,
+      "citizenship": "Venezuela",
+      "dateOfBirth": "2000-03-05T08:00Z",
+      "defaultLeague": {
+        "id": "776",
+        "name": "UEFA Europa League",
+        "slug": "uefa.europa"
+      },
+      "defaultTeam": {
+        "abbreviation": "LEV",
+        "displayName": "Levski Sofia",
+        "id": "490"
+      },
+      "firstName": "Christian",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/241486.png",
+      "height": 73.0,
+      "id": "241486",
+      "lastName": "Makoun",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 163.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -9326,6 +9794,32 @@
   "Christian Ortíz": {
     "bio": {},
     "id": "95831",
+    "profile": {
+      "age": 34,
+      "citizenship": "Argentina",
+      "dateOfBirth": "1992-08-20T07:00Z",
+      "defaultLeague": {
+        "id": "8207",
+        "name": "Brazilian Campeonato Paulista",
+        "slug": "bra.camp.paulista"
+      },
+      "defaultTeam": {
+        "abbreviation": "NOV",
+        "displayName": "Novorizontino",
+        "id": "18127"
+      },
+      "firstName": "Christian",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/95831.png",
+      "height": 67.0,
+      "id": "95831",
+      "lastName": "Ortíz",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 152.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -10011,6 +10505,32 @@
       "weight": "163 lbs"
     },
     "id": "291746",
+    "profile": {
+      "age": 24,
+      "citizenship": "USA",
+      "dateOfBirth": "2002-01-06T08:00Z",
+      "defaultLeague": {
+        "id": "4002",
+        "name": "USL Championship",
+        "slug": "usa.usl.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "OCSC",
+        "displayName": "Orange County SC",
+        "id": "18455"
+      },
+      "firstName": "Christopher",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/291746.png",
+      "height": 69.0,
+      "id": "291746",
+      "lastName": "Hegardt",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 163.0
+    },
     "seasons": [
       {
         "apps": 6,
@@ -10380,6 +10900,32 @@
       "weight": "183 lbs"
     },
     "id": "351302",
+    "profile": {
+      "age": 31,
+      "citizenship": "Mexico",
+      "dateOfBirth": "1995-02-22T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "MTL",
+        "displayName": "CF Montréal",
+        "id": "9720"
+      },
+      "firstName": "Daniel",
+      "headshot": null,
+      "height": 73.0,
+      "id": "351302",
+      "lastName": "Ríos",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 183.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -10792,6 +11338,32 @@
       "weight": "183 lbs"
     },
     "id": "6746",
+    "profile": {
+      "age": 37,
+      "citizenship": "USA",
+      "dateOfBirth": "1989-10-19T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "David",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/6746.png",
+      "height": 74.0,
+      "id": "6746",
+      "lastName": "Bingham",
+      "position": {
+        "abbreviation": "G",
+        "id": "1",
+        "name": "Goalkeeper"
+      },
+      "weight": 183.0
+    },
     "seasons": [
       {
         "apps": 36,
@@ -11560,6 +12132,32 @@
       "weight": "161 lbs"
     },
     "id": "271242",
+    "profile": {
+      "age": 28,
+      "citizenship": "Austria",
+      "dateOfBirth": "1998-09-29T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "David",
+      "headshot": null,
+      "height": 73.0,
+      "id": "271242",
+      "lastName": "Schnegg",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 161.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -11993,6 +12591,32 @@
       "weight": "174 lbs"
     },
     "id": "240232",
+    "profile": {
+      "age": 29,
+      "citizenship": "USA",
+      "dateOfBirth": "1997-03-03T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLB",
+        "displayName": "Columbus Crew",
+        "id": "183"
+      },
+      "firstName": "Derrick",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/240232.png",
+      "height": 76.0,
+      "id": "240232",
+      "lastName": "Jones",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 174.0
+    },
     "seasons": [
       {
         "apps": 4,
@@ -12446,6 +13070,32 @@
       "weight": "163 lbs"
     },
     "id": "282755",
+    "profile": {
+      "age": 28,
+      "citizenship": "France",
+      "dateOfBirth": "1998-02-11T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Djibril",
+      "headshot": null,
+      "height": 77.0,
+      "id": "282755",
+      "lastName": "Diani",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 163.0
+    },
     "seasons": [
       {
         "apps": 21,
@@ -12816,6 +13466,32 @@
       "weight": "161 lbs"
     },
     "id": "241544",
+    "profile": {
+      "age": 30,
+      "citizenship": "Argentina",
+      "dateOfBirth": "1996-01-16T08:00Z",
+      "defaultLeague": {
+        "id": "745",
+        "name": "Argentine Liga Profesional de Fútbol",
+        "slug": "arg.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "ROS",
+        "displayName": "Rosario Central",
+        "id": "17"
+      },
+      "firstName": "Enzo",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/241544.png",
+      "height": 70.0,
+      "id": "241544",
+      "lastName": "Copetti",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 161.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -13417,6 +14093,32 @@
       "weight": "170 lbs"
     },
     "id": "231057",
+    "profile": {
+      "age": 29,
+      "citizenship": "USA",
+      "dateOfBirth": "1997-06-11T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Eryk",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/231057.png",
+      "height": 69.0,
+      "id": "231057",
+      "lastName": "Williamson",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 170.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -13892,6 +14594,32 @@
       "weight": "163 lbs"
     },
     "id": "255097",
+    "profile": {
+      "age": 27,
+      "citizenship": "USA",
+      "dateOfBirth": "1999-11-10T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "PHI",
+        "displayName": "Philadelphia Union",
+        "id": "10739"
+      },
+      "firstName": "George",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/255097.png",
+      "height": 73.0,
+      "id": "255097",
+      "lastName": "Marks",
+      "position": {
+        "abbreviation": "G",
+        "id": "1",
+        "name": "Goalkeeper"
+      },
+      "weight": 163.0
+    },
     "seasons": [
       {
         "apps": 12,
@@ -14031,6 +14759,32 @@
       "weight": "185 lbs"
     },
     "id": "254142",
+    "profile": {
+      "age": 30,
+      "citizenship": "Uruguay",
+      "dateOfBirth": "1996-08-02T07:00Z",
+      "defaultLeague": {
+        "id": "745",
+        "name": "Argentine Liga Profesional de Fútbol",
+        "slug": "arg.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "SLO",
+        "displayName": "San Lorenzo",
+        "id": "18"
+      },
+      "firstName": "Guzmán",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/254142.png",
+      "height": 74.0,
+      "id": "254142",
+      "lastName": "Corujo",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 185.0
+    },
     "seasons": [
       {
         "apps": 9,
@@ -14296,6 +15050,32 @@
       "weight": "181 lbs"
     },
     "id": "316138",
+    "profile": {
+      "age": 24,
+      "citizenship": "Senegal",
+      "dateOfBirth": "2002-06-06T07:00Z",
+      "defaultLeague": {
+        "id": "4002",
+        "name": "USL Championship",
+        "slug": "usa.usl.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "BRM",
+        "displayName": "Birmingham Legion FC",
+        "id": "19405"
+      },
+      "firstName": "Hamady",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/316138.png",
+      "height": 69.0,
+      "id": "316138",
+      "lastName": "Diop",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 181.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -14582,6 +15362,32 @@
       "weight": "148 lbs"
     },
     "id": "113752",
+    "profile": {
+      "age": 40,
+      "citizenship": "Ghana",
+      "dateOfBirth": "1986-07-24T07:00Z",
+      "defaultLeague": {
+        "id": "5337",
+        "name": "U.S. Open Cup",
+        "slug": "usa.open"
+      },
+      "defaultTeam": {
+        "abbreviation": "MIC",
+        "displayName": "Michigan Stars",
+        "id": "20688"
+      },
+      "firstName": "Harrison",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/113752.png",
+      "height": 67.0,
+      "id": "113752",
+      "lastName": "Afful",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 148.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -15224,6 +16030,32 @@
       "weight": "157 lbs"
     },
     "id": "172833",
+    "profile": {
+      "age": 31,
+      "citizenship": "England",
+      "dateOfBirth": "1995-08-19T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Harry",
+      "headshot": null,
+      "height": 72.0,
+      "id": "172833",
+      "lastName": "Toffolo",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 157.0
+    },
     "seasons": [
       {
         "apps": 29,
@@ -16014,6 +16846,32 @@
       "weight": "183 lbs"
     },
     "id": "294222",
+    "profile": {
+      "age": 28,
+      "citizenship": "USA",
+      "dateOfBirth": "1998-06-25T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Henry",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/294222.png",
+      "height": 76.0,
+      "id": "294222",
+      "lastName": "Kessler",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 183.0
+    },
     "seasons": [
       {
         "apps": 5,
@@ -16424,6 +17282,32 @@
       "position": "Forward"
     },
     "id": "340698",
+    "profile": {
+      "age": 22,
+      "citizenship": "Israel",
+      "dateOfBirth": "2004-08-09T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Idan",
+      "headshot": null,
+      "height": 72.0,
+      "id": "340698",
+      "lastName": "Toklomati",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 2,
@@ -16772,6 +17656,32 @@
       "weight": "161 lbs"
     },
     "id": "331314",
+    "profile": {
+      "age": 25,
+      "citizenship": "Portugal",
+      "dateOfBirth": "2001-03-08T08:00Z",
+      "defaultLeague": {
+        "id": "19834",
+        "name": "Club Friendly",
+        "slug": "club.friendly"
+      },
+      "defaultTeam": {
+        "abbreviation": "VAR",
+        "displayName": "NK Varazdin",
+        "id": "133685"
+      },
+      "firstName": "Iuri",
+      "headshot": null,
+      "height": 75.0,
+      "id": "331314",
+      "lastName": "Tavares",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 161.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -16952,6 +17862,32 @@
       "weight": "181 lbs"
     },
     "id": "360934",
+    "profile": {
+      "age": 21,
+      "citizenship": "USA",
+      "dateOfBirth": "2005-03-11T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Jack",
+      "headshot": null,
+      "height": 73.0,
+      "id": "360934",
+      "lastName": "Neeley",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 181.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -17091,6 +18027,32 @@
       "weight": "152 lbs"
     },
     "id": "302060",
+    "profile": {
+      "age": 22,
+      "citizenship": "Canada",
+      "dateOfBirth": "2004-06-16T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "RBNY",
+        "displayName": "Red Bull New York",
+        "id": "190"
+      },
+      "firstName": "Jahkeele",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/302060.png",
+      "height": 67.0,
+      "id": "302060",
+      "lastName": "Marshall-Rutty",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 152.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -17460,6 +18422,32 @@
       "weight": "146 lbs"
     },
     "id": "8507",
+    "profile": {
+      "age": 35,
+      "citizenship": "England",
+      "dateOfBirth": "1991-12-20T08:00Z",
+      "defaultLeague": {
+        "id": "3917",
+        "name": "English National League",
+        "slug": "eng.5"
+      },
+      "defaultTeam": {
+        "abbreviation": "RCH",
+        "displayName": "Rochdale",
+        "id": "303"
+      },
+      "firstName": "Jamie",
+      "headshot": null,
+      "height": 69.0,
+      "id": "8507",
+      "lastName": "Paterson",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 146.0
+    },
     "seasons": [
       {
         "apps": 14,
@@ -18480,6 +19468,32 @@
       "position": "Defender"
     },
     "id": "288478",
+    "profile": {
+      "age": 27,
+      "citizenship": "Poland",
+      "dateOfBirth": "1999-03-20T08:00Z",
+      "defaultLeague": {
+        "id": "3955",
+        "name": "Greek Super League",
+        "slug": "gre.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "PAS",
+        "displayName": "Pas Giannina",
+        "id": "6848"
+      },
+      "firstName": "Jan",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/288478.png",
+      "height": 73.0,
+      "id": "288478",
+      "lastName": "Sobocinski",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 4,
@@ -18640,6 +19654,32 @@
       "weight": "170 lbs"
     },
     "id": "252825",
+    "profile": {
+      "age": 26,
+      "citizenship": "USA",
+      "dateOfBirth": "2000-03-27T08:00Z",
+      "defaultLeague": {
+        "id": "4002",
+        "name": "USL Championship",
+        "slug": "usa.usl.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "OCSC",
+        "displayName": "Orange County SC",
+        "id": "18455"
+      },
+      "firstName": "Jaylin",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/252825.png",
+      "height": 70.0,
+      "id": "252825",
+      "lastName": "Lindsey",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 170.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -19135,6 +20175,32 @@
       "weight": "150 lbs"
     },
     "id": "172923",
+    "profile": {
+      "age": 32,
+      "citizenship": "Finland",
+      "dateOfBirth": "1994-07-13T07:00Z",
+      "defaultLeague": {
+        "id": "3955",
+        "name": "Greek Super League",
+        "slug": "gre.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "ATRO",
+        "displayName": "Atromitos",
+        "id": "6790"
+      },
+      "firstName": "Jere",
+      "headshot": null,
+      "height": 70.0,
+      "id": "172923",
+      "lastName": "Uronen",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 150.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -20051,6 +21117,32 @@
       "weight": "157 lbs"
     },
     "id": "270829",
+    "profile": {
+      "age": 27,
+      "citizenship": "Ecuador",
+      "dateOfBirth": "1999-08-05T07:00Z",
+      "defaultLeague": {
+        "id": "660",
+        "name": "LigaPro Ecuador",
+        "slug": "ecu.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "IDV",
+        "displayName": "Independiente del Valle",
+        "id": "17086"
+      },
+      "firstName": "Jordy",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/270829.png",
+      "height": 66.0,
+      "id": "270829",
+      "lastName": "Alcívar",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 157.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -20547,6 +21639,32 @@
       "weight": "130 lbs"
     },
     "id": "163238",
+    "profile": {
+      "age": 33,
+      "citizenship": "Costa Rica",
+      "dateOfBirth": "1993-01-15T08:00Z",
+      "defaultLeague": {
+        "id": "4005",
+        "name": "Costa Rican Primera Division",
+        "slug": "crc.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "SAP",
+        "displayName": "Saprissa",
+        "id": "858"
+      },
+      "firstName": "Joseph",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/163238.png",
+      "height": 67.0,
+      "id": "163238",
+      "lastName": "Mora",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 130.0
+    },
     "seasons": [
       {
         "apps": 4,
@@ -21126,6 +22244,32 @@
       "weight": "161 lbs"
     },
     "id": "318153",
+    "profile": {
+      "age": 23,
+      "citizenship": "Brazil",
+      "dateOfBirth": "2003-03-14T08:00Z",
+      "defaultLeague": {
+        "id": "5337",
+        "name": "U.S. Open Cup",
+        "slug": "usa.open"
+      },
+      "defaultTeam": {
+        "abbreviation": "CRWN",
+        "displayName": "Crown Legacy FC",
+        "id": "22234"
+      },
+      "firstName": "Joao Pedro",
+      "headshot": null,
+      "height": 72.0,
+      "id": "318153",
+      "lastName": "Reginaldo",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 161.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -21223,6 +22367,32 @@
       "weight": "163 lbs"
     },
     "id": "156215",
+    "profile": {
+      "age": 38,
+      "citizenship": "Iraq",
+      "dateOfBirth": "1988-12-04T08:00Z",
+      "defaultLeague": {
+        "id": "5337",
+        "name": "U.S. Open Cup",
+        "slug": "usa.open"
+      },
+      "defaultTeam": {
+        "abbreviation": "DES",
+        "displayName": "Des Moines Menace",
+        "id": "18264"
+      },
+      "firstName": "Justin",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/156215.png",
+      "height": 73.0,
+      "id": "156215",
+      "lastName": "Meram",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 163.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -22013,6 +23183,32 @@
       "weight": "159 lbs"
     },
     "id": "203304",
+    "profile": {
+      "age": 37,
+      "citizenship": "Brazil",
+      "dateOfBirth": "1989-03-10T08:00Z",
+      "defaultLeague": {
+        "id": "11088",
+        "name": "Brazilian Serie C",
+        "slug": "bra.3"
+      },
+      "defaultTeam": {
+        "abbreviation": "BER",
+        "displayName": "São Bernardo",
+        "id": "11268"
+      },
+      "firstName": "Júnior Urso",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/203304.png",
+      "height": 71.0,
+      "id": "203304",
+      "lastName": null,
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 159.0
+    },
     "seasons": [
       {
         "apps": 23,
@@ -22614,6 +23810,32 @@
       "weight": "152 lbs"
     },
     "id": "235672",
+    "profile": {
+      "age": 28,
+      "citizenship": "Poland",
+      "dateOfBirth": "1998-04-22T07:00Z",
+      "defaultLeague": {
+        "id": "776",
+        "name": "UEFA Europa League",
+        "slug": "uefa.europa"
+      },
+      "defaultTeam": {
+        "abbreviation": "JAG",
+        "displayName": "Jagiellonia Bialystok",
+        "id": "11505"
+      },
+      "firstName": "Kamil",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/235672.png",
+      "height": 69.0,
+      "id": "235672",
+      "lastName": "Jozwiak",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 152.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -23047,6 +24269,32 @@
       "weight": "170 lbs"
     },
     "id": "220851",
+    "profile": {
+      "age": 29,
+      "citizenship": "Poland",
+      "dateOfBirth": "1997-01-23T08:00Z",
+      "defaultLeague": {
+        "id": "19834",
+        "name": "Club Friendly",
+        "slug": "club.friendly"
+      },
+      "defaultTeam": {
+        "abbreviation": "LODZ",
+        "displayName": "Widzew Lodz",
+        "id": "133374"
+      },
+      "firstName": "Karol",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/220851.png",
+      "height": 72.0,
+      "id": "220851",
+      "lastName": "Swiderski",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 170.0
+    },
     "seasons": [
       {
         "apps": 11,
@@ -23900,6 +25148,32 @@
       "weight": "152 lbs"
     },
     "id": "340596",
+    "profile": {
+      "age": 24,
+      "citizenship": "Colombia",
+      "dateOfBirth": "2002-01-02T08:00Z",
+      "defaultLeague": {
+        "id": "630",
+        "name": "Brazilian Serie A",
+        "slug": "bra.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CAP",
+        "displayName": "Athletico Paranaense",
+        "id": "3458"
+      },
+      "firstName": "Kerwin",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/340596.png",
+      "height": 71.0,
+      "id": "340596",
+      "lastName": "Vargas",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 152.0
+    },
     "seasons": [
       {
         "apps": 12,
@@ -24248,6 +25522,32 @@
       "weight": "170 lbs"
     },
     "id": "336523",
+    "profile": {
+      "age": 27,
+      "citizenship": "USA",
+      "dateOfBirth": "1999-09-21T07:00Z",
+      "defaultLeague": {
+        "id": "4002",
+        "name": "USL Championship",
+        "slug": "usa.usl.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "OCSC",
+        "displayName": "Orange County SC",
+        "id": "18455"
+      },
+      "firstName": "Koa",
+      "headshot": null,
+      "height": 70.0,
+      "id": "336523",
+      "lastName": "Santos",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 170.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -24470,6 +25770,32 @@
       "position": "Goalkeeper"
     },
     "id": "221408",
+    "profile": {
+      "age": 34,
+      "citizenship": "Croatia",
+      "dateOfBirth": "1992-07-24T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Kristijan",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/221408.png",
+      "height": 74.0,
+      "id": "221408",
+      "lastName": "Kahlina",
+      "position": {
+        "abbreviation": "G",
+        "id": "1",
+        "name": "Goalkeeper"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 8,
@@ -24797,6 +26123,32 @@
       "weight": "150 lbs"
     },
     "id": "312976",
+    "profile": {
+      "age": 25,
+      "citizenship": "Israel",
+      "dateOfBirth": "2001-10-03T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Liel",
+      "headshot": null,
+      "height": 68.0,
+      "id": "312976",
+      "lastName": "Abada",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 150.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -25503,6 +26855,32 @@
       "weight": "139 lbs"
     },
     "id": "225609",
+    "profile": {
+      "age": 28,
+      "citizenship": "USA",
+      "dateOfBirth": "1998-05-23T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Luca",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/225609.png",
+      "height": 70.0,
+      "id": "225609",
+      "lastName": "de la Torre",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 139.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -26356,6 +27734,32 @@
       "weight": "159 lbs"
     },
     "id": "225606",
+    "profile": {
+      "age": 28,
+      "citizenship": "USA",
+      "dateOfBirth": "1998-03-02T08:00Z",
+      "defaultLeague": {
+        "id": "4002",
+        "name": "USL Championship",
+        "slug": "usa.usl.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "LVL",
+        "displayName": "Las Vegas Lights FC",
+        "id": "18987"
+      },
+      "firstName": "McKinze",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/225606.png",
+      "height": 72.0,
+      "id": "225606",
+      "lastName": "Gaines",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 159.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -26681,6 +28085,32 @@
       "position": "Defender"
     },
     "id": "419242",
+    "profile": {
+      "age": 21,
+      "citizenship": "Ghana",
+      "dateOfBirth": "2004-12-21T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Morrison",
+      "headshot": null,
+      "height": null,
+      "id": "419242",
+      "lastName": "Agyemang",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 1,
@@ -26778,6 +28208,32 @@
       "weight": "183 lbs"
     },
     "id": "156506",
+    "profile": {
+      "age": 34,
+      "citizenship": "England",
+      "dateOfBirth": "1992-06-05T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Nathan",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/156506.png",
+      "height": 71.0,
+      "id": "156506",
+      "lastName": "Byrne",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 183.0
+    },
     "seasons": [
       {
         "apps": 11,
@@ -27794,6 +29250,32 @@
       "position": "Forward"
     },
     "id": "348643",
+    "profile": {
+      "age": null,
+      "citizenship": null,
+      "dateOfBirth": null,
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Nathan",
+      "headshot": null,
+      "height": null,
+      "id": "348643",
+      "lastName": "Richmond",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 2,
@@ -27891,6 +29373,32 @@
       "weight": "159 lbs"
     },
     "id": "286759",
+    "profile": {
+      "age": 25,
+      "citizenship": "USA",
+      "dateOfBirth": "2001-06-22T07:00Z",
+      "defaultLeague": {
+        "id": "4002",
+        "name": "USL Championship",
+        "slug": "usa.usl.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "RHI",
+        "displayName": "Rhode Island FC",
+        "id": "22164"
+      },
+      "firstName": "Nicholas",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/286759.png",
+      "height": 71.0,
+      "id": "286759",
+      "lastName": "Scardina",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 159.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -28092,6 +29600,32 @@
       "weight": "172 lbs"
     },
     "id": "322064",
+    "profile": {
+      "age": 23,
+      "citizenship": "Serbia",
+      "dateOfBirth": "2003-02-23T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "SEA",
+        "displayName": "Seattle Sounders FC",
+        "id": "9726"
+      },
+      "firstName": "Nikola",
+      "headshot": null,
+      "height": 71.0,
+      "id": "322064",
+      "lastName": "Petkovic",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 172.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -28335,6 +29869,32 @@
       "position": "Forward"
     },
     "id": "355456",
+    "profile": {
+      "age": 18,
+      "citizenship": "USA",
+      "dateOfBirth": "2008-02-22T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Nimfasha",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/355456.png",
+      "height": 68.0,
+      "id": "355456",
+      "lastName": "Berchimas",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 4,
@@ -28432,6 +29992,32 @@
       "weight": "161 lbs"
     },
     "id": "275984",
+    "profile": {
+      "age": 27,
+      "citizenship": "Portugal",
+      "dateOfBirth": "1999-03-02T08:00Z",
+      "defaultLeague": {
+        "id": "3937",
+        "name": "South African Premiership",
+        "slug": "rsa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "MSU",
+        "displayName": "Mamelodi Sundowns",
+        "id": "7084"
+      },
+      "firstName": "Nuno",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/275984.png",
+      "height": 70.0,
+      "id": "275984",
+      "lastName": "Santos",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 161.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -28823,6 +30409,32 @@
       "weight": "174 lbs"
     },
     "id": "286424",
+    "profile": {
+      "age": 31,
+      "citizenship": "Mexico",
+      "dateOfBirth": "1995-07-07T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "SD",
+        "displayName": "San Diego FC",
+        "id": "22529"
+      },
+      "firstName": "Pablo",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/286424.png",
+      "height": 75.0,
+      "id": "286424",
+      "lastName": "Sisniega",
+      "position": {
+        "abbreviation": "G",
+        "id": "1",
+        "name": "Goalkeeper"
+      },
+      "weight": 174.0
+    },
     "seasons": [
       {
         "apps": 6,
@@ -29088,6 +30700,32 @@
       "weight": "196 lbs"
     },
     "id": "5289",
+    "profile": {
+      "age": 26,
+      "citizenship": "USA",
+      "dateOfBirth": "2000-11-07T08:00Z",
+      "defaultLeague": {
+        "id": "3914",
+        "name": "English League Championship",
+        "slug": "eng.2"
+      },
+      "defaultTeam": {
+        "abbreviation": "DER",
+        "displayName": "Derby County",
+        "id": "374"
+      },
+      "firstName": "Patrick",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/5289.png",
+      "height": 76.0,
+      "id": "5289",
+      "lastName": "Agyemang",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 196.0
+    },
     "seasons": [
       {
         "apps": 4,
@@ -29436,6 +31074,32 @@
       "weight": "137 lbs"
     },
     "id": "268604",
+    "profile": {
+      "age": 30,
+      "citizenship": "Spain",
+      "dateOfBirth": "1996-09-05T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Pep",
+      "headshot": null,
+      "height": 66.0,
+      "id": "268604",
+      "lastName": "Biel",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 137.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -29994,6 +31658,32 @@
       "weight": "161 lbs"
     },
     "id": "294187",
+    "profile": {
+      "age": 28,
+      "citizenship": "USA",
+      "dateOfBirth": "1998-08-30T07:00Z",
+      "defaultLeague": {
+        "id": "19915",
+        "name": "USL League One",
+        "slug": "usa.usl.l1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte Independence",
+        "id": "17826"
+      },
+      "firstName": "Quinn",
+      "headshot": null,
+      "height": 71.0,
+      "id": "294187",
+      "lastName": "McNeill",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 161.0
+    },
     "seasons": [
       {
         "apps": 10,
@@ -30111,6 +31801,32 @@
       "weight": "139 lbs"
     },
     "id": "405394",
+    "profile": {
+      "age": 19,
+      "citizenship": "Benin",
+      "dateOfBirth": "2006-12-26T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Rodolfo",
+      "headshot": null,
+      "height": 68.0,
+      "id": "405394",
+      "lastName": "Aloko",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 139.0
+    },
     "seasons": [
       {
         "apps": 2,
@@ -30312,6 +32028,32 @@
       "weight": "152 lbs"
     },
     "id": "84036",
+    "profile": {
+      "age": 38,
+      "citizenship": "Canada",
+      "dateOfBirth": "1988-11-01T08:00Z",
+      "defaultLeague": {
+        "id": "3941",
+        "name": "Scottish League One",
+        "slug": "sco.3"
+      },
+      "defaultTeam": {
+        "abbreviation": "EFIF",
+        "displayName": "East Fife",
+        "id": "421"
+      },
+      "firstName": "Scott",
+      "headshot": null,
+      "height": 70.0,
+      "id": "84036",
+      "lastName": "Arfield",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 152.0
+    },
     "seasons": [
       {
         "apps": 35,
@@ -31956,6 +33698,32 @@
   "Sergio Ruiz": {
     "bio": {},
     "id": "184759",
+    "profile": {
+      "age": 32,
+      "citizenship": "Spain",
+      "dateOfBirth": "1994-12-16T08:00Z",
+      "defaultLeague": {
+        "id": "3921",
+        "name": "Spanish LALIGA 2",
+        "slug": "esp.2"
+      },
+      "defaultTeam": {
+        "abbreviation": "LPA",
+        "displayName": "Las Palmas",
+        "id": "98"
+      },
+      "firstName": "Sergio",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/184759.png",
+      "height": 67.0,
+      "id": "184759",
+      "lastName": "Ruiz",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 152.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -32319,6 +34087,32 @@
   "Souleyman Doumbia": {
     "bio": {},
     "id": "222174",
+    "profile": {
+      "age": 30,
+      "citizenship": "Ivory Coast",
+      "dateOfBirth": "1996-09-24T07:00Z",
+      "defaultLeague": {
+        "id": "3901",
+        "name": "Belgian Pro League",
+        "slug": "bel.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "STL",
+        "displayName": "Standard Liege",
+        "id": "559"
+      },
+      "firstName": "Souleyman",
+      "headshot": null,
+      "height": 72.0,
+      "id": "222174",
+      "lastName": "Doumbia",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 161.0
+    },
     "seasons": [
       {
         "apps": 3,
@@ -32730,6 +34524,32 @@
       "weight": "174 lbs"
     },
     "id": "146290",
+    "profile": {
+      "age": 39,
+      "citizenship": "USA",
+      "dateOfBirth": "1987-10-05T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Tim",
+      "headshot": null,
+      "height": 73.0,
+      "id": "146290",
+      "lastName": "Ream",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": 174.0
+    },
     "seasons": [
       {
         "apps": 32,
@@ -34253,6 +36073,32 @@
       "position": "Forward"
     },
     "id": "383890",
+    "profile": {
+      "age": 24,
+      "citizenship": "England",
+      "dateOfBirth": "2002-09-18T07:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Tyger",
+      "headshot": null,
+      "height": 73.0,
+      "id": "383890",
+      "lastName": "Smalls",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 2,
@@ -34476,6 +36322,32 @@
       "weight": "183 lbs"
     },
     "id": "307924",
+    "profile": {
+      "age": 24,
+      "citizenship": "Brazil",
+      "dateOfBirth": "2002-08-19T07:00Z",
+      "defaultLeague": {
+        "id": "2466",
+        "name": "AFC Champions League Two",
+        "slug": "afc.cup"
+      },
+      "defaultTeam": {
+        "abbreviation": "ALJ",
+        "displayName": "Al Jazira Club",
+        "id": "8364"
+      },
+      "firstName": "Vinicius",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/307924.png",
+      "height": 70.0,
+      "id": "307924",
+      "lastName": "Mello",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 183.0
+    },
     "seasons": [
       {
         "apps": 8,
@@ -34572,6 +36444,32 @@
       "weight": "146 lbs"
     },
     "id": "146324",
+    "profile": {
+      "age": 34,
+      "citizenship": "Ivory Coast",
+      "dateOfBirth": "1992-11-10T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Wilfried",
+      "headshot": null,
+      "height": 71.0,
+      "id": "146324",
+      "lastName": "Zaha",
+      "position": {
+        "abbreviation": "F",
+        "id": "19",
+        "name": "Forward"
+      },
+      "weight": 146.0
+    },
     "seasons": [
       {
         "apps": 1,
@@ -35969,6 +37867,32 @@
       "position": "Defender"
     },
     "id": "419194",
+    "profile": {
+      "age": 23,
+      "citizenship": "USA",
+      "dateOfBirth": "2003-02-17T08:00Z",
+      "defaultLeague": {
+        "id": "770",
+        "name": "MLS",
+        "slug": "usa.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "CLT",
+        "displayName": "Charlotte FC",
+        "id": "21300"
+      },
+      "firstName": "Will",
+      "headshot": null,
+      "height": 74.0,
+      "id": "419194",
+      "lastName": "Cleary",
+      "position": {
+        "abbreviation": "D",
+        "id": "2",
+        "name": "Defender"
+      },
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 1,
@@ -36066,6 +37990,32 @@
       "weight": "150 lbs"
     },
     "id": "184976",
+    "profile": {
+      "age": 33,
+      "citizenship": "Peru",
+      "dateOfBirth": "1993-09-17T07:00Z",
+      "defaultLeague": {
+        "id": "3939",
+        "name": "Russian Premier League",
+        "slug": "rus.1"
+      },
+      "defaultTeam": {
+        "abbreviation": "ROD",
+        "displayName": "Rodina Moscow",
+        "id": "21927"
+      },
+      "firstName": "Yordy",
+      "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/184976.png",
+      "height": 67.0,
+      "id": "184976",
+      "lastName": "Reyna",
+      "position": {
+        "abbreviation": "M",
+        "id": "10",
+        "name": "Midfielder"
+      },
+      "weight": 150.0
+    },
     "seasons": [
       {
         "apps": 1,

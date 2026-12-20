@@ -17,6 +17,7 @@ Pipeline:
 Usage:
   python fetch_espn.py                    # all CLTFC players (asa_players.json)
   python fetch_espn.py "Kristijan Kahlina"
+  python fetch_espn.py --profiles         # refresh athlete profiles only (fast)
 
 Writes:
   data/raw/espn_ids.json   name -> ESPN athlete id (persistent cache; null = no match)
@@ -248,7 +249,52 @@ def season_rows(athlete_id: str, birth_date: str | None = None) -> list[dict]:
     return rows
 
 
+def fetch_profile(athlete_id: str) -> dict:
+    """Raw athlete profile with the position/team/league $refs resolved.
+    Kept close to ESPN's own shape; table_players_espn.py normalises it."""
+    a = get(f"{config.ESPN_CORE_API}/athletes/{athlete_id}") or {}
+
+    def ref(key: str, fields: tuple[str, ...]) -> dict | None:
+        r = a.get(key)
+        if not (isinstance(r, dict) and "$ref" in r):
+            return None
+        doc = get_ref(r["$ref"])
+        return {f: doc.get(f) for f in fields if doc.get(f) is not None}
+
+    return {
+        "id": a.get("id"),
+        "firstName": a.get("firstName"),
+        "lastName": a.get("lastName"),
+        "dateOfBirth": a.get("dateOfBirth"),
+        "age": a.get("age"),
+        "height": a.get("height"),  # inches
+        "weight": a.get("weight"),  # lb
+        "citizenship": a.get("citizenship"),
+        "headshot": (a.get("headshot") or {}).get("href"),
+        "position": ref("position", ("id", "name", "abbreviation")),
+        "defaultTeam": ref("defaultTeam", ("id", "displayName", "abbreviation")),
+        "defaultLeague": ref("defaultLeague", ("id", "name", "slug")),
+    }
+
+
+def refresh_profiles() -> None:
+    """--profiles: refresh only the athlete profiles for already-matched ids."""
+    ids = load("espn_ids.json")
+    out = load("espn.json")
+    for name, aid in sorted(ids.items()):
+        if not aid or name not in out:
+            continue
+        try:
+            out[name]["profile"] = fetch_profile(aid)
+            print(f"  {name}: profile ok")
+        except Exception as exc:  # noqa: BLE001
+            print(f"    error for '{name}': {exc}")
+    save("espn.json", out)
+
+
 def main() -> None:
+    if sys.argv[1:] == ["--profiles"]:
+        return refresh_profiles()
     asa = load("asa_players.json") or []
     birth = {r["player_name"]: r.get("birth_date") for r in asa if r.get("player_name")}
     names = sys.argv[1:] or sorted(birth)
@@ -281,6 +327,7 @@ def main() -> None:
             out[name] = {
                 "id": aid,
                 "bio": bio_from(a) if a else (out.get(name) or {}).get("bio", {}),
+                "profile": fetch_profile(aid),
                 "seasons": season_rows(aid, (bio_from(a) if a else {}).get("birth_date") or birth.get(name)),
             }
             print(f"  {name}: id {aid}, {len(out[name]['seasons'])} season rows")
