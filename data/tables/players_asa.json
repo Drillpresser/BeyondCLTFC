@@ -1,6 +1,6 @@
 [
   {
-    "player_id": "2lqRRdD0qr",
+    "asa_id": "2lqRRdD0qr",
     "name": "Abdoulaye Doucouré",
     "birth_date": "1993-01-01",
     "nationality": "France",
@@ -9,7 +9,7 @@
     "weight_kg": 74.8
   },
   {
-    "player_id": "7VqG00yjQv",
+    "asa_id": "7VqG00yjQv",
     "name": "Adam Armour",
     "birth_date": "2002-09-27",
     "nationality": "United States",
@@ -18,7 +18,7 @@
     "weight_kg": 66.2
   },
   {
-    "player_id": "Xj5Y44KGMb",
+    "asa_id": "Xj5Y44KGMb",
     "name": "Adilson Malanda",
     "birth_date": "2001-10-29",
     "nationality": "France",
@@ -27,7 +27,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "KAqB9EbX5b",
+    "asa_id": "KAqB9EbX5b",
     "name": "Alan Steven Franco",
     "birth_date": "1998-08-21",
     "nationality": "Ecuador",
@@ -36,7 +36,7 @@
     "weight_kg": 73.9
   },
   {
-    "player_id": "BLMvl1JWqx",
+    "asa_id": "BLMvl1JWqx",
     "name": "Allan Saint-Maximin",
     "birth_date": "1997-03-12",
     "nationality": "France",
@@ -45,7 +45,7 @@
     "weight_kg": 67.1
   },
   {
-    "player_id": "gOMnRxreMw",
+    "asa_id": "gOMnRxreMw",
     "name": "Andre Shinyashiki",
     "birth_date": "1997-06-11",
     "nationality": "Brazil",
@@ -54,7 +54,7 @@
     "weight_kg": 68.9
   },
   {
-    "player_id": "NPqxxLDkq9",
+    "asa_id": "NPqxxLDkq9",
     "name": "Andrew Privett",
     "birth_date": "2000-08-02",
     "nationality": "United States",
@@ -63,7 +63,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "zeQZJm9jQK",
+    "asa_id": "zeQZJm9jQK",
     "name": "Anton Walkes",
     "birth_date": "1997-02-08",
     "nationality": "England",
@@ -72,7 +72,7 @@
     "weight_kg": 82.1
   },
   {
-    "player_id": "NPqxAP6gQ9",
+    "asa_id": "NPqxAP6gQ9",
     "name": "Archie Goodwin",
     "birth_date": "2004-11-07",
     "nationality": "Australia",
@@ -81,7 +81,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "Oa5wdglAq1",
+    "asa_id": "Oa5wdglAq1",
     "name": "Aron John",
     "birth_date": "2006-04-03",
     "nationality": "United States",
@@ -90,7 +90,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "0Oq6712Q6D",
+    "asa_id": "0Oq6712Q6D",
     "name": "Ashley Westwood",
     "birth_date": "1990-04-01",
     "nationality": "England",
@@ -99,7 +99,7 @@
     "weight_kg": 79.8
   },
   {
-    "player_id": "7VqGL7PeQv",
+    "asa_id": "7VqGL7PeQv",
     "name": "Baye Coulibaly",
     "birth_date": "2006-01-08",
     "nationality": "Mali",
@@ -108,7 +108,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "9vQ2ZNGLQK",
+    "asa_id": "9vQ2ZNGLQK",
     "name": "Ben Bender",
     "birth_date": "2001-03-07",
     "nationality": "United States",
@@ -117,7 +117,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "kRQa22abMK",
+    "asa_id": "kRQa22abMK",
     "name": "Bill Tuiloma",
     "birth_date": "1995-03-27",
     "nationality": "New Zealand",
@@ -126,7 +126,7 @@
     "weight_kg": 78.0
   },
   {
-    "player_id": "NPqxxgBXq9",
+    "asa_id": "NPqxxgBXq9",
     "name": "Brandon Cambridge",
     "birth_date": "2002-02-09",
     "nationality": "Canada",
@@ -135,7 +135,7 @@
     "weight_kg": 78.9
   },
   {
-    "player_id": "jYQJzpAkQG",
+    "asa_id": "jYQJzpAkQG",
     "name": "Brandt Bronico",
     "birth_date": "1995-06-20",
     "nationality": "United States",
@@ -144,7 +144,7 @@
     "weight_kg": 69.9
   },
   {
-    "player_id": "p6qbeLpB50",
+    "asa_id": "p6qbeLpB50",
     "name": "Brecht Dejaegere",
     "birth_date": "1991-05-29",
     "nationality": "Belgium",
@@ -153,7 +153,7 @@
     "weight_kg": 71.2
   },
   {
-    "player_id": "eVq3zwj5WO",
+    "asa_id": "eVq3zwj5WO",
     "name": "Christian Fuchs",
     "birth_date": "1986-04-07",
     "nationality": "Austria",
@@ -162,7 +162,7 @@
     "weight_kg": 88.9
   },
   {
-    "player_id": "315VXDObQ9",
+    "asa_id": "315VXDObQ9",
     "name": "Christian Makoun",
     "birth_date": "2000-03-05",
     "nationality": "Venezuela",
@@ -171,7 +171,7 @@
     "weight_kg": 73.9
   },
   {
-    "player_id": "KXMeO4D6q6",
+    "asa_id": "KXMeO4D6q6",
     "name": "Christian Ortíz",
     "birth_date": "1992-08-20",
     "nationality": "Argentina",
@@ -180,7 +180,7 @@
     "weight_kg": 69.9
   },
   {
-    "player_id": "aDQ0NNWE5E",
+    "asa_id": "aDQ0NNWE5E",
     "name": "Christopher Hegardt",
     "birth_date": "2002-01-06",
     "nationality": "United States",
@@ -189,7 +189,7 @@
     "weight_kg": 64.0
   },
   {
-    "player_id": "9vQ22nALQK",
+    "asa_id": "9vQ22nALQK",
     "name": "Daniel Ríos",
     "birth_date": "1995-02-22",
     "nationality": "Mexico",
@@ -198,7 +198,7 @@
     "weight_kg": 83.9
   },
   {
-    "player_id": "xW5pxyxB5g",
+    "asa_id": "xW5pxyxB5g",
     "name": "David Bingham",
     "birth_date": "1989-10-19",
     "nationality": "United States",
@@ -207,7 +207,7 @@
     "weight_kg": 83.9
   },
   {
-    "player_id": "kRQaopnY5K",
+    "asa_id": "kRQaopnY5K",
     "name": "David Schnegg",
     "birth_date": "1998-09-29",
     "nationality": "Austria",
@@ -216,7 +216,7 @@
     "weight_kg": 79.8
   },
   {
-    "player_id": "eVq3jYZv5W",
+    "asa_id": "eVq3jYZv5W",
     "name": "Derrick Jones",
     "birth_date": "1997-03-03",
     "nationality": "United States",
@@ -225,7 +225,7 @@
     "weight_kg": 79.8
   },
   {
-    "player_id": "BLMv7oaB5x",
+    "asa_id": "BLMv7oaB5x",
     "name": "Djibril Diani",
     "birth_date": "1998-02-11",
     "nationality": "France",
@@ -234,7 +234,7 @@
     "weight_kg": 74.8
   },
   {
-    "player_id": "KXMekwe3q6",
+    "asa_id": "KXMekwe3q6",
     "name": "Enzo Copetti",
     "birth_date": "1996-01-16",
     "nationality": "Argentina",
@@ -243,7 +243,7 @@
     "weight_kg": 73.9
   },
   {
-    "player_id": "eV5DLDVJ5K",
+    "asa_id": "eV5DLDVJ5K",
     "name": "Eryk Williamson",
     "birth_date": "1997-06-11",
     "nationality": "United States",
@@ -252,7 +252,7 @@
     "weight_kg": 69.9
   },
   {
-    "player_id": "7vQ7r9ODqD",
+    "asa_id": "7vQ7r9ODqD",
     "name": "George Marks",
     "birth_date": "1999-11-10",
     "nationality": "United States",
@@ -261,7 +261,7 @@
     "weight_kg": 74.8
   },
   {
-    "player_id": "ljqE2eaAQx",
+    "asa_id": "ljqE2eaAQx",
     "name": "Guzmán Corujo",
     "birth_date": "1996-08-02",
     "nationality": "Uruguay",
@@ -270,7 +270,7 @@
     "weight_kg": 84.8
   },
   {
-    "player_id": "vzqoOO2Zqa",
+    "asa_id": "vzqoOO2Zqa",
     "name": "Hamady Diop",
     "birth_date": "2002-06-06",
     "nationality": "Senegal",
@@ -279,7 +279,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "p6qbrkpq0G",
+    "asa_id": "p6qbrkpq0G",
     "name": "Harrison Afful",
     "birth_date": "1986-07-24",
     "nationality": "Ghana",
@@ -288,7 +288,7 @@
     "weight_kg": 67.1
   },
   {
-    "player_id": "e7Mz9NpeQr",
+    "asa_id": "e7Mz9NpeQr",
     "name": "Harry Toffolo",
     "birth_date": "1995-08-19",
     "nationality": "England",
@@ -297,7 +297,7 @@
     "weight_kg": 71.2
   },
   {
-    "player_id": "e7MzAxyGQr",
+    "asa_id": "e7MzAxyGQr",
     "name": "Henry Kessler",
     "birth_date": "1998-06-25",
     "nationality": "United States",
@@ -306,7 +306,7 @@
     "weight_kg": 83.9
   },
   {
-    "player_id": "9vQ248BL5K",
+    "asa_id": "9vQ248BL5K",
     "name": "Idan Toklomati",
     "birth_date": "2004-08-09",
     "nationality": "Israel",
@@ -315,7 +315,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "Oa5wApPjQ1",
+    "asa_id": "Oa5wApPjQ1",
     "name": "Iuri Tavares",
     "birth_date": "2001-03-08",
     "nationality": "Portugal",
@@ -324,7 +324,7 @@
     "weight_kg": 73.9
   },
   {
-    "player_id": "eV5DkwDaMK",
+    "asa_id": "eV5DkwDaMK",
     "name": "Jack Neeley",
     "birth_date": "2005-03-11",
     "nationality": "United States",
@@ -333,7 +333,7 @@
     "weight_kg": 77.1
   },
   {
-    "player_id": "4wM4Jwdzqj",
+    "asa_id": "4wM4Jwdzqj",
     "name": "Jahkeele Marshall-Rutty",
     "birth_date": "2004-06-16",
     "nationality": "Canada",
@@ -342,7 +342,7 @@
     "weight_kg": 61.2
   },
   {
-    "player_id": "OlMlwxEQLz",
+    "asa_id": "OlMlwxEQLz",
     "name": "Jamie Paterson",
     "birth_date": "1991-12-20",
     "nationality": "England",
@@ -351,7 +351,7 @@
     "weight_kg": 66.2
   },
   {
-    "player_id": "9Yqdoey95v",
+    "asa_id": "9Yqdoey95v",
     "name": "Jan Sobociński",
     "birth_date": "1999-03-20",
     "nationality": "Poland",
@@ -360,7 +360,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "0x5g2XBjM7",
+    "asa_id": "0x5g2XBjM7",
     "name": "Jaylin Lindsey",
     "birth_date": "2000-03-27",
     "nationality": "United States",
@@ -369,7 +369,7 @@
     "weight_kg": 71.2
   },
   {
-    "player_id": "p6qbe1xw50",
+    "asa_id": "p6qbe1xw50",
     "name": "Jere Uronen",
     "birth_date": "1994-07-13",
     "nationality": "Finland",
@@ -378,7 +378,7 @@
     "weight_kg": 68.9
   },
   {
-    "player_id": "jYQJaXjkqG",
+    "asa_id": "jYQJaXjkqG",
     "name": "Jordy Alcívar",
     "birth_date": "1999-08-05",
     "nationality": "Ecuador",
@@ -387,7 +387,7 @@
     "weight_kg": 71.2
   },
   {
-    "player_id": "e7Mzl29Xqr",
+    "asa_id": "e7Mzl29Xqr",
     "name": "Joseph Mora",
     "birth_date": "1993-01-15",
     "nationality": "Costa Rica",
@@ -396,7 +396,7 @@
     "weight_kg": 59.9
   },
   {
-    "player_id": "jYQJgRXGMG",
+    "asa_id": "jYQJgRXGMG",
     "name": "João Pedro",
     "birth_date": "2003-03-14",
     "nationality": "Brazil",
@@ -405,7 +405,7 @@
     "weight_kg": 73.0
   },
   {
-    "player_id": "Vj58YwDDq8",
+    "asa_id": "Vj58YwDDq8",
     "name": "Justin Meram",
     "birth_date": "1988-12-04",
     "nationality": "Iraq",
@@ -414,7 +414,7 @@
     "weight_kg": 74.8
   },
   {
-    "player_id": "Pk5L1BXPqO",
+    "asa_id": "Pk5L1BXPqO",
     "name": "Júnior Urso",
     "birth_date": "1989-03-10",
     "nationality": "Brazil",
@@ -423,7 +423,7 @@
     "weight_kg": 72.1
   },
   {
-    "player_id": "eVq3jWWD5W",
+    "asa_id": "eVq3jWWD5W",
     "name": "Kamil Jozwiak",
     "birth_date": "1998-04-22",
     "nationality": "Poland",
@@ -432,7 +432,7 @@
     "weight_kg": 69.9
   },
   {
-    "player_id": "KAqB9mYm5b",
+    "asa_id": "KAqB9mYm5b",
     "name": "Karol Swiderski",
     "birth_date": "1997-01-23",
     "nationality": "Poland",
@@ -441,7 +441,7 @@
     "weight_kg": 77.1
   },
   {
-    "player_id": "p6qbgGEpQ0",
+    "asa_id": "p6qbgGEpQ0",
     "name": "Kerwin Vargas",
     "birth_date": "2002-01-02",
     "nationality": "Colombia",
@@ -450,7 +450,7 @@
     "weight_kg": 69.9
   },
   {
-    "player_id": "jYQJgJvdMG",
+    "asa_id": "jYQJgJvdMG",
     "name": "Koa Santos",
     "birth_date": "1999-09-21",
     "nationality": "United States",
@@ -459,7 +459,7 @@
     "weight_kg": 72.1
   },
   {
-    "player_id": "0x5g2Z8ZM7",
+    "asa_id": "0x5g2Z8ZM7",
     "name": "Kristijan Kahlina",
     "birth_date": "1992-07-24",
     "nationality": "Croatia",
@@ -468,7 +468,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "gOMnlKNeqw",
+    "asa_id": "gOMnlKNeqw",
     "name": "Liel Abada",
     "birth_date": "2001-10-03",
     "nationality": "Israel",
@@ -477,7 +477,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "315VX4PEQ9",
+    "asa_id": "315VX4PEQ9",
     "name": "Luca De La Torre",
     "birth_date": "1998-05-23",
     "nationality": "United States",
@@ -486,7 +486,7 @@
     "weight_kg": 67.1
   },
   {
-    "player_id": "Xj5Y6AlAqb",
+    "asa_id": "Xj5Y6AlAqb",
     "name": "McKinze Gaines",
     "birth_date": "1998-03-02",
     "nationality": "United States",
@@ -495,7 +495,7 @@
     "weight_kg": 73.9
   },
   {
-    "player_id": "2lqRJVwJqr",
+    "asa_id": "2lqRJVwJqr",
     "name": "Morrison Agyemang",
     "birth_date": "2004-12-21",
     "nationality": "Ghana",
@@ -504,7 +504,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "ljqEjV8oQx",
+    "asa_id": "ljqEjV8oQx",
     "name": "Nathan Byrne",
     "birth_date": "1992-06-05",
     "nationality": "England",
@@ -513,7 +513,7 @@
     "weight_kg": 83.9
   },
   {
-    "player_id": "9YqdoLVo5v",
+    "asa_id": "9YqdoLVo5v",
     "name": "Nathan Richmond",
     "birth_date": "2004-01-26",
     "nationality": "United States",
@@ -522,7 +522,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "gpMOalORqz",
+    "asa_id": "gpMOalORqz",
     "name": "Nick Scardina",
     "birth_date": "2001-06-22",
     "nationality": "United States",
@@ -531,7 +531,7 @@
     "weight_kg": 73.9
   },
   {
-    "player_id": "XVqK2D6R50",
+    "asa_id": "XVqK2D6R50",
     "name": "Nikola Petkovic",
     "birth_date": "2003-02-23",
     "nationality": "Serbia",
@@ -540,7 +540,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "2lqR7EBWQr",
+    "asa_id": "2lqR7EBWQr",
     "name": "Nimfasha Berchimas",
     "birth_date": "2008-02-22",
     "nationality": "United States",
@@ -549,7 +549,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "OlMl9NoE5L",
+    "asa_id": "OlMl9NoE5L",
     "name": "Nuno Santos",
     "birth_date": "1999-03-02",
     "nationality": "Portugal",
@@ -558,7 +558,7 @@
     "weight_kg": 57.2
   },
   {
-    "player_id": "Vj58B64EQ8",
+    "asa_id": "Vj58B64EQ8",
     "name": "Pablo Sisniega",
     "birth_date": "1995-07-07",
     "nationality": "Mexico",
@@ -567,7 +567,7 @@
     "weight_kg": 79.8
   },
   {
-    "player_id": "Oa5w0Kv4q1",
+    "asa_id": "Oa5w0Kv4q1",
     "name": "Patrick Agyemang",
     "birth_date": "2000-11-07",
     "nationality": "Ghana",
@@ -576,7 +576,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "aDQ0PZY3QE",
+    "asa_id": "aDQ0PZY3QE",
     "name": "Pep Biel",
     "birth_date": "1996-09-05",
     "nationality": "Spain",
@@ -585,7 +585,7 @@
     "weight_kg": 62.1
   },
   {
-    "player_id": "Vj58WX4JM8",
+    "asa_id": "Vj58WX4JM8",
     "name": "Quinn McNeill",
     "birth_date": "1998-08-30",
     "nationality": "United States",
@@ -594,7 +594,7 @@
     "weight_kg": 73.0
   },
   {
-    "player_id": "7vQ7ew0z5D",
+    "asa_id": "7vQ7ew0z5D",
     "name": "Rodolfo Aloko",
     "birth_date": "2006-12-26",
     "nationality": "Benin",
@@ -603,7 +603,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "315VKB6q9x",
+    "asa_id": "315VKB6q9x",
     "name": "Scott Arfield",
     "birth_date": "1988-11-01",
     "nationality": "Canada",
@@ -612,7 +612,7 @@
     "weight_kg": 69.9
   },
   {
-    "player_id": "Xj5Y6n4Gqb",
+    "asa_id": "Xj5Y6n4Gqb",
     "name": "Sergio Ruiz",
     "birth_date": "1994-12-16",
     "nationality": "Spain",
@@ -621,7 +621,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "wvq9gNr3MW",
+    "asa_id": "wvq9gNr3MW",
     "name": "Souleyman Doumbia",
     "birth_date": "1996-09-24",
     "nationality": "Ivory Coast",
@@ -630,7 +630,7 @@
     "weight_kg": 73.0
   },
   {
-    "player_id": "315V60b59x",
+    "asa_id": "315V60b59x",
     "name": "Tim Ream",
     "birth_date": "1987-10-05",
     "nationality": "United States",
@@ -639,7 +639,7 @@
     "weight_kg": 79.8
   },
   {
-    "player_id": "KXMegX31q6",
+    "asa_id": "KXMegX31q6",
     "name": "Tyger Smalls",
     "birth_date": "2002-09-18",
     "nationality": "England",
@@ -648,7 +648,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "N6MmWekZqE",
+    "asa_id": "N6MmWekZqE",
     "name": "Vinicius Mello",
     "birth_date": "2002-08-19",
     "nationality": "Brazil",
@@ -657,7 +657,7 @@
     "weight_kg": 83.9
   },
   {
-    "player_id": "KAqBxEWMbg",
+    "asa_id": "KAqBxEWMbg",
     "name": "Wilfried Zaha",
     "birth_date": "1992-11-10",
     "nationality": "Ivory Coast",
@@ -666,7 +666,7 @@
     "weight_kg": 66.2
   },
   {
-    "player_id": "N6MmkXx0qE",
+    "asa_id": "N6MmkXx0qE",
     "name": "Will Cleary",
     "birth_date": "2003-02-17",
     "nationality": "United States",
@@ -675,7 +675,7 @@
     "weight_kg": null
   },
   {
-    "player_id": "Xj5Y87GAMb",
+    "asa_id": "Xj5Y87GAMb",
     "name": "Yordy Reyna",
     "birth_date": "1993-09-17",
     "nationality": "Peru",

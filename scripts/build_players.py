@@ -386,12 +386,15 @@ def main() -> None:
     import source_ids
     id_rows = source_ids.load()
 
+    # our player_id -> ASA name (this legacy build is still keyed by ASA player).
+    asa_of = {pid: r["source_player_id"] for pid, r in source_ids.index(id_rows, "asa").items()}
+
     def by_name(fname: str, source: str) -> dict:
         raw = load_map(fname)
         return {
-            player_names.get(pid, pid): raw[r["source_player_id"]]
+            player_names.get(asa_of[pid], asa_of[pid]): raw[r["source_player_id"]]
             for pid, r in source_ids.index(id_rows, source).items()
-            if r["source_player_id"] in raw
+            if r["source_player_id"] in raw and pid in asa_of
         }
 
     espn = by_name("espn.json", "espn")

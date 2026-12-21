@@ -1,7 +1,7 @@
 """Build ASA's rows for the `players` table from data/raw/asa_players.json.
 
 One row per ASA player:
-  player_id, name, birth_date, nationality, broad_position, height_cm, weight_kg
+  asa_id, name, birth_date, nationality, broad_position, height_cm, weight_kg
 
 - nationality: full country name (ASA abbreviates a few, e.g. "USA").
 - height/weight: converted from ASA's ft+in / lb to cm (whole) / kg (1 dp).
@@ -53,7 +53,7 @@ def build() -> list[dict]:
     for r in raw:
         pid = str(r["player_id"])
         rows[pid] = {
-            "player_id": pid,
+            "asa_id": pid,
             "name": r.get("player_name"),
             "birth_date": r.get("birth_date"),
             "nationality": full_country(r.get("nationality")),
@@ -61,7 +61,7 @@ def build() -> list[dict]:
             "height_cm": height_cm(r.get("height_ft"), r.get("height_in")),
             "weight_kg": weight_kg(r.get("weight_lb")),
         }
-    return sorted(rows.values(), key=lambda x: (x["name"] or "", x["player_id"]))
+    return sorted(rows.values(), key=lambda x: (x["name"] or "", x["asa_id"]))
 
 
 def main() -> None:

@@ -132,6 +132,25 @@ API-FOOTBALL in CI; leave it unset to skip that source.
 In production the `deploy-site.yml` workflow copies `data/` into the build, so the
 site fetches `./data/players.json` in both dev and prod.
 
+## Who counts as a player (registry + reconcile)
+
+Players have our own ids (`p0001`, …) in `data/tables/players.json`; each source's id
+for them is in `data/tables/player_source_ids.json`. Every refresh, each source saves
+its **Charlotte FC list** (ASA: players with CLTFC minutes; ESPN: season rosters;
+API-FOOTBALL: team-season squads) and `scripts/reconcile.py` matches them with
+`scripts/matching.py` (name, then unique birth date):
+
+- on **2+ lists** → added automatically (`status: auto`);
+- on **1 list** → logged and queued in `data/tables/player_review.json`;
+- the original 76 ASA players are `grandfathered`.
+
+Review single-list players with:
+
+```bash
+python reconcile.py --confirm espn:219661   # add (status: confirmed)
+python reconcile.py --reject  espn:223042   # never add
+```
+
 ## Ad-hoc lookups via MCP (ESPN)
 
 `.mcp.json` registers the [Pipeworx ESPN MCP server](https://glama.ai/mcp/servers/pipeworx-io/mcp-espn)

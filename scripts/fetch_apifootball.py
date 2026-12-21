@@ -13,14 +13,15 @@ Two important free-tier realities:
 
 Skipped entirely when APIFOOTBALL_KEY is unset.
 
-Matching (every run, ~10-12 requests): build the pool of every player API-FOOTBALL
-lists for Charlotte FC in any configured season, then match each unverified ASA
-player by name within that pool, falling back to a unique birth-date match.
+Charlotte FC list (every run, ~10-12 requests): every player API-FOOTBALL lists
+for Charlotte FC in any configured season -> data/raw/apifootball_pool.json.
+reconcile.py turns the lists into players and links; this fetcher then pulls
+profiles/stats for players linked to an API-FOOTBALL id.
 
 Usage:
   python fetch_apifootball.py              # profiles (once) + uncached seasons
   python fetch_apifootball.py "Ben Bender"
-  python fetch_apifootball.py --ids        # id matching only (~10-12 requests)
+  python fetch_apifootball.py --ids        # Charlotte FC list only (~10-12 requests)
   python fetch_apifootball.py --profiles   # refresh every stored profile (1 req each)
 
 Writes:
@@ -37,6 +38,7 @@ import time
 import unicodedata
 
 import config
+import registry
 import source_ids
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -113,8 +115,9 @@ def cltfc_team_id() -> int | None:
 
 
 def cltfc_pool(team_id: int) -> dict[str, dict]:
-    """Every player API-FOOTBALL lists for Charlotte FC in any configured season.
-    /players?team=&season= is paginated (~20 per page), so walk every page."""
+    """Every player API-FOOTBALL lists for Charlotte FC in any configured season:
+    id -> {"player": profile, "seasons": [...]}. /players?team=&season= is
+    paginated (~20 per page), so walk every page."""
     pool: dict[str, dict] = {}
     for season in SEASONS:
         page = 1
@@ -125,7 +128,10 @@ def cltfc_pool(team_id: int) -> dict[str, dict]:
             for row in body.get("response") or []:
                 p = row.get("player") or {}
                 if p.get("id"):
-                    pool[str(p["id"])] = p
+                    rec = pool.setdefault(str(p["id"]), {"player": p, "seasons": []})
+                    rec["player"] = p
+                    if int(season) not in rec["seasons"]:
+                        rec["seasons"].append(int(season))
             paging = body.get("paging") or {}
             if page >= int(paging.get("total") or 1):
                 break
@@ -133,50 +139,20 @@ def cltfc_pool(team_id: int) -> dict[str, dict]:
     return pool
 
 
-def match_in_pool(name: str, born: str | None, pool: dict[str, dict]) -> tuple[dict | None, str | None]:
-    """1) name: every token of the ASA name appears in the profile's names
-          ("Alan Steven Franco" ~ "Alan Steven Franco Palma"); must be unique.
-       2) birth date: the one pool player with the same birth date."""
-    want = set(norm_tokens(name))
-    named = [
-        p for p in pool.values()
-        if want and want <= set(norm_tokens(f"{p.get('firstname') or ''} {p.get('lastname') or ''} {p.get('name') or ''}"))
-    ]
-    if len(named) == 1:
-        return named[0], "roster:name"
-    if born:
-        dated = [p for p in pool.values() if (p.get("birth") or {}).get("date") == born]
-        if len(dated) == 1:
-            return dated[0], "roster:dob"
-    return None, None
-
-
-def match_all(players, rows: list[dict], out: dict) -> None:
-    """(Re)match every unverified player against the Charlotte FC pool."""
-    team_id = cltfc_team_id()
-    if not team_id:
-        print("  Could not resolve Charlotte FC's API-FOOTBALL team id; skipping matching.")
-        return
-    pool = cltfc_pool(team_id)
-    print(f"  Charlotte FC (team {team_id}): {len(pool)} players across seasons {SEASONS}")
-    have = source_ids.index(rows, "apifootball")
-    for pid, name, born in players:
-        existing = have.get(pid)
-        if existing and existing.get("verified"):
-            continue
-        best, method = match_in_pool(name, born, pool)
-        if not best:
-            if not existing:
-                print(f"  {name}: no match in Charlotte FC pool")
-            continue
-        sid = str(best["id"])
-        if existing and existing["source_player_id"] != sid:
-            print(f"  {name}: id changed {existing['source_player_id']} -> {sid} ({method})")
-        elif not existing:
-            print(f"  {name}: matched {sid} ({method})")
-        source_ids.upsert(rows, pid, "apifootball", sid, method)
-        rec = out.setdefault(sid, {"id": int(sid), "seasons": [], "checked": []})
-        rec.setdefault("profile", profile_fields(best))
+def pool_list(pool: dict[str, dict]) -> list[dict]:
+    """API-FOOTBALL's Charlotte FC list in reconcile.py's candidate shape."""
+    rows = []
+    for sid, rec in pool.items():
+        p = rec["player"]
+        full = f"{p.get('firstname') or ''} {p.get('lastname') or ''}".strip() or p.get("name")
+        rows.append({
+            "source_player_id": sid,
+            "name": full,
+            "alt_names": [p["name"]] if p.get("name") and p.get("name") != full else [],
+            "birth_date": (p.get("birth") or {}).get("date"),
+            "seasons": sorted(rec["seasons"]),
+        })
+    return sorted(rows, key=lambda r: int(r["source_player_id"]))
 
 
 def fetch_profile(pid: str) -> dict | None:
@@ -224,31 +200,38 @@ def main() -> None:
         sys.exit(0)
 
     args = sys.argv[1:]
-    asa = json.loads((config.RAW_DIR / "asa_players.json").read_text(encoding="utf-8"))
-    players = sorted({(str(r["player_id"]), r["player_name"], r.get("birth_date")) for r in asa},
-                     key=lambda t: t[1])
+    players = registry.load()
     rows = source_ids.load()
-    source_ids.seed_asa(rows)
     out = load("apifootball.json")
 
     try:
         if args != ["--profiles"]:
-            print("API-FOOTBALL id matching (Charlotte FC pool -> name -> birth date)...")
-            match_all(players, rows, out)
-            source_ids.save(rows)
-            save("apifootball.json", out)
+            team_id = cltfc_team_id()
+            if team_id:
+                pool = cltfc_pool(team_id)
+                save("apifootball_pool.json", pool_list(pool))
+                print(f"  API-FOOTBALL Charlotte FC list: {len(pool)} players (team {team_id}) -> apifootball_pool.json")
+                # Pool records double as profiles for linked players (saves requests).
+                for r in source_ids.index(rows, "apifootball").values():
+                    if r["source_player_id"] in pool:
+                        rec = out.setdefault(r["source_player_id"], {"id": int(r["source_player_id"]), "seasons": [], "checked": []})
+                        rec.setdefault("profile", profile_fields(pool[r["source_player_id"]]["player"]))
+                save("apifootball.json", out)
+            else:
+                print("  Could not resolve Charlotte FC's API-FOOTBALL team id; list not refreshed.")
         if args == ["--ids"]:
-            print("API-FOOTBALL id matching complete.")
+            print("API-FOOTBALL list complete.")
             return
 
         refresh = args == ["--profiles"]
         wanted = set() if refresh else set(args)
         mapped = source_ids.index(rows, "apifootball")
-        print(f"API-FOOTBALL fetch for {len(mapped)} matched player(s), seasons {SEASONS}.")
-        for pid, name, born in players:
+        print(f"API-FOOTBALL fetch for {len(mapped)} linked player(s), seasons {SEASONS}.")
+        for pl in players:
+            name = pl["name"]
             if wanted and name not in wanted:
                 continue
-            r = mapped.get(pid)
+            r = mapped.get(pl["player_id"])
             if not r:
                 continue
             sid = r["source_player_id"]

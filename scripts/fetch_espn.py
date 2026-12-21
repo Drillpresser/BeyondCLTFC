@@ -18,7 +18,7 @@ Usage:
   python fetch_espn.py                    # all CLTFC players (asa_players.json)
   python fetch_espn.py "Kristijan Kahlina"
   python fetch_espn.py --profiles         # refresh athlete profiles only (fast)
-  python fetch_espn.py --ids              # (re)match ESPN ids only
+  python fetch_espn.py --ids              # Charlotte FC list + id search only
 
 Writes:
   data/tables/player_source_ids.json  (source "espn" rows; verified ones never changed)
@@ -33,6 +33,7 @@ import time
 import unicodedata
 
 import config
+import registry
 import source_ids
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -142,31 +143,35 @@ def bio_from(a: dict) -> dict:
 
 
 def roster_athletes(team_id: str) -> dict[str, dict]:
-    """normalised name -> roster athlete record, across every configured season."""
+    """ESPN athlete id -> {"athlete": roster record, "seasons": [...]}, across
+    every configured season (later seasons win -> freshest bio)."""
     out: dict[str, dict] = {}
     for season in config.SEASONS:
         data = get(
             f"{config.ESPN_SITE_API}/{config.ESPN_MLS}/teams/{team_id}/roster", season=season
         ) or {}
         for a in data.get("athletes", []):
-            for key in {norm(a.get("fullName", "")), norm(a.get("displayName", ""))}:
-                if key:
-                    out[key] = a  # later seasons win -> freshest bio
+            rec = out.setdefault(str(a["id"]), {"athlete": a, "seasons": []})
+            rec["athlete"] = a
+            rec["seasons"].append(int(season))
     return out
 
 
-def roster_match(name: str, birth_date: str | None, roster: dict[str, dict]) -> tuple[dict | None, str | None]:
-    """Exact normalised-name hit, else a roster athlete with the same birth date
-    sharing a name token (handles "Alan Steven Franco" vs ESPN's "Alan Franco")."""
-    if hit := roster.get(norm(name)):
-        return hit, "roster:name"
-    if not birth_date:
-        return None, None
-    tokens = set(norm(name).split())
-    for a in roster.values():
-        if (a.get("dateOfBirth") or "")[:10] == birth_date and tokens & set(norm(a.get("fullName", "")).split()):
-            return a, "roster:dob+name"
-    return None, None
+def roster_list(roster: dict[str, dict]) -> list[dict]:
+    """ESPN's Charlotte FC list in reconcile.py's candidate shape."""
+    rows = []
+    for eid, rec in roster.items():
+        a = rec["athlete"]
+        names = {a.get("fullName"), a.get("displayName")} - {None, ""}
+        name = a.get("fullName") or a.get("displayName")
+        rows.append({
+            "source_player_id": eid,
+            "name": name,
+            "alt_names": sorted(names - {name}),
+            "birth_date": (a.get("dateOfBirth") or "")[:10] or None,
+            "seasons": sorted(rec["seasons"]),
+        })
+    return sorted(rows, key=lambda r: int(r["source_player_id"]))
 
 
 def search_id(name: str, birth_date: str | None) -> str | None:
@@ -279,40 +284,17 @@ def fetch_profile(athlete_id: str) -> dict:
     }
 
 
-def asa_spine() -> list[tuple[str, str, str | None]]:
-    """(player_id, name, birth_date) for every ASA player."""
-    asa = load("asa_players.json") or []
-    if not asa:
-        sys.exit("Run fetch_asa.py first (need data/raw/asa_players.json).")
-    return sorted(
-        {(str(r["player_id"]), r["player_name"], r.get("birth_date")) for r in asa},
-        key=lambda t: t[1],
-    )
-
-
-def match_ids(players, rows: list[dict]) -> dict[str, dict]:
-    """Resolve ESPN ids into player_source_ids. Returns player_id -> roster
-    athlete (when the player is on an ESPN CLTFC roster)."""
-    team_id = cltfc_team_id()
-    if not team_id:
-        sys.exit("Could not resolve Charlotte FC's ESPN team id (API changed?).")
-    roster = roster_athletes(team_id)
-    print(f"  {len(roster)} roster name keys from ESPN team {team_id}")
+def attach_by_search(players: list[dict], rows: list[dict]) -> None:
+    """Registered players with no ESPN id yet (often short stays missing from
+    ESPN's rosters): site search, accepted only on an exact birth-date match."""
     have = source_ids.index(rows, "espn")
-    on_roster: dict[str, dict] = {}
-    for pid, name, dob in players:
-        a, method = roster_match(name, dob, roster)
-        if a:
-            on_roster[pid] = a
-        existing = have.get(pid)
-        if existing and existing.get("verified"):
+    for p in players:
+        if p["player_id"] in have:
             continue
-        if a:
-            source_ids.upsert(rows, pid, "espn", a["id"], method)
-        elif not existing:  # unmatched so far -> try search (cheap)
-            sid = search_id(name, dob)
-            source_ids.upsert(rows, pid, "espn", sid, "search:dob" if sid else None)
-    return on_roster
+        sid = search_id(p["name"], p.get("birth_date"))
+        if sid:
+            source_ids.upsert(rows, p["player_id"], "espn", sid, "search:dob")
+            print(f"  {p['name']}: linked ESPN {sid} by search")
 
 
 def refresh_profiles() -> None:
@@ -336,30 +318,35 @@ def main() -> None:
     if args == ["--profiles"]:
         return refresh_profiles()
 
-    players = asa_spine()
+    team_id = cltfc_team_id()
+    if not team_id:
+        sys.exit("Could not resolve Charlotte FC's ESPN team id (API changed?).")
+    roster = roster_athletes(team_id)
+    save("espn_roster.json", roster_list(roster))
+    print(f"  ESPN Charlotte FC list: {len(roster)} athletes (team {team_id}) -> espn_roster.json")
+
+    players = registry.load()
     rows = source_ids.load()
-    source_ids.seed_asa(rows)
-    print(f"ESPN id matching for {len(players)} player(s).")
-    on_roster = match_ids(players, rows)
+    attach_by_search(players, rows)
     source_ids.save(rows)
     if args == ["--ids"]:
-        print("ESPN id matching complete.")
+        print("ESPN list + id search complete.")
         return
 
     wanted = set(args)
     espn_ids = source_ids.index(rows, "espn")
     out = load("espn.json")
     print("ESPN stats + profiles...")
-    for pid, name, dob in players:
+    for p in players:
+        name, dob = p["name"], p.get("birth_date")
         if wanted and name not in wanted:
             continue
-        r = espn_ids.get(pid)
+        r = espn_ids.get(p["player_id"])
         if not r:
-            print(f"  {name}: no ESPN match")
             continue
         eid = r["source_player_id"]
         try:
-            a = on_roster.get(pid)
+            a = (roster.get(eid) or {}).get("athlete")
             # Stats are refetched every run: the current season keeps changing.
             out[eid] = {
                 "id": eid,

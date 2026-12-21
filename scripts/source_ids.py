@@ -1,14 +1,17 @@
 """The player_source_ids table: how each provider's player id maps to ours.
 
 One row per (player_id, source):
-  player_id         our id (ASA player_id — ASA is the player spine)
-  source            "asa", "espn", ...
+  player_id         our id ("p0001", ...; see registry.py)
+  source            "asa", "espn", "apifootball", ...
   source_player_id  that provider's id for the player
   match_method      how the link was made (see below)
   verified          True once a person has confirmed the match
 
 match_method values:
-  asa               the spine itself (always verified)
+  asa               ASA id of a grandfathered player (verified)
+  match:name        linked by reconcile.py, name rule (matching.py)
+  match:dob         linked by reconcile.py, unique birth-date fallback
+  confirmed         single-list player confirmed by hand
   roster:name       on the provider's CLTFC roster, exact normalised name
   roster:dob+name   on the roster, same birth date + a shared name token
   search:dob        provider search hit with an exact birth-date match
@@ -69,14 +72,3 @@ def upsert(rows: list[dict], player_id: str, source: str, source_player_id: str 
             "match_method": match_method,
             "verified": False,
         })
-
-
-def seed_asa(rows: list[dict]) -> None:
-    """ASA is the spine: one verified self-mapping per ASA player."""
-    asa = json.loads((config.RAW_DIR / "asa_players.json").read_text(encoding="utf-8"))
-    have = index(rows, "asa")
-    for r in asa:
-        pid = str(r["player_id"])
-        if pid not in have:
-            rows.append({"player_id": pid, "source": "asa", "source_player_id": pid,
-                         "match_method": "asa", "verified": True})

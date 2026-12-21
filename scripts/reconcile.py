@@ -1,0 +1,187 @@
+"""Decide who is a Charlotte FC player, from every source's Charlotte FC list.
+
+Each source contributes one list (data/raw/*):
+  asa          asa_players.json         players with CLTFC minutes
+  espn         espn_roster.json         CLTFC season rosters
+  apifootball  apifootball_pool.json    CLTFC team-season squads
+
+Rule:
+  - On 2+ sources' lists      -> added to the registry (status "auto").
+  - On exactly 1 list         -> logged + queued in data/tables/player_review.json
+                                  for you to confirm or reject.
+  - Already a player          -> any newly found source ids are linked (unverified).
+Matching uses matching.py (name rule, then unique birth date). Verified links
+and rejected review entries are never touched.
+
+Usage:
+  python reconcile.py                          # run (the pipeline does this)
+  python reconcile.py --confirm espn:123456    # confirm a single-list player
+  python reconcile.py --reject  espn:123456    # never add this one
+"""
+from __future__ import annotations
+
+import json
+import sys
+from datetime import date
+
+import config
+import registry
+import source_ids
+from matching import Grouper
+
+REVIEW_PATH = config.DATA_DIR / "tables" / "player_review.json"
+# Which source's name/birth date wins for a brand-new player.
+NAME_PRECEDENCE = ("asa", "espn", "apifootball")
+
+
+def load_json(path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def source_lists() -> dict[str, list[dict]]:
+    lists: dict[str, list[dict]] = {}
+    asa = load_json(config.RAW_DIR / "asa_players.json", [])
+    if asa:
+        lists["asa"] = [
+            {"source": "asa", "source_player_id": str(r["player_id"]), "name": r.get("player_name"),
+             "birth_date": r.get("birth_date"), "alt_names": [], "seasons": []}
+            for r in asa
+        ]
+    for source, fname in (("espn", "espn_roster.json"), ("apifootball", "apifootball_pool.json")):
+        rows = load_json(config.RAW_DIR / fname, None)
+        if rows:
+            lists[source] = [{"source": source, **r, "source_player_id": str(r["source_player_id"])} for r in rows]
+    return lists
+
+
+def load_review() -> list[dict]:
+    return load_json(REVIEW_PATH, [])
+
+
+def save_review(rows: list[dict]) -> None:
+    REVIEW_PATH.parent.mkdir(parents=True, exist_ok=True)
+    rows = sorted(rows, key=lambda r: (r["source"], r.get("name") or "", r["source_player_id"]))
+    REVIEW_PATH.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def set_decision(ref: str, decision: str) -> None:
+    source, _, sid = ref.partition(":")
+    review = load_review()
+    for r in review:
+        if r["source"] == source and r["source_player_id"] == sid:
+            r["decision"] = decision
+            save_review(review)
+            print(f"{ref}: {decision}")
+            return
+    sys.exit(f"{ref} is not in {REVIEW_PATH.name}")
+
+
+def reconcile() -> None:
+    today = date.today().isoformat()
+    lists = source_lists()
+    players = registry.load()
+    ids = source_ids.load()
+    review = load_review()
+    decided = {(r["source"], r["source_player_id"]): r.get("decision") for r in review}
+
+    print("Reconciling Charlotte FC lists: " + ", ".join(f"{s} {len(c)}" for s, c in lists.items()))
+    by_ref = {(c["source"], c["source_player_id"]): c for cands in lists.values() for c in cands}
+    linked = {(r["source"], r["source_player_id"]): r["player_id"] for r in ids}
+
+    # Seed one group per existing player: its linked records (or a stand-in that
+    # blocks a second id from the same source), plus its registry name.
+    grouper = Grouper()
+    for p in players:
+        members = [{"source": "registry", "source_player_id": p["player_id"],
+                    "name": p["name"], "birth_date": p.get("birth_date"), "alt_names": []}]
+        for r in ids:
+            if r["player_id"] == p["player_id"]:
+                ref = (r["source"], r["source_player_id"])
+                members.append(by_ref.get(ref) or {"source": r["source"], "source_player_id": r["source_player_id"],
+                                                    "name": None, "birth_date": None, "alt_names": []})
+        grouper.seed(p["player_id"], members)
+
+    for source in lists:
+        for c in lists[source]:
+            ref = (c["source"], c["source_player_id"])
+            if ref in linked or decided.get(ref) == "reject":
+                continue
+            grouper.add_by_name(c)
+    grouper.merge_by_dob(lists)
+
+    linked_new, added, pending = [], [], []
+    review_index = {(r["source"], r["source_player_id"]): r for r in review}
+    for g in grouper.groups:
+        members = [m for m in g["members"] if m["source"] != "registry"]
+        new = [m for m in members if (m["source"], m["source_player_id"]) not in linked]
+        if not new:
+            continue
+        if g["key"]:
+            for m in new:
+                source_ids.upsert(ids, g["key"], m["source"], m["source_player_id"],
+                                  g["methods"].get((m["source"], m["source_player_id"]), "match:name"))
+                linked_new.append((g["key"], m))
+            continue
+        sources = {m["source"] for m in members}
+        first = sorted(members, key=lambda m: NAME_PRECEDENCE.index(m["source"]) if m["source"] in NAME_PRECEDENCE else 99)[0]
+        dob = next((m["birth_date"] for m in members if m.get("birth_date")), None)
+        if len(sources) >= 2:
+            pid = registry.add(players, first["name"], dob, "auto", today)
+            for m in members:
+                source_ids.upsert(ids, pid, m["source"], m["source_player_id"],
+                                  g["methods"].get((m["source"], m["source_player_id"]), "match:name"))
+                review_index.pop((m["source"], m["source_player_id"]), None)
+            added.append((pid, members))
+            continue
+        # Single list.
+        m = members[0]
+        ref = (m["source"], m["source_player_id"])
+        if decided.get(ref) == "confirm":
+            pid = registry.add(players, m["name"], m.get("birth_date"), "confirmed", today)
+            source_ids.upsert(ids, pid, m["source"], m["source_player_id"], "confirmed")
+            for r in ids:
+                if r["player_id"] == pid:
+                    r["verified"] = True
+            review_index.pop(ref, None)
+            added.append((pid, members))
+            continue
+        entry = review_index.setdefault(ref, {
+            "source": m["source"], "source_player_id": m["source_player_id"], "name": m["name"],
+            "birth_date": m.get("birth_date"), "seasons": m.get("seasons") or [],
+            "first_seen": today, "decision": None,
+        })
+        entry["seasons"] = sorted(set(entry.get("seasons") or []) | set(m.get("seasons") or []))
+        entry["ambiguous"] = bool(g.get("ambiguous")) or None
+        if entry["ambiguous"] is None:
+            entry.pop("ambiguous")
+        pending.append(entry)
+
+    registry.save(players)
+    source_ids.save(ids)
+    save_review(list(review_index.values()))
+
+    for pid, m in linked_new:
+        print(f"  linked  {pid} <- {m['source']}:{m['source_player_id']} ({m['name']})")
+    for pid, members in added:
+        refs = ", ".join(f"{m['source']}:{m['source_player_id']}" for m in members)
+        print(f"  ADDED   {pid} {members[0]['name']} [{refs}]")
+    for e in pending:
+        flag = " (ambiguous)" if e.get("ambiguous") else ""
+        print(f"  ONE LIST {e['source']}:{e['source_player_id']} {e['name']} "
+              f"b.{e.get('birth_date')} seasons {e['seasons']}{flag}"
+              f"{' — pending review' if not e.get('decision') else ''}")
+    print(f"Reconcile: {len(players)} players, {len(added)} added, {len(linked_new)} links, "
+          f"{len(pending)} on one list only.")
+
+
+def main() -> None:
+    args = sys.argv[1:]
+    if len(args) == 2 and args[0] in ("--confirm", "--reject"):
+        set_decision(args[1], args[0][2:])
+    elif args:
+        sys.exit(__doc__)
+    reconcile()
+
+
+if __name__ == "__main__":
+    main()
