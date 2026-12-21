@@ -11,8 +11,1172 @@
     "thesportsdb",
     "espn"
   ],
-  "player_count": 75,
+  "player_count": 76,
   "players": [
+    {
+      "player_id": "asa:2lqRRdD0qr",
+      "asa_id": "2lqRRdD0qr",
+      "name": "Abdoulaye Doucouré",
+      "tenure": {
+        "start": 2026,
+        "end": null
+      },
+      "bio": {
+        "birth_date": "1993-01-01",
+        "height_m": "184",
+        "nationality": "France",
+        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Stade%20rennais%20-%20Le%20Havre%20AC%2020150708%2040.JPG",
+        "position": "midfielder",
+        "height": "6.0'0\"",
+        "weight": "165.0 lb"
+      },
+      "bio_sources": {
+        "asa": {
+          "birth_date": "1993-01-01",
+          "nationality": "France",
+          "position": "DM",
+          "height": "6.0'0\"",
+          "weight": "165.0 lb"
+        },
+        "wikidata": {
+          "birth_date": "1993-01-01",
+          "height_m": "184",
+          "nationality": "France",
+          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Stade%20rennais%20-%20Le%20Havre%20AC%2020150708%2040.JPG",
+          "position": "midfielder"
+        },
+        "espn": {
+          "birth_date": "1993-01-01",
+          "height": "6' 0\"",
+          "nationality": "Mali",
+          "position": "Midfielder",
+          "weight": "163 lbs"
+        }
+      },
+      "seasons": [
+        {
+          "season": 2010,
+          "season_label": "2010–11",
+          "team": "Rennes B",
+          "league": "CFA",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 6,
+            "goals": 0,
+            "total_apps": 6,
+            "total_goals": 0
+          }
+        },
+        {
+          "season": 2011,
+          "season_label": "2011–12",
+          "team": "Rennes B",
+          "league": "CFA 2",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 16,
+            "goals": 2,
+            "total_apps": 16,
+            "total_goals": 2
+          }
+        },
+        {
+          "season": 2012,
+          "season_label": "2012-13 French Ligue 1",
+          "team": "Stade Rennais",
+          "league": "French Ligue 1",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 4,
+            "starts": 4,
+            "goals": 1,
+            "assists": 0,
+            "minutes": 318
+          }
+        },
+        {
+          "season": 2012,
+          "season_label": "2012–13",
+          "team": "Rennes",
+          "league": "Ligue 1",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 4,
+            "goals": 1,
+            "total_apps": 4,
+            "total_goals": 1
+          }
+        },
+        {
+          "season": 2012,
+          "season_label": "2012–13",
+          "team": "Rennes B",
+          "league": "CFA 2",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 1,
+            "goals": 0,
+            "total_apps": 1,
+            "total_goals": 0
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013/14 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 0,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 30
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013/14 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013/14 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013/14 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013/14 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013/14 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 0,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 45
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013/14 French Coupe de la Ligue",
+          "team": "Stade Rennais",
+          "league": "French Coupe de la Ligue",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 1,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013-14 French Ligue 1",
+          "team": "Stade Rennais",
+          "league": "French Ligue 1",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 20,
+            "starts": 12,
+            "goals": 6,
+            "assists": 5,
+            "minutes": 1169
+          }
+        },
+        {
+          "season": 2013,
+          "season_label": "2013–14",
+          "team": "Rennes",
+          "league": "Ligue 1",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 20,
+            "goals": 6,
+            "total_apps": 27,
+            "total_goals": 7
+          }
+        },
+        {
+          "season": 2014,
+          "season_label": "2014/15 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 120
+          }
+        },
+        {
+          "season": 2014,
+          "season_label": "2014/15 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2014,
+          "season_label": "2014/15 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 2,
+            "assists": 0,
+            "minutes": 64
+          }
+        },
+        {
+          "season": 2014,
+          "season_label": "2014/15 French Coupe de la Ligue",
+          "team": "Stade Rennais",
+          "league": "French Coupe de la Ligue",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2014,
+          "season_label": "2014/15 French Coupe de la Ligue",
+          "team": "Stade Rennais",
+          "league": "French Coupe de la Ligue",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 0,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 24
+          }
+        },
+        {
+          "season": 2014,
+          "season_label": "2014-15 French Ligue 1",
+          "team": "Stade Rennais",
+          "league": "French Ligue 1",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 35,
+            "starts": 31,
+            "goals": 3,
+            "assists": 5,
+            "minutes": 2750
+          }
+        },
+        {
+          "season": 2014,
+          "season_label": "2014–15",
+          "team": "Rennes",
+          "league": "Ligue 1",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 35,
+            "goals": 3,
+            "total_apps": 41,
+            "total_goals": 5
+          }
+        },
+        {
+          "season": 2015,
+          "season_label": "2015-16 Spanish LaLiga",
+          "team": "Granada",
+          "league": "Spanish LALIGA",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 15,
+            "starts": 13,
+            "goals": 0,
+            "assists": 2,
+            "minutes": 1156
+          }
+        },
+        {
+          "season": 2015,
+          "season_label": "2015/16 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 71
+          }
+        },
+        {
+          "season": 2015,
+          "season_label": "2015/16 French Coupe de France",
+          "team": "Stade Rennais",
+          "league": "Coupe de France",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 74
+          }
+        },
+        {
+          "season": 2015,
+          "season_label": "2015/16 French Coupe de la Ligue",
+          "team": "Stade Rennais",
+          "league": "French Coupe de la Ligue",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2015,
+          "season_label": "2015-16 French Ligue 1",
+          "team": "Stade Rennais",
+          "league": "French Ligue 1",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 16,
+            "starts": 11,
+            "goals": 2,
+            "assists": 2,
+            "minutes": 944
+          }
+        },
+        {
+          "season": 2015,
+          "season_label": "2015–16",
+          "team": "Granada (loan)",
+          "league": "La Liga",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 15,
+            "goals": 0,
+            "total_apps": 15,
+            "total_goals": 0
+          }
+        },
+        {
+          "season": 2015,
+          "season_label": "2015–16",
+          "team": "Rennes",
+          "league": "Ligue 1",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 16,
+            "goals": 2,
+            "total_apps": 20,
+            "total_goals": 3
+          }
+        },
+        {
+          "season": 2016,
+          "season_label": "2016-17 English Football League Cup",
+          "team": "Watford",
+          "league": "English Carabao Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 120
+          }
+        },
+        {
+          "season": 2016,
+          "season_label": "2016-17 English FA Cup",
+          "team": "Watford",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2016,
+          "season_label": "2016-17 English FA Cup",
+          "team": "Watford",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2016,
+          "season_label": "2016-17 English Premier League",
+          "team": "Watford",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 20,
+            "starts": 14,
+            "goals": 1,
+            "assists": 0,
+            "minutes": 1359
+          }
+        },
+        {
+          "season": 2016,
+          "season_label": "2016–17",
+          "team": "Watford",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 20,
+            "goals": 1,
+            "total_apps": 23,
+            "total_goals": 1
+          }
+        },
+        {
+          "season": 2017,
+          "season_label": "2017-18 English FA Cup",
+          "team": "Watford",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 90
+          }
+        },
+        {
+          "season": 2017,
+          "season_label": "2017-18 English FA Cup",
+          "team": "Watford",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 81
+          }
+        },
+        {
+          "season": 2017,
+          "season_label": "2017-18 English Premier League",
+          "team": "Watford",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 37,
+            "starts": 37,
+            "goals": 7,
+            "assists": 3,
+            "minutes": 3325
+          }
+        },
+        {
+          "season": 2017,
+          "season_label": "2017–18",
+          "team": "Watford",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 37,
+            "goals": 7,
+            "total_apps": 39,
+            "total_goals": 7
+          }
+        },
+        {
+          "season": 2018,
+          "season_label": "2018-19 English Carabao Cup",
+          "team": "Watford",
+          "league": "English Carabao Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 0,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 8
+          }
+        },
+        {
+          "season": 2018,
+          "season_label": "2018-19 English FA Cup",
+          "team": "Watford",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 4,
+            "starts": 3,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 316
+          }
+        },
+        {
+          "season": 2018,
+          "season_label": "2018-19 English Premier League",
+          "team": "Watford",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 35,
+            "starts": 34,
+            "goals": 5,
+            "assists": 6,
+            "minutes": 3062
+          }
+        },
+        {
+          "season": 2018,
+          "season_label": "2018–19",
+          "team": "Watford",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 35,
+            "goals": 5,
+            "total_apps": 40,
+            "total_goals": 5
+          }
+        },
+        {
+          "season": 2019,
+          "season_label": "2019  Club Friendly",
+          "team": "Watford",
+          "league": "Club Friendly",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 45
+          }
+        },
+        {
+          "season": 2019,
+          "season_label": "2019-20 English Carabao Cup",
+          "team": "Watford",
+          "league": "English Carabao Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 2,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 112
+          }
+        },
+        {
+          "season": 2019,
+          "season_label": "2019-20 English Premier League",
+          "team": "Watford",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 37,
+            "starts": 36,
+            "goals": 4,
+            "assists": 2,
+            "minutes": 3167
+          }
+        },
+        {
+          "season": 2019,
+          "season_label": "2019–20",
+          "team": "Watford",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 37,
+            "goals": 4,
+            "total_apps": 39,
+            "total_goals": 4
+          }
+        },
+        {
+          "season": 2020,
+          "season_label": "2020-21 English Carabao Cup",
+          "team": "Everton",
+          "league": "English Carabao Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 2,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 110
+          }
+        },
+        {
+          "season": 2020,
+          "season_label": "2020-21 English FA Cup",
+          "team": "Everton",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 3,
+            "starts": 2,
+            "goals": 1,
+            "assists": 0,
+            "minutes": 269
+          }
+        },
+        {
+          "season": 2020,
+          "season_label": "2020-21 English Premier League",
+          "team": "Everton",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 29,
+            "starts": 29,
+            "goals": 2,
+            "assists": 3,
+            "minutes": 2452
+          }
+        },
+        {
+          "season": 2020,
+          "season_label": "2020–21",
+          "team": "Everton",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 29,
+            "goals": 2,
+            "total_apps": 34,
+            "total_goals": 3
+          }
+        },
+        {
+          "season": 2021,
+          "season_label": "2021-22 English Carabao Cup",
+          "team": "Everton",
+          "league": "English Carabao Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 0,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 37
+          }
+        },
+        {
+          "season": 2021,
+          "season_label": "2021-22 English FA Cup",
+          "team": "Everton",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 3,
+            "starts": 2,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 227
+          }
+        },
+        {
+          "season": 2021,
+          "season_label": "2021-22 English Premier League",
+          "team": "Everton",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 30,
+            "starts": 29,
+            "goals": 2,
+            "assists": 4,
+            "minutes": 2539
+          }
+        },
+        {
+          "season": 2021,
+          "season_label": "2021–22",
+          "team": "Everton",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 30,
+            "goals": 2,
+            "total_apps": 34,
+            "total_goals": 2
+          }
+        },
+        {
+          "season": 2022,
+          "season_label": "2022-23 English Carabao Cup",
+          "team": "Everton",
+          "league": "English Carabao Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 81
+          }
+        },
+        {
+          "season": 2022,
+          "season_label": "2022-23 English FA Cup",
+          "team": "Everton",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 0,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 40
+          }
+        },
+        {
+          "season": 2022,
+          "season_label": "2022-23 English Premier League",
+          "team": "Everton",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 25,
+            "starts": 17,
+            "goals": 5,
+            "assists": 2,
+            "minutes": 1563
+          }
+        },
+        {
+          "season": 2022,
+          "season_label": "2022–23",
+          "team": "Everton",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 25,
+            "goals": 5,
+            "total_apps": 27,
+            "total_goals": 5
+          }
+        },
+        {
+          "season": 2023,
+          "season_label": "2023-24 English Carabao Cup",
+          "team": "Everton",
+          "league": "English Carabao Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 3,
+            "starts": 1,
+            "goals": 0,
+            "assists": 1,
+            "minutes": 119
+          }
+        },
+        {
+          "season": 2023,
+          "season_label": "2023-24 English Premier League",
+          "team": "Everton",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 32,
+            "starts": 32,
+            "goals": 7,
+            "assists": 2,
+            "minutes": 2642
+          }
+        },
+        {
+          "season": 2023,
+          "season_label": "2023–24",
+          "team": "Everton",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 32,
+            "goals": 7,
+            "total_apps": 35,
+            "total_goals": 7
+          }
+        },
+        {
+          "season": 2024,
+          "season_label": "2024-25 English Carabao Cup",
+          "team": "Everton",
+          "league": "English Carabao Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 1,
+            "assists": 0,
+            "minutes": 79
+          }
+        },
+        {
+          "season": 2024,
+          "season_label": "2024-25 English FA Cup",
+          "team": "Everton",
+          "league": "English FA Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 2,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 67
+          }
+        },
+        {
+          "season": 2024,
+          "season_label": "2024-25 English Premier League",
+          "team": "Everton",
+          "league": "English Premier League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 33,
+            "starts": 31,
+            "goals": 3,
+            "assists": 2,
+            "minutes": 2578
+          }
+        },
+        {
+          "season": 2024,
+          "season_label": "2024–25",
+          "team": "Everton",
+          "league": "Premier League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 33,
+            "goals": 3,
+            "total_apps": 36,
+            "total_goals": 4
+          }
+        },
+        {
+          "season": 2025,
+          "season_label": "2025-26 Saudi King's Cup",
+          "team": "Neom SC",
+          "league": "Saudi King's Cup",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 1,
+            "starts": 1,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 89
+          }
+        },
+        {
+          "season": 2025,
+          "season_label": "2025-26 Saudi Pro League",
+          "team": "Neom SC",
+          "league": "Saudi Pro League",
+          "source": "espn",
+          "phase": "before",
+          "espn": {
+            "apps": 13,
+            "starts": 12,
+            "goals": 0,
+            "assists": 4,
+            "minutes": 1035
+          }
+        },
+        {
+          "season": 2025,
+          "season_label": "2025–26",
+          "team": "Neom",
+          "league": "Saudi Pro League",
+          "source": "wikipedia",
+          "phase": "before",
+          "wikipedia": {
+            "apps": 13,
+            "goals": 0,
+            "total_apps": 14,
+            "total_goals": 0
+          }
+        },
+        {
+          "season": 2026,
+          "team_id": "NPqxKXZ59d",
+          "team": "Charlotte FC",
+          "league": "MLS",
+          "source": "asa",
+          "xgoals": {
+            "general_position": "DM",
+            "minutes_played": 107,
+            "shots": 2,
+            "shots_on_target": 1,
+            "goals": 1,
+            "key_passes": 1,
+            "primary_assists": 0,
+            "goals_plus_primary_assists": 1
+          },
+          "phase": "during"
+        },
+        {
+          "season": 2026,
+          "season_label": "2026 MLS",
+          "team": "Charlotte FC",
+          "league": "MLS",
+          "source": "espn",
+          "phase": "during",
+          "espn": {
+            "apps": 2,
+            "starts": 0,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 33
+          }
+        },
+        {
+          "season": 2026,
+          "season_label": "2026 MLS",
+          "team": "Charlotte FC",
+          "league": "MLS",
+          "source": "espn",
+          "phase": "during",
+          "espn": {
+            "apps": 3,
+            "starts": 0,
+            "goals": 1,
+            "assists": 0,
+            "minutes": 36
+          }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "France national under-17 association football team",
+          "end": 2010,
+          "goals": 1,
+          "matches": 19,
+          "start": 2009
+        },
+        {
+          "club": "France national under-18 association football team",
+          "end": 2010,
+          "goals": 1,
+          "matches": 5,
+          "start": 2010
+        },
+        {
+          "club": "France national under-19 association football team",
+          "end": 2012,
+          "goals": 0,
+          "matches": 7,
+          "start": 2011
+        },
+        {
+          "club": "France national under-20 association football team",
+          "end": 2013,
+          "goals": 1,
+          "matches": 3,
+          "start": 2012
+        },
+        {
+          "club": "Stade Rennais F.C.",
+          "end": 2016,
+          "goals": 12,
+          "matches": 75,
+          "start": 2012
+        },
+        {
+          "club": "France national under-21 association football team",
+          "end": 2014,
+          "goals": 0,
+          "matches": 1,
+          "start": 2014
+        },
+        {
+          "club": "Granada CF",
+          "end": 2016,
+          "goals": null,
+          "matches": null,
+          "start": 2016
+        },
+        {
+          "club": "Watford F.C.",
+          "end": 2016,
+          "goals": null,
+          "matches": null,
+          "start": 2016
+        },
+        {
+          "club": "Everton F.C.",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2020
+        },
+        {
+          "club": "Mali men's national football team",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Neom SC",
+          "end": 2026,
+          "goals": null,
+          "matches": null,
+          "start": 2025
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
+        }
+      ]
+    },
     {
       "player_id": "asa:7VqG00yjQv",
       "asa_id": "7VqG00yjQv",
@@ -267,6 +1431,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -830,11 +2001,11 @@
           "source": "espn",
           "phase": "after",
           "espn": {
-            "apps": 20,
-            "starts": 20,
+            "apps": 21,
+            "starts": 21,
             "goals": 2,
             "assists": 0,
-            "minutes": 1800
+            "minutes": 1890
           }
         },
         {
@@ -845,11 +2016,20 @@
           "source": "wikipedia",
           "phase": "after",
           "wikipedia": {
-            "apps": 7,
-            "goals": 1,
-            "total_apps": 9,
-            "total_goals": 1
+            "apps": 15,
+            "goals": 2,
+            "total_apps": 17,
+            "total_goals": 2
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -3040,13 +4220,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "W",
-            "minutes_played": 1001,
-            "shots": 31,
-            "shots_on_target": 12,
-            "goals": 1,
-            "key_passes": 21,
-            "primary_assists": 3,
-            "goals_plus_primary_assists": 4
+            "minutes_played": 1548,
+            "shots": 48,
+            "shots_on_target": 19,
+            "goals": 4,
+            "key_passes": 32,
+            "primary_assists": 5,
+            "goals_plus_primary_assists": 9
           },
           "phase": "during"
         },
@@ -3183,10 +4363,24 @@
         },
         {
           "club": "Club América",
-          "end": null,
+          "end": 2026,
           "goals": null,
           "matches": null,
           "start": 2025
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
+        },
+        {
+          "club": "R.C. Lens",
+          "end": 2026,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ],
       "former_teams": [
@@ -3811,7 +5005,7 @@
         },
         {
           "club": "Colorado Rapids",
-          "end": null,
+          "end": 2022,
           "goals": null,
           "matches": null,
           "start": 2019
@@ -3822,6 +5016,13 @@
           "goals": 0,
           "matches": 2,
           "start": 2019
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         },
         {
           "club": "Neftchi Baku PFC",
@@ -4207,11 +5408,11 @@
           "source": "asa",
           "xgoals": {
             "general_position": "CB",
-            "minutes_played": 643,
+            "minutes_played": 912,
             "shots": 2,
             "shots_on_target": 1,
             "goals": 0,
-            "key_passes": 2,
+            "key_passes": 3,
             "primary_assists": 0,
             "goals_plus_primary_assists": 0
           },
@@ -4276,6 +5477,15 @@
             "assists": 0,
             "minutes": 180
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2023
         }
       ]
     },
@@ -4780,13 +5990,6 @@
           "start": null
         },
         {
-          "club": "Charlotte FC",
-          "end": 2022,
-          "goals": 0,
-          "matches": 23,
-          "start": null
-        },
-        {
           "club": "Portsmouth F.C.",
           "end": 2018,
           "goals": 2,
@@ -4813,6 +6016,13 @@
           "goals": 2,
           "matches": 50,
           "start": 2020
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": 0,
+          "matches": 23,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -5308,6 +6518,15 @@
             "minutes": 128
           }
         }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2025
+        }
       ]
     },
     {
@@ -5631,9 +6850,9 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 2,
+            "apps": 20,
             "goals": 0,
-            "total_apps": 2,
+            "total_apps": 20,
             "total_goals": 0
           }
         },
@@ -5720,10 +6939,10 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 36,
+            "apps": 360,
             "goals": 6,
-            "total_apps": 38,
-            "total_goals": 6
+            "total_apps": 380,
+            "total_goals": 60
           }
         },
         {
@@ -5809,10 +7028,10 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 46,
+            "apps": 460,
             "goals": 5,
-            "total_apps": 51,
-            "total_goals": 6
+            "total_apps": 510,
+            "total_goals": 60
           }
         },
         {
@@ -5928,10 +7147,10 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 41,
+            "apps": 410,
             "goals": 3,
-            "total_apps": 47,
-            "total_goals": 3
+            "total_apps": 470,
+            "total_goals": 30
           }
         },
         {
@@ -6017,9 +7236,9 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 30,
+            "apps": 300,
             "goals": 0,
-            "total_apps": 31,
+            "total_apps": 310,
             "total_goals": 0
           }
         },
@@ -6031,9 +7250,9 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 3,
+            "apps": 30,
             "goals": 0,
-            "total_apps": 5,
+            "total_apps": 50,
             "total_goals": 0
           }
         },
@@ -6090,10 +7309,10 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 35,
+            "apps": 350,
             "goals": 3,
-            "total_apps": 37,
-            "total_goals": 3
+            "total_apps": 370,
+            "total_goals": 30
           }
         },
         {
@@ -6149,9 +7368,9 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 27,
+            "apps": 270,
             "goals": 0,
-            "total_apps": 34,
+            "total_apps": 340,
             "total_goals": 0
           }
         },
@@ -6223,10 +7442,10 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 32,
+            "apps": 320,
             "goals": 2,
-            "total_apps": 37,
-            "total_goals": 2
+            "total_apps": 370,
+            "total_goals": 20
           }
         },
         {
@@ -6282,9 +7501,9 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 23,
+            "apps": 230,
             "goals": 0,
-            "total_apps": 23,
+            "total_apps": 230,
             "total_goals": 0
           }
         },
@@ -6296,9 +7515,9 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 9,
+            "apps": 90,
             "goals": 0,
-            "total_apps": 10,
+            "total_apps": 100,
             "total_goals": 0
           }
         },
@@ -6355,9 +7574,9 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 19,
+            "apps": 190,
             "goals": 0,
-            "total_apps": 22,
+            "total_apps": 220,
             "total_goals": 0
           }
         },
@@ -6414,10 +7633,10 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 34,
+            "apps": 340,
             "goals": 2,
-            "total_apps": 41,
-            "total_goals": 2
+            "total_apps": 410,
+            "total_goals": 20
           }
         },
         {
@@ -6458,10 +7677,10 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 35,
+            "apps": 350,
             "goals": 2,
-            "total_apps": 37,
-            "total_goals": 2
+            "total_apps": 370,
+            "total_goals": 20
           }
         },
         {
@@ -6517,10 +7736,10 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 38,
+            "apps": 380,
             "goals": 3,
-            "total_apps": 42,
-            "total_goals": 3
+            "total_apps": 420,
+            "total_goals": 30
           }
         },
         {
@@ -6576,9 +7795,9 @@
           "source": "wikipedia",
           "phase": "before",
           "wikipedia": {
-            "apps": 27,
+            "apps": 270,
             "goals": 0,
-            "total_apps": 29,
+            "total_apps": 290,
             "total_goals": 0
           }
         },
@@ -6912,13 +8131,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "DM",
-            "minutes_played": 2698,
-            "shots": 18,
+            "minutes_played": 3286,
+            "shots": 19,
             "shots_on_target": 7,
             "goals": 3,
-            "key_passes": 41,
-            "primary_assists": 5,
-            "goals_plus_primary_assists": 8
+            "key_passes": 52,
+            "primary_assists": 6,
+            "goals_plus_primary_assists": 9
           },
           "phase": "during"
         },
@@ -6989,6 +8208,13 @@
           "goals": null,
           "matches": null,
           "start": 2012
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2023
         }
       ],
       "former_teams": [
@@ -7218,7 +8444,7 @@
         "asa": {
           "birth_date": "2001-03-07",
           "nationality": "USA",
-          "position": "CM"
+          "position": "W"
         },
         "wikidata": {
           "birth_date": "2001-10-03",
@@ -7613,11 +8839,11 @@
           "source": "asa",
           "xgoals": {
             "general_position": "FB",
-            "minutes_played": 636,
-            "shots": 6,
-            "shots_on_target": 2,
+            "minutes_played": 859,
+            "shots": 9,
+            "shots_on_target": 3,
             "goals": 1,
-            "key_passes": 9,
+            "key_passes": 11,
             "primary_assists": 0,
             "goals_plus_primary_assists": 1
           },
@@ -7682,6 +8908,22 @@
             "assists": 2,
             "minutes": 637
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Philadelphia Union",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ]
     },
@@ -8678,11 +9920,11 @@
           "source": "espn",
           "phase": "after",
           "espn": {
-            "apps": 7,
-            "starts": 7,
+            "apps": 8,
+            "starts": 8,
             "goals": 1,
             "assists": 0,
-            "minutes": 617
+            "minutes": 707
           }
         }
       ],
@@ -8773,7 +10015,7 @@
         },
         {
           "club": "Charlotte FC",
-          "end": null,
+          "end": 2025,
           "goals": 0,
           "matches": 0,
           "start": 2023
@@ -9274,6 +10516,15 @@
             "total_apps": 5,
             "total_goals": 0
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2023
         }
       ]
     },
@@ -9927,11 +11178,11 @@
           "source": "asa",
           "xgoals": {
             "general_position": "DM",
-            "minutes_played": 1178,
-            "shots": 3,
-            "shots_on_target": 2,
+            "minutes_played": 1223,
+            "shots": 4,
+            "shots_on_target": 3,
             "goals": 1,
-            "key_passes": 8,
+            "key_passes": 9,
             "primary_assists": 0,
             "goals_plus_primary_assists": 1
           },
@@ -10008,10 +11259,17 @@
         },
         {
           "club": "Chicago Fire FC",
+          "end": 2020,
+          "goals": null,
+          "matches": null,
+          "start": 2017
+        },
+        {
+          "club": "Charlotte FC",
           "end": null,
           "goals": null,
           "matches": null,
-          "start": null
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -10907,7 +12165,7 @@
         },
         {
           "club": "Charlotte FC",
-          "end": null,
+          "end": 2024,
           "goals": null,
           "matches": null,
           "start": 2023
@@ -12311,11 +13569,11 @@
         "birth_date": "2000-03-05",
         "height_m": "181",
         "nationality": "Venezuela",
+        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Makoun.jpg",
         "position": "midfielder",
         "height": "5.0'7.0\"",
         "weight": "163.0 lb",
-        "current_team": "Anorthosis Famagusta",
-        "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/akh2ro1683193182.png"
+        "current_team": "Anorthosis Famagusta"
       },
       "bio_sources": {
         "asa": {
@@ -12329,6 +13587,7 @@
           "birth_date": "2000-03-05",
           "height_m": "181",
           "nationality": "Venezuela",
+          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Makoun.jpg",
           "position": "midfielder"
         },
         "thesportsdb": {
@@ -13181,6 +14440,27 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Inter Miami CF",
+          "end": 2021,
+          "goals": null,
+          "matches": null,
+          "start": 2020
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "New England Revolution",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -13223,11 +14503,11 @@
         "birth_date": "1992-08-20",
         "height_m": "169",
         "nationality": "Argentina",
+        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Cruz%201X0%20Sport%20Pernambucano%20BetNacional%202025%20%2854302495230%29%20Titi%20Ortiz.jpg",
         "position": "midfielder",
         "height": "5.0'7.0\"",
         "weight": "154.0 lb",
-        "current_team": "Sport Club do Recife",
-        "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/gqgfmc1647029000.png"
+        "current_team": "Sport Club do Recife"
       },
       "bio_sources": {
         "asa": {
@@ -13241,6 +14521,7 @@
           "birth_date": "1992-08-20",
           "height_m": "169",
           "nationality": "Argentina",
+          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Cruz%201X0%20Sport%20Pernambucano%20BetNacional%202025%20%2854302495230%29%20Titi%20Ortiz.jpg",
           "position": "midfielder"
         },
         "thesportsdb": {
@@ -14218,6 +15499,13 @@
           "goals": null,
           "matches": null,
           "start": 2017
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ]
     },
@@ -14802,6 +16090,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -15565,13 +16860,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "ST",
-            "minutes_played": 1240,
-            "shots": 29,
-            "shots_on_target": 14,
-            "goals": 6,
+            "minutes_played": 1386,
+            "shots": 31,
+            "shots_on_target": 15,
+            "goals": 7,
             "key_passes": 11,
             "primary_assists": 1,
-            "goals_plus_primary_assists": 7
+            "goals_plus_primary_assists": 8
           },
           "phase": "after"
         },
@@ -15612,6 +16907,41 @@
           "goals": null,
           "matches": null,
           "start": 2016
+        },
+        {
+          "club": "Nashville SC",
+          "end": 2021,
+          "goals": null,
+          "matches": null,
+          "start": 2020
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Atlanta United FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Vancouver Whitecaps FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2025
+        },
+        {
+          "club": "CF Montréal",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ],
       "former_teams": [
@@ -16774,10 +18104,24 @@
         },
         {
           "club": "LA Galaxy",
-          "end": null,
+          "end": 2020,
           "goals": null,
           "matches": null,
           "start": 2018
+        },
+        {
+          "club": "Portland Timbers",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ]
     },
@@ -17462,7 +18806,7 @@
           "source": "asa",
           "xgoals": {
             "general_position": "FB",
-            "minutes_played": 1557,
+            "minutes_played": 1828,
             "shots": 11,
             "shots_on_target": 4,
             "goals": 2,
@@ -17540,6 +18884,20 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "D.C. United",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ],
       "former_teams": [
@@ -18313,28 +19671,7 @@
       ],
       "wikidata_clubs": [
         {
-          "club": "Charlotte FC",
-          "end": null,
-          "goals": null,
-          "matches": null,
-          "start": null
-        },
-        {
-          "club": "Columbus Crew",
-          "end": null,
-          "goals": null,
-          "matches": null,
-          "start": null
-        },
-        {
-          "club": "Houston Dynamo FC",
-          "end": null,
-          "goals": null,
-          "matches": null,
-          "start": null
-        },
-        {
-          "club": "Nashville SC",
+          "club": "Philadelphia Union II",
           "end": null,
           "goals": null,
           "matches": null,
@@ -18342,17 +19679,38 @@
         },
         {
           "club": "Philadelphia Union",
-          "end": null,
+          "end": 2019,
           "goals": null,
           "matches": null,
-          "start": null
+          "start": 2017
         },
         {
-          "club": "Philadelphia Union II",
-          "end": null,
+          "club": "Nashville SC",
+          "end": 2020,
           "goals": null,
           "matches": null,
-          "start": null
+          "start": 2020
+        },
+        {
+          "club": "Houston Dynamo FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2021
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Columbus Crew",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ],
       "honours": [
@@ -18754,13 +20112,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "DM",
-            "minutes_played": 1597,
-            "shots": 12,
+            "minutes_played": 2201,
+            "shots": 17,
             "shots_on_target": 2,
             "goals": 0,
-            "key_passes": 8,
-            "primary_assists": 1,
-            "goals_plus_primary_assists": 1
+            "key_passes": 11,
+            "primary_assists": 2,
+            "goals_plus_primary_assists": 2
           },
           "phase": "during"
         },
@@ -18832,6 +20190,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ]
     },
@@ -19563,6 +20928,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2023
         }
       ],
       "former_teams": [
@@ -20351,7 +21723,7 @@
         },
         {
           "club": "Portland Timbers",
-          "end": null,
+          "end": 2024,
           "goals": null,
           "matches": null,
           "start": 2018
@@ -20369,6 +21741,13 @@
           "goals": null,
           "matches": null,
           "start": 2021
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ],
       "honours": [
@@ -21243,6 +22622,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -21529,6 +22915,22 @@
             "assists": 0,
             "minutes": 98
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2023
+        },
+        {
+          "club": "San Diego FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ],
       "former_teams": [
@@ -22530,10 +23932,17 @@
         },
         {
           "club": "Columbus Crew",
-          "end": null,
+          "end": 2021,
           "goals": null,
           "matches": null,
           "start": 2015
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2021
         }
       ],
       "former_teams": [
@@ -23589,13 +24998,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "FB",
-            "minutes_played": 1429,
-            "shots": 9,
+            "minutes_played": 1864,
+            "shots": 10,
             "shots_on_target": 2,
             "goals": 1,
-            "key_passes": 9,
-            "primary_assists": 2,
-            "goals_plus_primary_assists": 3
+            "key_passes": 10,
+            "primary_assists": 3,
+            "goals_plus_primary_assists": 4
           },
           "phase": "during"
         },
@@ -23693,6 +25102,13 @@
           "goals": null,
           "matches": null,
           "start": 2020
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ],
       "former_teams": [
@@ -24445,13 +25861,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "CB",
-            "minutes_played": 1535,
-            "shots": 8,
-            "shots_on_target": 2,
-            "goals": 1,
+            "minutes_played": 1972,
+            "shots": 13,
+            "shots_on_target": 3,
+            "goals": 2,
             "key_passes": 0,
             "primary_assists": 0,
-            "goals_plus_primary_assists": 1
+            "goals_plus_primary_assists": 2
           },
           "phase": "during"
         },
@@ -24519,10 +25935,24 @@
       "wikidata_clubs": [
         {
           "club": "New England Revolution",
-          "end": null,
+          "end": 2024,
           "goals": null,
           "matches": null,
           "start": 2020
+        },
+        {
+          "club": "St. Louis City SC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ],
       "honours": [
@@ -25061,13 +26491,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "ST",
-            "minutes_played": 2495,
-            "shots": 48,
-            "shots_on_target": 25,
-            "goals": 14,
-            "key_passes": 20,
-            "primary_assists": 2,
-            "goals_plus_primary_assists": 16
+            "minutes_played": 3121,
+            "shots": 66,
+            "shots_on_target": 36,
+            "goals": 16,
+            "key_passes": 25,
+            "primary_assists": 3,
+            "goals_plus_primary_assists": 19
           },
           "phase": "during"
         },
@@ -25197,6 +26627,13 @@
           "goals": 0,
           "matches": 4,
           "start": 2023
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ]
     },
@@ -25534,6 +26971,15 @@
             "assists": 0,
             "minutes": 172
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ]
     },
@@ -26415,13 +27861,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "FB",
-            "minutes_played": 1705,
-            "shots": 14,
-            "shots_on_target": 3,
-            "goals": 0,
-            "key_passes": 10,
+            "minutes_played": 2009,
+            "shots": 15,
+            "shots_on_target": 4,
+            "goals": 1,
+            "key_passes": 12,
             "primary_assists": 0,
-            "goals_plus_primary_assists": 0
+            "goals_plus_primary_assists": 1
           },
           "phase": "after"
         },
@@ -26473,32 +27919,39 @@
       ],
       "wikidata_clubs": [
         {
-          "club": "CF Montréal",
+          "club": "Toronto FC II",
           "end": null,
           "goals": null,
           "matches": null,
           "start": null
         },
         {
-          "club": "Charlotte FC",
-          "end": null,
+          "club": "Toronto FC",
+          "end": 2024,
           "goals": null,
           "matches": null,
-          "start": null
+          "start": 2020
+        },
+        {
+          "club": "CF Montréal",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         },
         {
           "club": "Red Bull New York",
           "end": null,
           "goals": null,
           "matches": null,
-          "start": null
-        },
-        {
-          "club": "Toronto FC II",
-          "end": null,
-          "goals": null,
-          "matches": null,
-          "start": null
+          "start": 2026
         }
       ],
       "former_teams": [
@@ -27787,6 +29240,13 @@
           "goals": null,
           "matches": null,
           "start": 2015
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ],
       "former_teams": [
@@ -28250,13 +29710,6 @@
       ],
       "wikidata_clubs": [
         {
-          "club": "Charlotte FC",
-          "end": null,
-          "goals": null,
-          "matches": null,
-          "start": null
-        },
-        {
           "club": "Poland national under-20 football team",
           "end": null,
           "goals": null,
@@ -28269,6 +29722,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ]
     },
@@ -29051,6 +30511,13 @@
           "goals": 2,
           "matches": 34,
           "start": 2018
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -30333,7 +31800,7 @@
         },
         {
           "club": "Charlotte FC",
-          "end": null,
+          "end": 2024,
           "goals": null,
           "matches": null,
           "start": 2023
@@ -30344,6 +31811,20 @@
           "goals": null,
           "matches": null,
           "start": 2023
+        },
+        {
+          "club": "Atromitos F.C.",
+          "end": 2026,
+          "goals": null,
+          "matches": null,
+          "start": 2025
+        },
+        {
+          "club": "Atromitos F.C.",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ],
       "former_teams": [
@@ -31116,6 +32597,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ]
     },
@@ -32133,7 +33621,7 @@
         },
         {
           "club": "Charlotte FC",
-          "end": null,
+          "end": 2023,
           "goals": null,
           "matches": null,
           "start": 2022
@@ -33807,7 +35295,7 @@
         },
         {
           "club": "Columbus Crew",
-          "end": null,
+          "end": 2019,
           "goals": null,
           "matches": null,
           "start": 2011
@@ -33818,6 +35306,34 @@
           "goals": null,
           "matches": null,
           "start": 2014
+        },
+        {
+          "club": "Orlando City SC",
+          "end": 2018,
+          "goals": null,
+          "matches": null,
+          "start": 2018
+        },
+        {
+          "club": "Atlanta United FC",
+          "end": 2019,
+          "goals": null,
+          "matches": null,
+          "start": 2019
+        },
+        {
+          "club": "Real Salt Lake",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2020
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2023
         }
       ],
       "former_teams": [
@@ -34721,6 +36237,27 @@
           "goals": null,
           "matches": null,
           "start": 2016
+        },
+        {
+          "club": "Orlando City SC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2020
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Houston Dynamo FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ],
       "former_teams": [
@@ -35571,10 +37108,10 @@
           "source": "wikipedia",
           "phase": "after",
           "wikipedia": {
-            "apps": 4,
+            "apps": 9,
             "goals": 0,
-            "total_apps": 5,
-            "total_goals": 0
+            "total_apps": 16,
+            "total_goals": 2
           }
         }
       ],
@@ -35620,6 +37157,13 @@
           "goals": null,
           "matches": null,
           "start": 2016
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -36785,10 +38329,10 @@
           "source": "wikipedia",
           "phase": "after",
           "wikipedia": {
-            "apps": 9,
-            "goals": 1,
-            "total_apps": 10,
-            "total_goals": 1
+            "apps": 14,
+            "goals": 5,
+            "total_apps": 15,
+            "total_goals": 5
           }
         }
       ],
@@ -36802,7 +38346,7 @@
         },
         {
           "club": "Jagiellonia Białystok",
-          "end": null,
+          "end": 2019,
           "goals": null,
           "matches": null,
           "start": 2014
@@ -36820,6 +38364,48 @@
           "goals": null,
           "matches": null,
           "start": 2015
+        },
+        {
+          "club": "PAOK FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2019
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Hellas Verona FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Panathinaikos F.C.",
+          "end": 2026,
+          "goals": null,
+          "matches": null,
+          "start": 2025
+        },
+        {
+          "club": "RTS Widzew Łódź",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ],
       "former_teams": [
@@ -37361,6 +38947,29 @@
             "assists": 0,
             "minutes": 41
           }
+        },
+        {
+          "season": 2026,
+          "season_label": "2026",
+          "team": "Athletico Paranaense",
+          "league": "Série A",
+          "source": "wikipedia",
+          "phase": "during",
+          "wikipedia": {
+            "apps": 9,
+            "goals": 2,
+            "total_apps": 11,
+            "total_goals": 2
+          }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ]
     },
@@ -37575,6 +39184,15 @@
             "assists": 0,
             "minutes": 270
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ]
     },
@@ -38184,7 +39802,7 @@
           "source": "asa",
           "xgoals": {
             "general_position": "GK",
-            "minutes_played": 3166,
+            "minutes_played": 3872,
             "shots": 0,
             "shots_on_target": 0,
             "goals": 0,
@@ -38232,6 +39850,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -39087,13 +40712,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "W",
-            "minutes_played": 1412,
-            "shots": 35,
-            "shots_on_target": 21,
-            "goals": 5,
-            "key_passes": 15,
-            "primary_assists": 3,
-            "goals_plus_primary_assists": 8
+            "minutes_played": 1912,
+            "shots": 47,
+            "shots_on_target": 28,
+            "goals": 11,
+            "key_passes": 23,
+            "primary_assists": 5,
+            "goals_plus_primary_assists": 16
           },
           "phase": "during"
         },
@@ -39175,13 +40800,6 @@
       ],
       "wikidata_clubs": [
         {
-          "club": "Charlotte FC",
-          "end": null,
-          "goals": null,
-          "matches": null,
-          "start": null
-        },
-        {
           "club": "Israel national under-16 football team",
           "end": null,
           "goals": null,
@@ -39236,6 +40854,13 @@
           "goals": 1,
           "matches": 9,
           "start": 2021
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ],
       "former_teams": [
@@ -40235,8 +41860,8 @@
           "source": "asa",
           "xgoals": {
             "general_position": "DM",
-            "minutes_played": 1270,
-            "shots": 9,
+            "minutes_played": 1424,
+            "shots": 10,
             "shots_on_target": 0,
             "goals": 0,
             "key_passes": 11,
@@ -40313,6 +41938,20 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "San Diego FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2025
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ],
       "former_teams": [
@@ -41003,6 +42642,34 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Austin FC",
+          "end": 2021,
+          "goals": null,
+          "matches": null,
+          "start": 2021
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Houston Dynamo FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Nashville SC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ],
       "former_teams": [
@@ -41122,13 +42789,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "CB",
-            "minutes_played": 2125,
-            "shots": 17,
-            "shots_on_target": 5,
+            "minutes_played": 2831,
+            "shots": 23,
+            "shots_on_target": 6,
             "goals": 2,
-            "key_passes": 4,
-            "primary_assists": 0,
-            "goals_plus_primary_assists": 2
+            "key_passes": 7,
+            "primary_assists": 1,
+            "goals_plus_primary_assists": 3
           },
           "phase": "during"
         },
@@ -41191,6 +42858,15 @@
             "assists": 0,
             "minutes": 90
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ]
     },
@@ -42356,11 +44032,11 @@
           "source": "asa",
           "xgoals": {
             "general_position": "FB",
-            "minutes_played": 2372,
+            "minutes_played": 3015,
             "shots": 3,
             "shots_on_target": 0,
             "goals": 0,
-            "key_passes": 9,
+            "key_passes": 15,
             "primary_assists": 0,
             "goals_plus_primary_assists": 0
           },
@@ -42475,6 +44151,13 @@
           "goals": null,
           "matches": null,
           "start": 2015
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -42567,8 +44250,8 @@
           "source": "asa",
           "xgoals": {
             "general_position": "W",
-            "minutes_played": 18,
-            "shots": 0,
+            "minutes_played": 29,
+            "shots": 1,
             "shots_on_target": 0,
             "goals": 0,
             "key_passes": 0,
@@ -42932,6 +44615,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2023
         }
       ]
     },
@@ -42947,7 +44637,7 @@
         "birth_date": "2003-02-23",
         "height_m": "181",
         "nationality": "Serbia",
-        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NCFC%20vs%20Charlotte%20%282025%20US%20Open%20Cup%29%20078%20%28Petkovi%C4%87%29.jpg",
+        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikola%20Petkovi%C4%87%20%282025%29.jpg",
         "position": "midfielder",
         "current_team": "Seattle Sounders",
         "height": "5' 11\"",
@@ -42963,7 +44653,7 @@
           "birth_date": "2003-02-23",
           "height_m": "181",
           "nationality": "Serbia",
-          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NCFC%20vs%20Charlotte%20%282025%20US%20Open%20Cup%29%20078%20%28Petkovi%C4%87%29.jpg",
+          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikola%20Petkovi%C4%87%20%282025%29.jpg",
           "position": "midfielder"
         },
         "thesportsdb": {
@@ -43358,6 +45048,22 @@
           }
         }
       ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2024
+        },
+        {
+          "club": "Seattle Sounders FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
+        }
+      ],
       "former_teams": [
         {
           "departed": "2024",
@@ -43642,6 +45348,15 @@
             "assists": 0,
             "minutes": 41
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ]
     },
@@ -44375,13 +46090,6 @@
           "start": 1998
         },
         {
-          "club": "Mérida UD",
-          "end": 2000,
-          "goals": 0,
-          "matches": 69,
-          "start": 1998
-        },
-        {
           "club": "Club Atlético Osasuna",
           "end": 2001,
           "goals": 0,
@@ -45016,7 +46724,7 @@
           "source": "asa",
           "xgoals": {
             "general_position": "GK",
-            "minutes_played": 312,
+            "minutes_played": 610,
             "shots": 0,
             "shots_on_target": 0,
             "goals": 0,
@@ -45120,6 +46828,13 @@
           "goals": null,
           "matches": null,
           "start": 2024
+        },
+        {
+          "club": "San Diego FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ],
       "former_teams": [
@@ -45634,9 +47349,9 @@
           "source": "wikipedia",
           "phase": "after",
           "wikipedia": {
-            "apps": 0,
+            "apps": 3,
             "goals": 0,
-            "total_apps": 0,
+            "total_apps": 3,
             "total_goals": 0
           }
         }
@@ -46451,13 +48166,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "AM",
-            "minutes_played": 3009,
-            "shots": 61,
-            "shots_on_target": 24,
-            "goals": 13,
-            "key_passes": 56,
-            "primary_assists": 8,
-            "goals_plus_primary_assists": 21
+            "minutes_played": 3704,
+            "shots": 77,
+            "shots_on_target": 29,
+            "goals": 15,
+            "key_passes": 77,
+            "primary_assists": 11,
+            "goals_plus_primary_assists": 26
           },
           "phase": "during"
         },
@@ -46514,6 +48229,20 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Olympiacos F.C.",
+          "end": 2026,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ],
       "former_teams": [
@@ -46550,7 +48279,7 @@
       },
       "bio": {
         "birth_date": "1998-08-30",
-        "nationality": "Ireland",
+        "nationality": "Republic of Ireland",
         "position": "midfielder",
         "height": "5.0'11.0\"",
         "weight": "161.0 lb",
@@ -46567,7 +48296,7 @@
         },
         "wikidata": {
           "birth_date": "1998-08-30",
-          "nationality": "Ireland",
+          "nationality": "Republic of Ireland",
           "position": "midfielder"
         },
         "thesportsdb": {
@@ -46718,6 +48447,15 @@
             "minutes": 0
           }
         }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        }
       ]
     },
     {
@@ -46818,13 +48556,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "W",
-            "minutes_played": 935,
-            "shots": 19,
-            "shots_on_target": 4,
-            "goals": 2,
-            "key_passes": 7,
+            "minutes_played": 1168,
+            "shots": 25,
+            "shots_on_target": 7,
+            "goals": 5,
+            "key_passes": 8,
             "primary_assists": 2,
-            "goals_plus_primary_assists": 4
+            "goals_plus_primary_assists": 7
           },
           "phase": "during"
         },
@@ -48711,6 +50449,13 @@
           "goals": 12,
           "matches": 32,
           "start": 2018
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2024,
+          "goals": null,
+          "matches": null,
+          "start": 2023
         }
       ],
       "former_teams": [
@@ -49356,6 +51101,13 @@
           "goals": null,
           "matches": null,
           "start": null
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ]
     },
@@ -51466,9 +53218,9 @@
         },
         {
           "club": "United States men's national soccer team",
-          "end": null,
+          "end": 2026,
           "goals": 1,
-          "matches": 50,
+          "matches": 86,
           "start": 2010
         },
         {
@@ -51487,9 +53239,9 @@
         },
         {
           "club": "Charlotte FC",
-          "end": null,
-          "goals": null,
-          "matches": null,
+          "end": 2026,
+          "goals": 1,
+          "matches": 57,
           "start": 2024
         }
       ],
@@ -51805,13 +53557,13 @@
           "source": "asa",
           "xgoals": {
             "general_position": "W",
-            "minutes_played": 316,
-            "shots": 5,
+            "minutes_played": 432,
+            "shots": 6,
             "shots_on_target": 3,
             "goals": 0,
-            "key_passes": 2,
-            "primary_assists": 0,
-            "goals_plus_primary_assists": 0
+            "key_passes": 5,
+            "primary_assists": 2,
+            "goals_plus_primary_assists": 2
           },
           "phase": "during"
         },
@@ -51874,6 +53626,15 @@
             "assists": 0,
             "minutes": 157
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2024
         }
       ]
     },
@@ -52257,6 +54018,15 @@
             "minutes": 429
           }
         }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2023
+        }
       ]
     },
     {
@@ -52270,7 +54040,7 @@
       "bio": {
         "birth_date": "1992-11-10",
         "height_m": "180",
-        "nationality": "United Kingdom",
+        "nationality": "Ivory Coast",
         "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Wilfried%20Zaha%20NYCFC%20v%20Charlotte%2020%20Sep%202025-022%20%28cropped%29.jpg",
         "position": "wing half",
         "height": "5.0'11.0\"",
@@ -52288,7 +54058,7 @@
         "wikidata": {
           "birth_date": "1992-11-10",
           "height_m": "180",
-          "nationality": "United Kingdom",
+          "nationality": "Ivory Coast",
           "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Wilfried%20Zaha%20NYCFC%20v%20Charlotte%2020%20Sep%202025-022%20%28cropped%29.jpg",
           "position": "wing half"
         },
@@ -54068,8 +55838,8 @@
           "source": "asa",
           "xgoals": {
             "general_position": "FB",
-            "minutes_played": 928,
-            "shots": 2,
+            "minutes_played": 991,
+            "shots": 3,
             "shots_on_target": 1,
             "goals": 1,
             "key_passes": 3,
@@ -55077,9 +56847,9 @@
           "source": "wikipedia",
           "phase": "after",
           "wikipedia": {
-            "apps": 12,
+            "apps": 16,
             "goals": 0,
-            "total_apps": 14,
+            "total_apps": 20,
             "total_goals": 0
           }
         }
@@ -55140,6 +56910,27 @@
           "goals": 1,
           "matches": 13,
           "start": 2015
+        },
+        {
+          "club": "Vancouver Whitecaps FC",
+          "end": 2020,
+          "goals": null,
+          "matches": null,
+          "start": 2017
+        },
+        {
+          "club": "D.C. United",
+          "end": 2021,
+          "goals": null,
+          "matches": null,
+          "start": 2020
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2022,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [

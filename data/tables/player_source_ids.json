@@ -105,6 +105,20 @@
     "verified": true
   },
   {
+    "player_id": "2lqRRdD0qr",
+    "source": "asa",
+    "source_player_id": "2lqRRdD0qr",
+    "match_method": "asa",
+    "verified": true
+  },
+  {
+    "player_id": "2lqRRdD0qr",
+    "source": "espn",
+    "source_player_id": "176562",
+    "match_method": "roster:name",
+    "verified": false
+  },
+  {
     "player_id": "315V60b59x",
     "source": "apifootball",
     "source_player_id": "19023",

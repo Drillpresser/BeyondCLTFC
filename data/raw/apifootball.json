@@ -6,6 +6,24 @@
       2024
     ],
     "id": 122756,
+    "profile": {
+      "age": 32,
+      "birth": {
+        "country": "Spain",
+        "date": "1994-12-16",
+        "place": "El Astillero"
+      },
+      "firstname": "Sergio",
+      "height": "171 cm",
+      "id": 122756,
+      "lastname": "Ruiz Alonso",
+      "name": "Sergio Ruiz",
+      "nationality": "Spain",
+      "number": 8,
+      "photo": "https://media.api-sports.io/football/players/122756.png",
+      "position": "Midfielder",
+      "weight": "70 kg"
+    },
     "seasons": [
       {
         "apps": 19,
@@ -106,6 +124,24 @@
       2024
     ],
     "id": 127793,
+    "profile": {
+      "age": 24,
+      "birth": {
+        "country": "USA",
+        "date": "2002-01-06",
+        "place": "San Diego"
+      },
+      "firstname": "Christopher",
+      "height": "178 cm",
+      "id": 127793,
+      "lastname": "Hegardt",
+      "name": "C. Hegardt",
+      "nationality": "USA",
+      "number": 10,
+      "photo": "https://media.api-sports.io/football/players/127793.png",
+      "position": "Midfielder",
+      "weight": "75 kg"
+    },
     "seasons": [
       {
         "apps": 14,
@@ -226,6 +262,24 @@
       2024
     ],
     "id": 136138,
+    "profile": {
+      "age": 25,
+      "birth": {
+        "country": "Israel",
+        "date": "2001-10-03",
+        "place": "Petach Tikva"
+      },
+      "firstname": "Liel",
+      "height": "172",
+      "id": 136138,
+      "lastname": "Abada",
+      "name": "L. Abada",
+      "nationality": "Israel",
+      "number": 11,
+      "photo": "https://media.api-sports.io/football/players/136138.png",
+      "position": "Midfielder",
+      "weight": "68"
+    },
     "seasons": [
       {
         "apps": 34,
@@ -416,6 +470,24 @@
       2024
     ],
     "id": 14356,
+    "profile": {
+      "age": 34,
+      "birth": {
+        "country": "Croatia",
+        "date": "1992-07-24",
+        "place": "Zagreb"
+      },
+      "firstname": "Kristijan",
+      "height": "188",
+      "id": 14356,
+      "lastname": "Kahlina",
+      "name": "K. Kahlina",
+      "nationality": "Croatia",
+      "number": 1,
+      "photo": "https://media.api-sports.io/football/players/14356.png",
+      "position": "Goalkeeper",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 31,
@@ -516,6 +588,24 @@
       2024
     ],
     "id": 16360,
+    "profile": {
+      "age": 28,
+      "birth": {
+        "country": "Ecuador",
+        "date": "1998-08-21",
+        "place": "Jujan"
+      },
+      "firstname": "Alan Steven",
+      "height": "176",
+      "id": 16360,
+      "lastname": "Franco Palma",
+      "name": "A. Franco",
+      "nationality": "Ecuador",
+      "number": 21,
+      "photo": "https://media.api-sports.io/football/players/16360.png",
+      "position": "Midfielder",
+      "weight": "67"
+    },
     "seasons": [
       {
         "apps": 15,
@@ -726,6 +816,24 @@
       2024
     ],
     "id": 16470,
+    "profile": {
+      "age": 27,
+      "birth": {
+        "country": "Ecuador",
+        "date": "1999-08-05",
+        "place": "Manta"
+      },
+      "firstname": "Jordy José",
+      "height": "176",
+      "id": 16470,
+      "lastname": "Alcívar Macías",
+      "name": "J. Alcívar",
+      "nationality": "Ecuador",
+      "number": 6,
+      "photo": "https://media.api-sports.io/football/players/16470.png",
+      "position": "Midfielder",
+      "weight": "76"
+    },
     "seasons": [
       {
         "apps": 20,
@@ -886,6 +994,24 @@
       2024
     ],
     "id": 17365,
+    "profile": {
+      "age": 31,
+      "birth": {
+        "country": "England",
+        "date": "1995-08-19",
+        "place": "Welwyn Garden City"
+      },
+      "firstname": "Harry Stefano",
+      "height": "183",
+      "id": 17365,
+      "lastname": "Toffolo",
+      "name": "H. Toffolo",
+      "nationality": "England",
+      "number": 15,
+      "photo": "https://media.api-sports.io/football/players/17365.png",
+      "position": "Defender",
+      "weight": "71"
+    },
     "seasons": [
       {
         "apps": 19,
@@ -1036,6 +1162,24 @@
       2024
     ],
     "id": 1747,
+    "profile": {
+      "age": 38,
+      "birth": {
+        "country": "Scotland",
+        "date": "1988-11-01",
+        "place": "Livingston"
+      },
+      "firstname": "Scott Harry Nathaniel",
+      "height": "178",
+      "id": 1747,
+      "lastname": "Arfield",
+      "name": "S. Arfield",
+      "nationality": "Canada",
+      "number": 37,
+      "photo": "https://media.api-sports.io/football/players/1747.png",
+      "position": "Midfielder",
+      "weight": "70"
+    },
     "seasons": [
       {
         "apps": 31,
@@ -1172,6 +1316,24 @@
   "175037": {
     "checked": [],
     "id": 175037,
+    "profile": {
+      "age": 25,
+      "birth": {
+        "country": "France",
+        "date": "2001-10-29",
+        "place": "Rouen"
+      },
+      "firstname": "Adilson",
+      "height": "185",
+      "id": 175037,
+      "lastname": "Malanda",
+      "name": "A. Malanda",
+      "nationality": "France",
+      "number": 29,
+      "photo": "https://media.api-sports.io/football/players/175037.png",
+      "position": "Defender",
+      "weight": "75"
+    },
     "seasons": [
       {
         "apps": 1,
@@ -1252,6 +1414,24 @@
       2024
     ],
     "id": 18773,
+    "profile": {
+      "age": 40,
+      "birth": {
+        "country": "Austria",
+        "date": "1986-04-07",
+        "place": "Neunkirchen"
+      },
+      "firstname": "Christian",
+      "height": "187 cm",
+      "id": 18773,
+      "lastname": "Fuchs",
+      "name": "C. Fuchs",
+      "nationality": "Austria",
+      "number": null,
+      "photo": "https://media.api-sports.io/football/players/18773.png",
+      "position": "Defender",
+      "weight": "89 kg"
+    },
     "seasons": [
       {
         "apps": 1,
@@ -1272,6 +1452,24 @@
       2024
     ],
     "id": 18926,
+    "profile": {
+      "age": 36,
+      "birth": {
+        "country": "England",
+        "date": "1990-04-01",
+        "place": "Nantwich"
+      },
+      "firstname": "Ashley Roy",
+      "height": "175",
+      "id": 18926,
+      "lastname": "Westwood",
+      "name": "A. Westwood",
+      "nationality": "England",
+      "number": 8,
+      "photo": "https://media.api-sports.io/football/players/18926.png",
+      "position": "Midfielder",
+      "weight": "80"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -1362,6 +1560,24 @@
       2024
     ],
     "id": 19023,
+    "profile": {
+      "age": 39,
+      "birth": {
+        "country": "USA",
+        "date": "1987-10-05",
+        "place": "St. Louis"
+      },
+      "firstname": "Timothy Michael",
+      "height": "185",
+      "id": 19023,
+      "lastname": "Ream",
+      "name": "T. Ream",
+      "nationality": "USA",
+      "number": 3,
+      "photo": "https://media.api-sports.io/football/players/19023.png",
+      "position": "Defender",
+      "weight": "80"
+    },
     "seasons": [
       {
         "apps": 33,
@@ -1552,6 +1768,24 @@
       2024
     ],
     "id": 19026,
+    "profile": {
+      "age": 28,
+      "birth": {
+        "country": "USA",
+        "date": "1998-05-23",
+        "place": "San Diego"
+      },
+      "firstname": "Lucas Daniel",
+      "height": "178",
+      "id": 19026,
+      "lastname": "de la Torre",
+      "name": "L. de la Torre",
+      "nationality": "USA",
+      "number": 17,
+      "photo": "https://media.api-sports.io/football/players/19026.png",
+      "position": "Midfielder",
+      "weight": "63"
+    },
     "seasons": [
       {
         "apps": 34,
@@ -1712,6 +1946,24 @@
       2024
     ],
     "id": 19280,
+    "profile": {
+      "age": 35,
+      "birth": {
+        "country": "England",
+        "date": "1991-12-20",
+        "place": "Coventry"
+      },
+      "firstname": "Jamie Charles Stuart",
+      "height": "175",
+      "id": 19280,
+      "lastname": "Paterson",
+      "name": "J. Paterson",
+      "nationality": "England",
+      "number": 35,
+      "photo": "https://media.api-sports.io/football/players/19280.png",
+      "position": "Attacker",
+      "weight": "66"
+    },
     "seasons": [
       {
         "apps": 24,
@@ -1852,6 +2104,24 @@
       2024
     ],
     "id": 1932,
+    "profile": {
+      "age": 32,
+      "birth": {
+        "country": "Finland",
+        "date": "1994-07-13",
+        "place": "Turku"
+      },
+      "firstname": "Jere Juhani",
+      "height": "177",
+      "id": 1932,
+      "lastname": "Uronen",
+      "name": "J. Uronen",
+      "nationality": "Finland",
+      "number": 21,
+      "photo": "https://media.api-sports.io/football/players/1932.png",
+      "position": "Defender",
+      "weight": "69"
+    },
     "seasons": [
       {
         "apps": 11,
@@ -2012,6 +2282,24 @@
       2024
     ],
     "id": 194846,
+    "profile": {
+      "age": 28,
+      "birth": {
+        "country": "USA",
+        "date": "1998-06-25",
+        "place": "New York City"
+      },
+      "firstname": "Frederick Henry",
+      "height": "193",
+      "id": 194846,
+      "lastname": "Kessler",
+      "name": "H. Kessler",
+      "nationality": "USA",
+      "number": 22,
+      "photo": "https://media.api-sports.io/football/players/194846.png",
+      "position": "Defender",
+      "weight": "84"
+    },
     "seasons": [
       {
         "apps": 22,
@@ -2162,6 +2450,24 @@
       2024
     ],
     "id": 19551,
+    "profile": {
+      "age": 34,
+      "birth": {
+        "country": "England",
+        "date": "1992-06-05",
+        "place": "St Albans"
+      },
+      "firstname": "Nathan William",
+      "height": "180",
+      "id": 19551,
+      "lastname": "Byrne",
+      "name": "N. Byrne",
+      "nationality": "England",
+      "number": 14,
+      "photo": "https://media.api-sports.io/football/players/19551.png",
+      "position": "Defender",
+      "weight": "84"
+    },
     "seasons": [
       {
         "apps": 5,
@@ -2242,6 +2548,24 @@
       2024
     ],
     "id": 197736,
+    "profile": {
+      "age": 25,
+      "birth": {
+        "country": "Portugal",
+        "date": "2001-03-08",
+        "place": null
+      },
+      "firstname": "Iuri António",
+      "height": "191",
+      "id": 197736,
+      "lastname": "Teixeira Tavares",
+      "name": "Iuri Tavares",
+      "nationality": "Cape Verde",
+      "number": 38,
+      "photo": "https://media.api-sports.io/football/players/197736.png",
+      "position": "Attacker",
+      "weight": "74"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -2352,6 +2676,24 @@
       2024
     ],
     "id": 19856,
+    "profile": {
+      "age": 29,
+      "birth": {
+        "country": "England",
+        "date": "1997-02-08",
+        "place": "London"
+      },
+      "firstname": "Anton Charles",
+      "height": "187 cm",
+      "id": 19856,
+      "lastname": "Walkes",
+      "name": "A. Walkes",
+      "nationality": "England",
+      "number": null,
+      "photo": "https://media.api-sports.io/football/players/19856.png",
+      "position": "Defender",
+      "weight": "82 kg"
+    },
     "seasons": [
       {
         "apps": 1,
@@ -2372,6 +2714,24 @@
       2024
     ],
     "id": 201707,
+    "profile": {
+      "age": 22,
+      "birth": {
+        "country": "Canada",
+        "date": "2004-06-16",
+        "place": "North York"
+      },
+      "firstname": "Jahkeele Stanford Jack",
+      "height": "171",
+      "id": 201707,
+      "lastname": "Marshall-Rutty",
+      "name": "J. Marshall-Rutty",
+      "nationality": "Canada",
+      "number": 3,
+      "photo": "https://media.api-sports.io/football/players/201707.png",
+      "position": "Defender",
+      "weight": "70"
+    },
     "seasons": [
       {
         "apps": 17,
@@ -2512,6 +2872,24 @@
       2024
     ],
     "id": 207033,
+    "profile": {
+      "age": 24,
+      "birth": {
+        "country": "USA",
+        "date": "2002-09-27",
+        "place": "Burlington"
+      },
+      "firstname": "Adam Edouard",
+      "height": null,
+      "id": 207033,
+      "lastname": "Armour",
+      "name": "A. Armour",
+      "nationality": "USA",
+      "number": 3,
+      "photo": "https://media.api-sports.io/football/players/207033.png",
+      "position": "Defender",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 5,
@@ -2592,6 +2970,24 @@
       2024
     ],
     "id": 2198,
+    "profile": {
+      "age": 30,
+      "birth": {
+        "country": "France",
+        "date": "1996-09-24",
+        "place": "Paris"
+      },
+      "firstname": "Souleyman Keli",
+      "height": "183",
+      "id": 2198,
+      "lastname": "Doumbia",
+      "name": "S. Doumbia",
+      "nationality": "Côte d'Ivoire",
+      "number": 15,
+      "photo": "https://media.api-sports.io/football/players/2198.png",
+      "position": "Defender",
+      "weight": "73"
+    },
     "seasons": [
       {
         "apps": 24,
@@ -2692,6 +3088,24 @@
       2024
     ],
     "id": 22173,
+    "profile": {
+      "age": 29,
+      "birth": {
+        "country": "France",
+        "date": "1997-03-12",
+        "place": "Châtenay-Malabry"
+      },
+      "firstname": "Allan Irénée",
+      "height": "173",
+      "id": 22173,
+      "lastname": "Saint-Maximin",
+      "name": "A. Saint-Maximin",
+      "nationality": "France",
+      "number": 10,
+      "photo": "https://media.api-sports.io/football/players/22173.png",
+      "position": "Midfielder",
+      "weight": "67"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -2832,6 +3246,24 @@
       2024
     ],
     "id": 2385,
+    "profile": {
+      "age": 29,
+      "birth": {
+        "country": "Poland",
+        "date": "1997-01-23",
+        "place": "Rawicz"
+      },
+      "firstname": "Karol Grzegorz",
+      "height": "184",
+      "id": 2385,
+      "lastname": "Świderski",
+      "name": "K. Świderski",
+      "nationality": "Poland",
+      "number": 28,
+      "photo": "https://media.api-sports.io/football/players/2385.png",
+      "position": "Attacker",
+      "weight": "77"
+    },
     "seasons": [
       {
         "apps": 30,
@@ -3042,6 +3474,24 @@
       2024
     ],
     "id": 2432,
+    "profile": {
+      "age": 33,
+      "birth": {
+        "country": "Peru",
+        "date": "1993-09-17",
+        "place": "Chiclayo"
+      },
+      "firstname": "José Yordy",
+      "height": "169",
+      "id": 2432,
+      "lastname": "Reyna Serna",
+      "name": "Y. Reyna",
+      "nationality": "Peru",
+      "number": 10,
+      "photo": "https://media.api-sports.io/football/players/2432.png",
+      "position": "Midfielder",
+      "weight": "68"
+    },
     "seasons": [
       {
         "apps": 12,
@@ -3162,6 +3612,24 @@
       2024
     ],
     "id": 26434,
+    "profile": {
+      "age": 28,
+      "birth": {
+        "country": "USA",
+        "date": "1998-03-02",
+        "place": "Austin"
+      },
+      "firstname": "Orrin McKinze",
+      "height": "181 cm",
+      "id": 26434,
+      "lastname": "Gaines II",
+      "name": "M. Gaines",
+      "nationality": "USA",
+      "number": 98,
+      "photo": "https://media.api-sports.io/football/players/26434.png",
+      "position": "Attacker",
+      "weight": "74 kg"
+    },
     "seasons": [
       {
         "apps": 24,
@@ -3312,6 +3780,24 @@
       2024
     ],
     "id": 279795,
+    "profile": {
+      "age": 24,
+      "birth": {
+        "country": "Brazil",
+        "date": "2002-08-19",
+        "place": "Sapucaia do Sul"
+      },
+      "firstname": "Vinicius",
+      "height": "178 cm",
+      "id": 279795,
+      "lastname": "Silveira de Mello",
+      "name": "Vinicius Mello",
+      "nationality": "Brazil",
+      "number": 99,
+      "photo": "https://media.api-sports.io/football/players/279795.png",
+      "position": "Midfielder",
+      "weight": "84 kg"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -3452,6 +3938,24 @@
       2024
     ],
     "id": 290894,
+    "profile": {
+      "age": 24,
+      "birth": {
+        "country": "England",
+        "date": "2002-09-18",
+        "place": "London"
+      },
+      "firstname": "Tyger",
+      "height": "185",
+      "id": 290894,
+      "lastname": "Smalls",
+      "name": "Tyger Smalls",
+      "nationality": "England",
+      "number": 25,
+      "photo": "https://media.api-sports.io/football/players/290894.png",
+      "position": "Attacker",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 15,
@@ -3492,6 +3996,24 @@
       2024
     ],
     "id": 304119,
+    "profile": {
+      "age": 22,
+      "birth": {
+        "country": "Australia",
+        "date": "2004-11-07",
+        "place": null
+      },
+      "firstname": "Archie Stuart",
+      "height": null,
+      "id": 304119,
+      "lastname": "Wayne Goodwin",
+      "name": "A. Goodwin",
+      "nationality": "Australia",
+      "number": 7,
+      "photo": "https://media.api-sports.io/football/players/304119.png",
+      "position": "Attacker",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 8,
@@ -3582,6 +4104,24 @@
       2024
     ],
     "id": 314420,
+    "profile": {
+      "age": 23,
+      "birth": {
+        "country": "Serbia",
+        "date": "2003-02-23",
+        "place": "Zrenjanin"
+      },
+      "firstname": "Nikola",
+      "height": "181",
+      "id": 314420,
+      "lastname": "Petković",
+      "name": "N. Petković",
+      "nationality": "Serbia",
+      "number": 44,
+      "photo": "https://media.api-sports.io/football/players/314420.png",
+      "position": "Midfielder",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 16,
@@ -3712,6 +4252,24 @@
       2024
     ],
     "id": 323800,
+    "profile": {
+      "age": 24,
+      "birth": {
+        "country": "Colombia",
+        "date": "2002-01-02",
+        "place": "Bogota"
+      },
+      "firstname": "Kerwin Andrés",
+      "height": "180",
+      "id": 323800,
+      "lastname": "Calderón Vargas",
+      "name": "K. Vargas",
+      "nationality": "Colombia",
+      "number": 18,
+      "photo": "https://media.api-sports.io/football/players/323800.png",
+      "position": "Attacker",
+      "weight": "70"
+    },
     "seasons": [
       {
         "apps": 13,
@@ -3802,6 +4360,24 @@
       2024
     ],
     "id": 3247,
+    "profile": {
+      "age": 34,
+      "birth": {
+        "country": "Côte d'Ivoire",
+        "date": "1992-11-10",
+        "place": "Abidjan"
+      },
+      "firstname": "Dazet Wilfried",
+      "height": "180",
+      "id": 3247,
+      "lastname": "Armel Zaha",
+      "name": "W. Zaha",
+      "nationality": "Côte d'Ivoire",
+      "number": 10,
+      "photo": "https://media.api-sports.io/football/players/3247.png",
+      "position": "Midfielder",
+      "weight": "66"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -4042,6 +4618,24 @@
       2024
     ],
     "id": 3414,
+    "profile": {
+      "age": 40,
+      "birth": {
+        "country": "Ghana",
+        "date": "1986-07-24",
+        "place": "Tema"
+      },
+      "firstname": "Harrison",
+      "height": "171 cm",
+      "id": 3414,
+      "lastname": "Afful",
+      "name": "H. Afful",
+      "nationality": "Ghana",
+      "number": 25,
+      "photo": "https://media.api-sports.io/football/players/3414.png",
+      "position": "Defender",
+      "weight": "67 kg"
+    },
     "seasons": [
       {
         "apps": 21,
@@ -4142,6 +4736,24 @@
       2024
     ],
     "id": 348231,
+    "profile": {
+      "age": 22,
+      "birth": {
+        "country": "Israel",
+        "date": "2004-08-09",
+        "place": "Netanya"
+      },
+      "firstname": "Idan",
+      "height": "183",
+      "id": 348231,
+      "lastname": "Toklomati Giorno",
+      "name": "I. Toklomati Giorno",
+      "nationality": "Israel",
+      "number": 9,
+      "photo": "https://media.api-sports.io/football/players/348231.png",
+      "position": "Attacker",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 30,
@@ -4342,6 +4954,24 @@
       2024
     ],
     "id": 351567,
+    "profile": {
+      "age": 27,
+      "birth": {
+        "country": "USA",
+        "date": "1999-11-10",
+        "place": "Raleigh"
+      },
+      "firstname": "George",
+      "height": "185",
+      "id": 351567,
+      "lastname": "Marks",
+      "name": "G. Marks",
+      "nationality": "USA",
+      "number": 31,
+      "photo": "https://media.api-sports.io/football/players/351567.png",
+      "position": "Goalkeeper",
+      "weight": "75"
+    },
     "seasons": [
       {
         "apps": 1,
@@ -4472,6 +5102,24 @@
       2024
     ],
     "id": 351568,
+    "profile": {
+      "age": 25,
+      "birth": {
+        "country": "USA",
+        "date": "2001-03-07",
+        "place": null
+      },
+      "firstname": "Benjamin",
+      "height": null,
+      "id": 351568,
+      "lastname": "Bender",
+      "name": "B. Bender",
+      "nationality": "USA",
+      "number": 16,
+      "photo": "https://media.api-sports.io/football/players/351568.png",
+      "position": "Defender",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 28,
@@ -4602,6 +5250,24 @@
       2024
     ],
     "id": 363200,
+    "profile": {
+      "age": 28,
+      "birth": {
+        "country": "USA",
+        "date": "1998-08-30",
+        "place": null
+      },
+      "firstname": "Quinn",
+      "height": "178 cm",
+      "id": 363200,
+      "lastname": "McNeill",
+      "name": "Q. McNeill",
+      "nationality": "USA",
+      "number": null,
+      "photo": "https://media.api-sports.io/football/players/363200.png",
+      "position": "Midfielder",
+      "weight": "68 kg"
+    },
     "seasons": [
       {
         "apps": 1,
@@ -4642,6 +5308,24 @@
       2024
     ],
     "id": 39797,
+    "profile": {
+      "age": 34,
+      "birth": {
+        "country": "Argentina",
+        "date": "1992-08-20",
+        "place": "Rosario"
+      },
+      "firstname": "Cristian Jonatan",
+      "height": "169",
+      "id": 39797,
+      "lastname": "Ortíz",
+      "name": "C. Ortíz",
+      "nationality": "Argentina",
+      "number": 8,
+      "photo": "https://media.api-sports.io/football/players/39797.png",
+      "position": "Attacker",
+      "weight": "70"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -4812,6 +5496,24 @@
       2024
     ],
     "id": 401644,
+    "profile": {
+      "age": 18,
+      "birth": {
+        "country": "USA",
+        "date": "2008-02-22",
+        "place": null
+      },
+      "firstname": "Nimfasha",
+      "height": "172",
+      "id": 401644,
+      "lastname": "Berchimas",
+      "name": "N. Berchimas",
+      "nationality": "USA",
+      "number": 11,
+      "photo": "https://media.api-sports.io/football/players/401644.png",
+      "position": "Attacker",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 6,
@@ -4932,6 +5634,24 @@
       2024
     ],
     "id": 402684,
+    "profile": {
+      "age": 24,
+      "birth": {
+        "country": "Canada",
+        "date": "2002-02-09",
+        "place": "New York City"
+      },
+      "firstname": "Akeil Omari Brandon",
+      "height": "183",
+      "id": 402684,
+      "lastname": "Cambridge",
+      "name": "B. Cambridge",
+      "nationality": "Canada",
+      "number": 14,
+      "photo": "https://media.api-sports.io/football/players/402684.png",
+      "position": "Attacker",
+      "weight": "79"
+    },
     "seasons": [
       {
         "apps": 16,
@@ -5022,6 +5742,24 @@
       2024
     ],
     "id": 40559,
+    "profile": {
+      "age": 28,
+      "birth": {
+        "country": "Poland",
+        "date": "1998-04-22",
+        "place": "Międzyrzecz"
+      },
+      "firstname": "Kamil Jan",
+      "height": "176",
+      "id": 40559,
+      "lastname": "Jóźwiak",
+      "name": "K. Jóźwiak",
+      "nationality": "Poland",
+      "number": 72,
+      "photo": "https://media.api-sports.io/football/players/40559.png",
+      "position": "Midfielder",
+      "weight": "70"
+    },
     "seasons": [
       {
         "apps": 19,
@@ -5152,6 +5890,24 @@
       2024
     ],
     "id": 40637,
+    "profile": {
+      "age": 27,
+      "birth": {
+        "country": "Poland",
+        "date": "1999-03-20",
+        "place": "Łódź"
+      },
+      "firstname": "Jan Andrzej",
+      "height": "186",
+      "id": 40637,
+      "lastname": "Sobociński",
+      "name": "J. Sobociński",
+      "nationality": "Poland",
+      "number": 3,
+      "photo": "https://media.api-sports.io/football/players/40637.png",
+      "position": "Defender",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 9,
@@ -5252,6 +6008,24 @@
       2024
     ],
     "id": 407651,
+    "profile": {
+      "age": 26,
+      "birth": {
+        "country": "USA",
+        "date": "2000-08-02",
+        "place": "Fallston"
+      },
+      "firstname": "Andrew",
+      "height": "185",
+      "id": 407651,
+      "lastname": "Privett",
+      "name": "A. Privett",
+      "nationality": "USA",
+      "number": 4,
+      "photo": "https://media.api-sports.io/football/players/407651.png",
+      "position": "Defender",
+      "weight": "79"
+    },
     "seasons": [
       {
         "apps": 20,
@@ -5322,6 +6096,24 @@
       2024
     ],
     "id": 407652,
+    "profile": {
+      "age": 26,
+      "birth": {
+        "country": "Ghana",
+        "date": "2000-11-07",
+        "place": "East Hartford"
+      },
+      "firstname": "Patrick",
+      "height": "193",
+      "id": 407652,
+      "lastname": "Agyemang",
+      "name": "P. Agyemang",
+      "nationality": "Ghana",
+      "number": 7,
+      "photo": "https://media.api-sports.io/football/players/407652.png",
+      "position": "Attacker",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 12,
@@ -5402,6 +6194,24 @@
       2024
     ],
     "id": 413212,
+    "profile": {
+      "age": 21,
+      "birth": {
+        "country": "USA",
+        "date": "2005-03-11",
+        "place": "Loxahatchee"
+      },
+      "firstname": "Jack",
+      "height": "185",
+      "id": 413212,
+      "lastname": "Neeley",
+      "name": "J. Neeley",
+      "nationality": "USA",
+      "number": 39,
+      "photo": "https://media.api-sports.io/football/players/413212.png",
+      "position": "Defender",
+      "weight": "77"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -5492,6 +6302,24 @@
       2024
     ],
     "id": 41587,
+    "profile": {
+      "age": 27,
+      "birth": {
+        "country": "Portugal",
+        "date": "1999-03-02",
+        "place": "Porto"
+      },
+      "firstname": "Nuno Miguel",
+      "height": "179",
+      "id": 41587,
+      "lastname": "Valente Santos",
+      "name": "Nuno Santos",
+      "nationality": "Portugal",
+      "number": 10,
+      "photo": "https://media.api-sports.io/football/players/41587.png",
+      "position": "Midfielder",
+      "weight": "73"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -5642,6 +6470,24 @@
       2024
     ],
     "id": 418193,
+    "profile": {
+      "age": 20,
+      "birth": {
+        "country": "Mali",
+        "date": "2006-01-08",
+        "place": "Bamako"
+      },
+      "firstname": "Baye",
+      "height": "182",
+      "id": 418193,
+      "lastname": "Coulibaly",
+      "name": "B. Coulibaly",
+      "nationality": "Mali",
+      "number": 55,
+      "photo": "https://media.api-sports.io/football/players/418193.png",
+      "position": "Midfielder",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": null,
@@ -5692,6 +6538,24 @@
       2024
     ],
     "id": 461237,
+    "profile": {
+      "age": 22,
+      "birth": {
+        "country": "Ghana",
+        "date": "2004-12-21",
+        "place": "Accra"
+      },
+      "firstname": "Morrison",
+      "height": null,
+      "id": 461237,
+      "lastname": "Agyemang",
+      "name": "M. Agyemang",
+      "nationality": "Ghana",
+      "number": 44,
+      "photo": "https://media.api-sports.io/football/players/461237.png",
+      "position": "Defender",
+      "weight": null
+    },
     "seasons": [
       {
         "apps": 1,
@@ -5732,6 +6596,24 @@
       2024
     ],
     "id": 47058,
+    "profile": {
+      "age": 30,
+      "birth": {
+        "country": "Spain",
+        "date": "1996-09-05",
+        "place": "Sant Joan"
+      },
+      "firstname": "Pep",
+      "height": "167",
+      "id": 47058,
+      "lastname": "Biel Mas Jaume",
+      "name": "Pep Biel",
+      "nationality": "Spain",
+      "number": 16,
+      "photo": "https://media.api-sports.io/football/players/47058.png",
+      "position": "Midfielder",
+      "weight": "62"
+    },
     "seasons": [
       {
         "apps": 30,
@@ -5882,6 +6764,24 @@
       2024
     ],
     "id": 48580,
+    "profile": {
+      "age": 28,
+      "birth": {
+        "country": "France",
+        "date": "1998-02-11",
+        "place": "Créteil"
+      },
+      "firstname": "Djibril",
+      "height": "195",
+      "id": 48580,
+      "lastname": "Diani",
+      "name": "D. Diani",
+      "nationality": "France",
+      "number": 28,
+      "photo": "https://media.api-sports.io/football/players/48580.png",
+      "position": "Midfielder",
+      "weight": "75"
+    },
     "seasons": [
       {
         "apps": null,
@@ -5972,6 +6872,24 @@
       2024
     ],
     "id": 50743,
+    "profile": {
+      "age": 29,
+      "birth": {
+        "country": "Ghana",
+        "date": "1997-03-03",
+        "place": "Kumasi"
+      },
+      "firstname": "Derrick",
+      "height": "193",
+      "id": 50743,
+      "lastname": "Jones Amaniampong",
+      "name": "D. Jones",
+      "nationality": "USA",
+      "number": 20,
+      "photo": "https://media.api-sports.io/football/players/50743.png",
+      "position": "Midfielder",
+      "weight": "80"
+    },
     "seasons": [
       {
         "apps": 16,
@@ -6092,6 +7010,24 @@
       2024
     ],
     "id": 50758,
+    "profile": {
+      "age": 33,
+      "birth": {
+        "country": "Costa Rica",
+        "date": "1993-01-15",
+        "place": "Alajuela"
+      },
+      "firstname": "Joseph Martín",
+      "height": "170",
+      "id": 50758,
+      "lastname": "Mora Cortéz",
+      "name": "J. Mora",
+      "nationality": "Costa Rica",
+      "number": 5,
+      "photo": "https://media.api-sports.io/football/players/50758.png",
+      "position": "Defender",
+      "weight": "60"
+    },
     "seasons": [
       {
         "apps": 23,
@@ -6252,6 +7188,24 @@
       2024
     ],
     "id": 50840,
+    "profile": {
+      "age": 38,
+      "birth": {
+        "country": "USA",
+        "date": "1988-12-04",
+        "place": "Shelby"
+      },
+      "firstname": "Justin Joseph",
+      "height": "185 cm",
+      "id": 50840,
+      "lastname": "Meram",
+      "name": "Justin Meram",
+      "nationality": "Iraq",
+      "number": 22,
+      "photo": "https://media.api-sports.io/football/players/50840.png",
+      "position": "Midfielder",
+      "weight": "75 kg"
+    },
     "seasons": [
       {
         "apps": 33,
@@ -6382,6 +7336,24 @@
       2024
     ],
     "id": 50905,
+    "profile": {
+      "age": 31,
+      "birth": {
+        "country": "USA",
+        "date": "1995-06-20",
+        "place": "Westminster"
+      },
+      "firstname": "Brandt James",
+      "height": "176",
+      "id": 50905,
+      "lastname": "Bronico",
+      "name": "B. Bronico",
+      "nationality": "USA",
+      "number": 13,
+      "photo": "https://media.api-sports.io/football/players/50905.png",
+      "position": "Midfielder",
+      "weight": "70"
+    },
     "seasons": [
       {
         "apps": 34,
@@ -6472,6 +7444,24 @@
       2024
     ],
     "id": 51023,
+    "profile": {
+      "age": 31,
+      "birth": {
+        "country": "Mexico",
+        "date": "1995-07-07",
+        "place": "Ciudad de México"
+      },
+      "firstname": "Pablo Eduardo",
+      "height": "190",
+      "id": 51023,
+      "lastname": "Sisniega Fink",
+      "name": "P. Sisniega",
+      "nationality": "Mexico",
+      "number": 13,
+      "photo": "https://media.api-sports.io/football/players/51023.png",
+      "position": "Goalkeeper",
+      "weight": "80"
+    },
     "seasons": [
       {
         "apps": 2,
@@ -6572,6 +7562,24 @@
       2024
     ],
     "id": 51048,
+    "profile": {
+      "age": 37,
+      "birth": {
+        "country": "USA",
+        "date": "1989-10-19",
+        "place": "Castro Valley"
+      },
+      "firstname": "David Matthew",
+      "height": "188",
+      "id": 51048,
+      "lastname": "Bingham",
+      "name": "D. Bingham",
+      "nationality": "USA",
+      "number": 22,
+      "photo": "https://media.api-sports.io/football/players/51048.png",
+      "position": "Goalkeeper",
+      "weight": "84"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -6672,6 +7680,24 @@
       2024
     ],
     "id": 51236,
+    "profile": {
+      "age": 31,
+      "birth": {
+        "country": "New Zealand",
+        "date": "1995-03-27",
+        "place": "Otahuhu"
+      },
+      "firstname": "Bill",
+      "height": "178",
+      "id": 51236,
+      "lastname": "Poni Tuiloma",
+      "name": "B. Tuiloma",
+      "nationality": "New Zealand",
+      "number": 28,
+      "photo": "https://media.api-sports.io/football/players/51236.png",
+      "position": "Defender",
+      "weight": "79"
+    },
     "seasons": [
       {
         "apps": 30,
@@ -6822,6 +7848,24 @@
       2024
     ],
     "id": 51238,
+    "profile": {
+      "age": 29,
+      "birth": {
+        "country": "USA",
+        "date": "1997-06-11",
+        "place": "Alexandria"
+      },
+      "firstname": "Eryk Tyrek",
+      "height": "175",
+      "id": 51238,
+      "lastname": "Williamson",
+      "name": "E. Williamson",
+      "nationality": "USA",
+      "number": 19,
+      "photo": "https://media.api-sports.io/football/players/51238.png",
+      "position": "Midfielder",
+      "weight": "77"
+    },
     "seasons": [
       {
         "apps": 0,
@@ -6932,6 +7976,24 @@
       2024
     ],
     "id": 51252,
+    "profile": {
+      "age": 26,
+      "birth": {
+        "country": "USA",
+        "date": "2000-03-27",
+        "place": "Charlotte"
+      },
+      "firstname": "Jaylin Chad",
+      "height": "178 cm",
+      "id": 51252,
+      "lastname": "Lindsey",
+      "name": "J. Lindsey",
+      "nationality": "USA",
+      "number": 16,
+      "photo": "https://media.api-sports.io/football/players/51252.png",
+      "position": "Defender",
+      "weight": "77 kg"
+    },
     "seasons": [
       {
         "apps": 26,
@@ -7032,6 +8094,24 @@
       2024
     ],
     "id": 51324,
+    "profile": {
+      "age": 29,
+      "birth": {
+        "country": "Brazil",
+        "date": "1997-06-11",
+        "place": "São Paulo"
+      },
+      "firstname": "Andre Bava",
+      "height": "176",
+      "id": 51324,
+      "lastname": "Shinyashiki",
+      "name": "Andre Shinyashiki",
+      "nationality": "Brazil",
+      "number": 11,
+      "photo": "https://media.api-sports.io/football/players/51324.png",
+      "position": "Midfielder",
+      "weight": "69"
+    },
     "seasons": [
       {
         "apps": 21,
@@ -7172,6 +8252,24 @@
       2024
     ],
     "id": 51566,
+    "profile": {
+      "age": 30,
+      "birth": {
+        "country": "Uruguay",
+        "date": "1996-08-02",
+        "place": "Rodríguez"
+      },
+      "firstname": "Guzmán",
+      "height": "189",
+      "id": 51566,
+      "lastname": "Corujo Bríccola",
+      "name": "G. Corujo",
+      "nationality": "Uruguay",
+      "number": 16,
+      "photo": "https://media.api-sports.io/football/players/51566.png",
+      "position": "Defender",
+      "weight": "85"
+    },
     "seasons": [
       {
         "apps": 25,
@@ -7312,6 +8410,24 @@
       2024
     ],
     "id": 56290,
+    "profile": {
+      "age": 26,
+      "birth": {
+        "country": "Venezuela",
+        "date": "2000-03-05",
+        "place": "Valencia"
+      },
+      "firstname": "Christian Frederick Bayoi",
+      "height": "185",
+      "id": 56290,
+      "lastname": "Makoun Reyes",
+      "name": "C. Makoun",
+      "nationality": "Venezuela",
+      "number": 4,
+      "photo": "https://media.api-sports.io/football/players/56290.png",
+      "position": "Defender",
+      "weight": "75"
+    },
     "seasons": [
       {
         "apps": 8,
@@ -7512,6 +8628,24 @@
       2024
     ],
     "id": 5635,
+    "profile": {
+      "age": 30,
+      "birth": {
+        "country": "Argentina",
+        "date": "1996-01-16",
+        "place": "Roque Sáenz Peña"
+      },
+      "firstname": "Enzo Nahuel",
+      "height": "180",
+      "id": 5635,
+      "lastname": "Copetti",
+      "name": "E. Copetti",
+      "nationality": "Argentina",
+      "number": 22,
+      "photo": "https://media.api-sports.io/football/players/5635.png",
+      "position": "Attacker",
+      "weight": "88"
+    },
     "seasons": [
       {
         "apps": 40,
@@ -7622,6 +8756,24 @@
       2024
     ],
     "id": 71093,
+    "profile": {
+      "age": 25,
+      "birth": {
+        "country": "USA",
+        "date": "2001-06-22",
+        "place": "Portland"
+      },
+      "firstname": "Nicholas",
+      "height": "180",
+      "id": 71093,
+      "lastname": "Scardina",
+      "name": "N. Scardina",
+      "nationality": "USA",
+      "number": 22,
+      "photo": "https://media.api-sports.io/football/players/71093.png",
+      "position": "Defender",
+      "weight": "74"
+    },
     "seasons": [
       {
         "apps": 26,
@@ -7712,6 +8864,24 @@
       2024
     ],
     "id": 7343,
+    "profile": {
+      "age": 28,
+      "birth": {
+        "country": "Austria",
+        "date": "1998-09-29",
+        "place": "Mils bei Imst"
+      },
+      "firstname": "David",
+      "height": "185",
+      "id": 7343,
+      "lastname": "Schnegg",
+      "name": "D. Schnegg",
+      "nationality": "Austria",
+      "number": 23,
+      "photo": "https://media.api-sports.io/football/players/7343.png",
+      "position": "Defender",
+      "weight": "74"
+    },
     "seasons": [
       {
         "apps": 31,
@@ -7882,6 +9052,24 @@
       2024
     ],
     "id": 8482,
+    "profile": {
+      "age": 35,
+      "birth": {
+        "country": "Belgium",
+        "date": "1991-05-29",
+        "place": "Handzame"
+      },
+      "firstname": "Brecht",
+      "height": "173",
+      "id": 8482,
+      "lastname": "Dejaegere",
+      "name": "B. Dejaegere",
+      "nationality": "Belgium",
+      "number": 19,
+      "photo": "https://media.api-sports.io/football/players/8482.png",
+      "position": "Midfielder",
+      "weight": "71"
+    },
     "seasons": [
       {
         "apps": 30,
@@ -7992,6 +9180,24 @@
       2024
     ],
     "id": 92590,
+    "profile": {
+      "age": 31,
+      "birth": {
+        "country": "Mexico",
+        "date": "1995-02-22",
+        "place": "Ciudad de México"
+      },
+      "firstname": "Daniel Armando",
+      "height": "185",
+      "id": 92590,
+      "lastname": "Ríos Calderón",
+      "name": "D. Ríos",
+      "nationality": "Mexico",
+      "number": 14,
+      "photo": "https://media.api-sports.io/football/players/92590.png",
+      "position": "Attacker",
+      "weight": "84"
+    },
     "seasons": [
       {
         "apps": 14,

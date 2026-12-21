@@ -108,13 +108,13 @@
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "AM",
-    "minutes_played": 3009,
-    "shots": 61,
-    "shots_on_target": 24,
-    "goals": 13,
-    "key_passes": 56,
-    "primary_assists": 8,
-    "goals_plus_primary_assists": 21
+    "minutes_played": 3704,
+    "shots": 77,
+    "shots_on_target": 29,
+    "goals": 15,
+    "key_passes": 77,
+    "primary_assists": 11,
+    "goals_plus_primary_assists": 26
   },
   {
     "player_id": "gOMnRxreMw",
@@ -325,19 +325,6 @@
     "goals_plus_primary_assists": 0
   },
   {
-    "player_id": "NPqxxLDkq9",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "CB",
-    "minutes_played": 643,
-    "shots": 2,
-    "shots_on_target": 1,
-    "goals": 0,
-    "key_passes": 2,
-    "primary_assists": 0,
-    "goals_plus_primary_assists": 0
-  },
-  {
     "player_id": "315V60b59x",
     "team_id": "NPqxKXZ59d",
     "season_name": "2025",
@@ -345,6 +332,19 @@
     "minutes_played": 2790,
     "shots": 0,
     "shots_on_target": 0,
+    "goals": 0,
+    "key_passes": 3,
+    "primary_assists": 0,
+    "goals_plus_primary_assists": 0
+  },
+  {
+    "player_id": "NPqxxLDkq9",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "CB",
+    "minutes_played": 912,
+    "shots": 2,
+    "shots_on_target": 1,
     "goals": 0,
     "key_passes": 3,
     "primary_assists": 0,
@@ -387,19 +387,6 @@
     "goals": 0,
     "key_passes": 5,
     "primary_assists": 1,
-    "goals_plus_primary_assists": 1
-  },
-  {
-    "player_id": "e7MzAxyGQr",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "CB",
-    "minutes_played": 1535,
-    "shots": 8,
-    "shots_on_target": 2,
-    "goals": 1,
-    "key_passes": 0,
-    "primary_assists": 0,
     "goals_plus_primary_assists": 1
   },
   {
@@ -572,15 +559,15 @@
     "goals_plus_primary_assists": 2
   },
   {
-    "player_id": "2lqRJVwJqr",
+    "player_id": "e7MzAxyGQr",
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "CB",
-    "minutes_played": 2125,
-    "shots": 17,
-    "shots_on_target": 5,
+    "minutes_played": 1972,
+    "shots": 13,
+    "shots_on_target": 3,
     "goals": 2,
-    "key_passes": 4,
+    "key_passes": 0,
     "primary_assists": 0,
     "goals_plus_primary_assists": 2
   },
@@ -607,6 +594,19 @@
     "shots_on_target": 5,
     "goals": 2,
     "key_passes": 3,
+    "primary_assists": 1,
+    "goals_plus_primary_assists": 3
+  },
+  {
+    "player_id": "2lqRJVwJqr",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "CB",
+    "minutes_played": 2831,
+    "shots": 23,
+    "shots_on_target": 6,
+    "goals": 2,
+    "key_passes": 7,
     "primary_assists": 1,
     "goals_plus_primary_assists": 3
   },
@@ -1066,26 +1066,26 @@
     "goals_plus_primary_assists": 1
   },
   {
-    "player_id": "BLMv7oaB5x",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "DM",
-    "minutes_played": 1597,
-    "shots": 12,
-    "shots_on_target": 2,
-    "goals": 0,
-    "key_passes": 8,
-    "primary_assists": 1,
-    "goals_plus_primary_assists": 1
-  },
-  {
     "player_id": "315VX4PEQ9",
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "DM",
-    "minutes_played": 1270,
-    "shots": 9,
+    "minutes_played": 1424,
+    "shots": 10,
     "shots_on_target": 0,
+    "goals": 0,
+    "key_passes": 11,
+    "primary_assists": 2,
+    "goals_plus_primary_assists": 2
+  },
+  {
+    "player_id": "BLMv7oaB5x",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "DM",
+    "minutes_played": 2201,
+    "shots": 17,
+    "shots_on_target": 2,
     "goals": 0,
     "key_passes": 11,
     "primary_assists": 2,
@@ -1114,6 +1114,19 @@
     "shots_on_target": 2,
     "goals": 1,
     "key_passes": 0,
+    "primary_assists": 0,
+    "goals_plus_primary_assists": 1
+  },
+  {
+    "player_id": "2lqRRdD0qr",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "DM",
+    "minutes_played": 107,
+    "shots": 2,
+    "shots_on_target": 1,
+    "goals": 1,
+    "key_passes": 1,
     "primary_assists": 0,
     "goals_plus_primary_assists": 1
   },
@@ -1161,11 +1174,11 @@
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "DM",
-    "minutes_played": 1178,
-    "shots": 3,
-    "shots_on_target": 2,
+    "minutes_played": 1223,
+    "shots": 4,
+    "shots_on_target": 3,
     "goals": 1,
-    "key_passes": 8,
+    "key_passes": 9,
     "primary_assists": 0,
     "goals_plus_primary_assists": 1
   },
@@ -1278,13 +1291,13 @@
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "DM",
-    "minutes_played": 2698,
-    "shots": 18,
+    "minutes_played": 3286,
+    "shots": 19,
     "shots_on_target": 7,
     "goals": 3,
-    "key_passes": 41,
-    "primary_assists": 5,
-    "goals_plus_primary_assists": 8
+    "key_passes": 52,
+    "primary_assists": 6,
+    "goals_plus_primary_assists": 9
   },
   {
     "player_id": "Pk5L1BXPqO",
@@ -1417,19 +1430,6 @@
     "goals_plus_primary_assists": 0
   },
   {
-    "player_id": "4wM4Jwdzqj",
-    "team_id": "a2lqRX2Mr0",
-    "season_name": "2026",
-    "general_position": "FB",
-    "minutes_played": 1705,
-    "shots": 14,
-    "shots_on_target": 3,
-    "goals": 0,
-    "key_passes": 10,
-    "primary_assists": 0,
-    "goals_plus_primary_assists": 0
-  },
-  {
     "player_id": "e7Mzl29Xqr",
     "team_id": "NPqxKXZ59d",
     "season_name": "2022",
@@ -1439,6 +1439,19 @@
     "shots_on_target": 0,
     "goals": 0,
     "key_passes": 12,
+    "primary_assists": 0,
+    "goals_plus_primary_assists": 0
+  },
+  {
+    "player_id": "ljqEjV8oQx",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "FB",
+    "minutes_played": 3015,
+    "shots": 3,
+    "shots_on_target": 0,
+    "goals": 0,
+    "key_passes": 15,
     "primary_assists": 0,
     "goals_plus_primary_assists": 0
   },
@@ -1567,19 +1580,6 @@
     "minutes_played": 1686,
     "shots": 5,
     "shots_on_target": 1,
-    "goals": 0,
-    "key_passes": 9,
-    "primary_assists": 0,
-    "goals_plus_primary_assists": 0
-  },
-  {
-    "player_id": "ljqEjV8oQx",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "FB",
-    "minutes_played": 2372,
-    "shots": 3,
-    "shots_on_target": 0,
     "goals": 0,
     "key_passes": 9,
     "primary_assists": 0,
@@ -1820,6 +1820,32 @@
     "goals_plus_primary_assists": 1
   },
   {
+    "player_id": "9vQ2ZNGLQK",
+    "team_id": "9z5k7Yg5A3",
+    "season_name": "2026",
+    "general_position": "FB",
+    "minutes_played": 859,
+    "shots": 9,
+    "shots_on_target": 3,
+    "goals": 1,
+    "key_passes": 11,
+    "primary_assists": 0,
+    "goals_plus_primary_assists": 1
+  },
+  {
+    "player_id": "4wM4Jwdzqj",
+    "team_id": "a2lqRX2Mr0",
+    "season_name": "2026",
+    "general_position": "FB",
+    "minutes_played": 2009,
+    "shots": 15,
+    "shots_on_target": 4,
+    "goals": 1,
+    "key_passes": 12,
+    "primary_assists": 0,
+    "goals_plus_primary_assists": 1
+  },
+  {
     "player_id": "kRQaopnY5K",
     "team_id": "EKXMeX3Q64",
     "season_name": "2024",
@@ -1846,25 +1872,12 @@
     "goals_plus_primary_assists": 1
   },
   {
-    "player_id": "9vQ2ZNGLQK",
-    "team_id": "9z5k7Yg5A3",
-    "season_name": "2026",
-    "general_position": "FB",
-    "minutes_played": 636,
-    "shots": 6,
-    "shots_on_target": 2,
-    "goals": 1,
-    "key_passes": 9,
-    "primary_assists": 0,
-    "goals_plus_primary_assists": 1
-  },
-  {
     "player_id": "N6MmkXx0qE",
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "FB",
-    "minutes_played": 928,
-    "shots": 2,
+    "minutes_played": 991,
+    "shots": 3,
     "shots_on_target": 1,
     "goals": 1,
     "key_passes": 3,
@@ -1902,13 +1915,13 @@
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "FB",
-    "minutes_played": 1429,
-    "shots": 9,
+    "minutes_played": 1864,
+    "shots": 10,
     "shots_on_target": 2,
     "goals": 1,
-    "key_passes": 9,
-    "primary_assists": 2,
-    "goals_plus_primary_assists": 3
+    "key_passes": 10,
+    "primary_assists": 3,
+    "goals_plus_primary_assists": 4
   },
   {
     "player_id": "4wM4Jwdzqj",
@@ -1954,7 +1967,7 @@
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "FB",
-    "minutes_played": 1557,
+    "minutes_played": 1828,
     "shots": 11,
     "shots_on_target": 4,
     "goals": 2,
@@ -2106,32 +2119,6 @@
     "goals_plus_primary_assists": 0
   },
   {
-    "player_id": "Vj58B64EQ8",
-    "team_id": "zeQZBOzQKw",
-    "season_name": "2026",
-    "general_position": "GK",
-    "minutes_played": 312,
-    "shots": 0,
-    "shots_on_target": 0,
-    "goals": 0,
-    "key_passes": 0,
-    "primary_assists": 0,
-    "goals_plus_primary_assists": 0
-  },
-  {
-    "player_id": "0x5g2Z8ZM7",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "GK",
-    "minutes_played": 3166,
-    "shots": 0,
-    "shots_on_target": 0,
-    "goals": 0,
-    "key_passes": 0,
-    "primary_assists": 0,
-    "goals_plus_primary_assists": 0
-  },
-  {
     "player_id": "xW5pxyxB5g",
     "team_id": "0KPqjA456v",
     "season_name": "2015",
@@ -2171,11 +2158,37 @@
     "goals_plus_primary_assists": 0
   },
   {
+    "player_id": "0x5g2Z8ZM7",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "GK",
+    "minutes_played": 3872,
+    "shots": 0,
+    "shots_on_target": 0,
+    "goals": 0,
+    "key_passes": 0,
+    "primary_assists": 0,
+    "goals_plus_primary_assists": 0
+  },
+  {
     "player_id": "Vj58B64EQ8",
     "team_id": "eVq3ya6MWO",
     "season_name": "2019",
     "general_position": "GK",
     "minutes_played": 580,
+    "shots": 0,
+    "shots_on_target": 0,
+    "goals": 0,
+    "key_passes": 0,
+    "primary_assists": 0,
+    "goals_plus_primary_assists": 0
+  },
+  {
+    "player_id": "Vj58B64EQ8",
+    "team_id": "zeQZBOzQKw",
+    "season_name": "2026",
+    "general_position": "GK",
+    "minutes_played": 610,
     "shots": 0,
     "shots_on_target": 0,
     "goals": 0,
@@ -2474,13 +2487,13 @@
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "ST",
-    "minutes_played": 2495,
-    "shots": 48,
-    "shots_on_target": 25,
-    "goals": 14,
-    "key_passes": 20,
-    "primary_assists": 2,
-    "goals_plus_primary_assists": 16
+    "minutes_played": 3121,
+    "shots": 66,
+    "shots_on_target": 36,
+    "goals": 16,
+    "key_passes": 25,
+    "primary_assists": 3,
+    "goals_plus_primary_assists": 19
   },
   {
     "player_id": "Oa5w0Kv4q1",
@@ -2575,19 +2588,6 @@
   },
   {
     "player_id": "9vQ22nALQK",
-    "team_id": "APk5LGOMOW",
-    "season_name": "2026",
-    "general_position": "ST",
-    "minutes_played": 1240,
-    "shots": 29,
-    "shots_on_target": 14,
-    "goals": 6,
-    "key_passes": 11,
-    "primary_assists": 1,
-    "goals_plus_primary_assists": 7
-  },
-  {
-    "player_id": "9vQ22nALQK",
     "team_id": "KAqBN0Vqbg",
     "season_name": "2024",
     "general_position": "ST",
@@ -2598,6 +2598,19 @@
     "key_passes": 15,
     "primary_assists": 3,
     "goals_plus_primary_assists": 10
+  },
+  {
+    "player_id": "9vQ22nALQK",
+    "team_id": "APk5LGOMOW",
+    "season_name": "2026",
+    "general_position": "ST",
+    "minutes_played": 1386,
+    "shots": 31,
+    "shots_on_target": 15,
+    "goals": 7,
+    "key_passes": 11,
+    "primary_assists": 1,
+    "goals_plus_primary_assists": 8
   },
   {
     "player_id": "9vQ22nALQK",
@@ -2624,19 +2637,6 @@
     "key_passes": 8,
     "primary_assists": 2,
     "goals_plus_primary_assists": 9
-  },
-  {
-    "player_id": "9YqdoLVo5v",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "W",
-    "minutes_played": 18,
-    "shots": 0,
-    "shots_on_target": 0,
-    "goals": 0,
-    "key_passes": 0,
-    "primary_assists": 0,
-    "goals_plus_primary_assists": 0
   },
   {
     "player_id": "4wM4Jwdzqj",
@@ -2671,6 +2671,19 @@
     "general_position": "W",
     "minutes_played": 26,
     "shots": 0,
+    "shots_on_target": 0,
+    "goals": 0,
+    "key_passes": 0,
+    "primary_assists": 0,
+    "goals_plus_primary_assists": 0
+  },
+  {
+    "player_id": "9YqdoLVo5v",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "W",
+    "minutes_played": 29,
+    "shots": 1,
     "shots_on_target": 0,
     "goals": 0,
     "key_passes": 0,
@@ -2795,19 +2808,6 @@
     "goals_plus_primary_assists": 0
   },
   {
-    "player_id": "KXMegX31q6",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "W",
-    "minutes_played": 316,
-    "shots": 5,
-    "shots_on_target": 3,
-    "goals": 0,
-    "key_passes": 2,
-    "primary_assists": 0,
-    "goals_plus_primary_assists": 0
-  },
-  {
     "player_id": "9vQ2ZNGLQK",
     "team_id": "9z5k7Yg5A3",
     "season_name": "2025",
@@ -2910,6 +2910,19 @@
     "key_passes": 7,
     "primary_assists": 1,
     "goals_plus_primary_assists": 1
+  },
+  {
+    "player_id": "KXMegX31q6",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "W",
+    "minutes_played": 432,
+    "shots": 6,
+    "shots_on_target": 3,
+    "goals": 0,
+    "key_passes": 5,
+    "primary_assists": 2,
+    "goals_plus_primary_assists": 2
   },
   {
     "player_id": "eVq3jWWD5W",
@@ -3029,19 +3042,6 @@
     "goals_plus_primary_assists": 3
   },
   {
-    "player_id": "BLMvl1JWqx",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "W",
-    "minutes_played": 1001,
-    "shots": 31,
-    "shots_on_target": 12,
-    "goals": 1,
-    "key_passes": 21,
-    "primary_assists": 3,
-    "goals_plus_primary_assists": 4
-  },
-  {
     "player_id": "Xj5Y6AlAqb",
     "team_id": "NPqxKXZ59d",
     "season_name": "2022",
@@ -3068,6 +3068,19 @@
     "goals_plus_primary_assists": 15
   },
   {
+    "player_id": "gOMnlKNeqw",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "W",
+    "minutes_played": 1912,
+    "shots": 47,
+    "shots_on_target": 28,
+    "goals": 11,
+    "key_passes": 23,
+    "primary_assists": 5,
+    "goals_plus_primary_assists": 16
+  },
+  {
     "player_id": "Vj58YwDDq8",
     "team_id": "mvzqoLZQap",
     "season_name": "2017",
@@ -3092,19 +3105,6 @@
     "key_passes": 0,
     "primary_assists": 0,
     "goals_plus_primary_assists": 2
-  },
-  {
-    "player_id": "7vQ7ew0z5D",
-    "team_id": "NPqxKXZ59d",
-    "season_name": "2026",
-    "general_position": "W",
-    "minutes_played": 935,
-    "shots": 19,
-    "shots_on_target": 4,
-    "goals": 2,
-    "key_passes": 7,
-    "primary_assists": 2,
-    "goals_plus_primary_assists": 4
   },
   {
     "player_id": "aDQ0PZY3QE",
@@ -3263,6 +3263,19 @@
     "goals_plus_primary_assists": 7
   },
   {
+    "player_id": "BLMvl1JWqx",
+    "team_id": "NPqxKXZ59d",
+    "season_name": "2026",
+    "general_position": "W",
+    "minutes_played": 1548,
+    "shots": 48,
+    "shots_on_target": 19,
+    "goals": 4,
+    "key_passes": 32,
+    "primary_assists": 5,
+    "goals_plus_primary_assists": 9
+  },
+  {
     "player_id": "Vj58YwDDq8",
     "team_id": "mvzqoLZQap",
     "season_name": "2016",
@@ -3289,17 +3302,17 @@
     "goals_plus_primary_assists": 6
   },
   {
-    "player_id": "gOMnlKNeqw",
+    "player_id": "7vQ7ew0z5D",
     "team_id": "NPqxKXZ59d",
     "season_name": "2026",
     "general_position": "W",
-    "minutes_played": 1412,
-    "shots": 35,
-    "shots_on_target": 21,
+    "minutes_played": 1168,
+    "shots": 25,
+    "shots_on_target": 7,
     "goals": 5,
-    "key_passes": 15,
-    "primary_assists": 3,
-    "goals_plus_primary_assists": 8
+    "key_passes": 8,
+    "primary_assists": 2,
+    "goals_plus_primary_assists": 7
   },
   {
     "player_id": "p6qbgGEpQ0",

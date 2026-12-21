@@ -256,6 +256,22 @@
     "default_league_slug": "gre.1"
   },
   {
+    "espn_id": "176562",
+    "first_name": "Abdoulaye",
+    "last_name": "Doucouré",
+    "birth_date": "1993-01-01",
+    "age": 33,
+    "height_cm": 183,
+    "weight_kg": 73.9,
+    "nationality": "Mali",
+    "headshot_url": null,
+    "position": "Midfielder",
+    "default_team": "Charlotte FC",
+    "default_team_id": "21300",
+    "default_league": "MLS",
+    "default_league_slug": "usa.1"
+  },
+  {
     "espn_id": "184759",
     "first_name": "Sergio",
     "last_name": "Ruiz",
