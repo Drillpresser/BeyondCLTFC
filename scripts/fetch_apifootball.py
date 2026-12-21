@@ -13,9 +13,15 @@ Two important free-tier realities:
 
 Skipped entirely when APIFOOTBALL_KEY is unset.
 
+Usage:
+  python fetch_apifootball.py              # profiles (once) + uncached seasons
+  python fetch_apifootball.py "Ben Bender"
+  python fetch_apifootball.py --ids        # retry matching for unmatched players
+  python fetch_apifootball.py --profiles   # refresh every stored profile (1 req each)
+
 Writes:
-  data/raw/apifootball_ids.json   name -> player id (persistent cache)
-  data/raw/apifootball.json       name -> {id, seasons:[...]}
+  data/tables/player_source_ids.json  (source "apifootball"; verified rows never changed)
+  data/raw/apifootball.json           API-FOOTBALL id -> {id, profile, checked, seasons:[...]}
 """
 from __future__ import annotations
 
@@ -27,6 +33,7 @@ import time
 import unicodedata
 
 import config
+import source_ids
 from fetch_wikipedia import title_matches
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -103,19 +110,13 @@ def _surname(s: str) -> str:
     return words[-1] if words else ""
 
 
-def resolve_id(name: str, cache: dict, born: str | None) -> int | None:
+def match(name: str, born: str | None) -> dict | None:
     """Pick the API-FOOTBALL profile for an ASA player; never a blind first hit.
 
     With an ASA birth date: surname must appear in the profile name AND the birth
     date must be identical (two different Alan Francos both pass a name check).
     Without one: the profile must pass title_matches() and be the only one that does.
-
-    Cache entries are {"id", "matched", "born"}. Entries without "born" were made
-    before the birth-date check and are resolved again.
     """
-    cached = cache.get(name)
-    if isinstance(cached, dict) and "born" in cached:
-        return cached.get("id")
     term = search_term(name)
     print(f"  searching '{name}' (as '{term}', born {born})...")
     body = api_get("/players/profiles", search=term)
@@ -135,13 +136,21 @@ def resolve_id(name: str, cache: dict, born: str | None) -> int | None:
         hits = [p for p in profiles if title_matches(name, full(p)) or title_matches(name, p.get("name") or "")]
         hits = hits if len(hits) == 1 else []  # ambiguous -> no data beats wrong data
     best = hits[0] if hits else None
-    cache[name] = {
-        "id": best.get("id") if best else None,
-        "matched": full(best) if best else None,
-        "born": born,
-    }
-    print(f"    -> {cache[name]}")
-    return cache[name]["id"]
+    print(f"    -> {best.get('id') if best else None} {full(best) if best else ''}")
+    return best
+
+
+def fetch_profile(pid: str) -> dict | None:
+    body = api_get("/players/profiles", player=pid)
+    rows = body.get("response") or []
+    return rows[0].get("player") if rows else None
+
+
+def profile_fields(p: dict) -> dict:
+    """The raw profile fields we keep (API-FOOTBALL's own names/shape)."""
+    keep = ("id", "name", "firstname", "lastname", "age", "birth", "nationality",
+            "height", "weight", "number", "position", "photo")
+    return {k: p.get(k) for k in keep}
 
 
 def season_rows(pid: int, season: str) -> list[dict] | None:
@@ -171,29 +180,54 @@ def season_rows(pid: int, season: str) -> list[dict] | None:
 
 
 def main() -> None:
-    from fetch_wikipedia import player_names_from_asa
-
     if not config.APIFOOTBALL_KEY:
         print("APIFOOTBALL_KEY not set — skipping API-FOOTBALL fetch.")
         sys.exit(0)
 
-    names = sys.argv[1:] or player_names_from_asa()
-    print(f"API-FOOTBALL fetch for {len(names)} player(s), seasons {SEASONS}.")
-
-    ids = load("apifootball_ids.json")
+    args = sys.argv[1:]
+    asa = json.loads((config.RAW_DIR / "asa_players.json").read_text(encoding="utf-8"))
+    players = sorted({(str(r["player_id"]), r["player_name"], r.get("birth_date")) for r in asa},
+                     key=lambda t: t[1])
+    rows = source_ids.load()
+    source_ids.seed_asa(rows)
     out = load("apifootball.json")
-    births = asa_birth_dates()
 
     try:
-        for name in names:
-            pid = resolve_id(name, ids, births.get(name))
-            save("apifootball_ids.json", ids)
-            if not pid:
-                out.setdefault(name, {"id": None, "seasons": []})
+        if args == ["--ids"]:
+            have = source_ids.index(rows, "apifootball")
+            for pid, name, born in players:
+                if pid in have:
+                    continue
+                best = match(name, born)
+                if best:
+                    sid = str(best["id"])
+                    source_ids.upsert(rows, pid, "apifootball", sid,
+                                      "search:dob+surname" if born else "search:name")
+                    out.setdefault(sid, {"id": int(sid), "seasons": [], "checked": []})["profile"] = profile_fields(best)
+                source_ids.save(rows)
+                save("apifootball.json", out)
+            print("API-FOOTBALL id matching complete.")
+            return
+
+        refresh = args == ["--profiles"]
+        wanted = set() if refresh else set(args)
+        mapped = source_ids.index(rows, "apifootball")
+        print(f"API-FOOTBALL fetch for {len(mapped)} matched player(s), seasons {SEASONS}.")
+        for pid, name, born in players:
+            if wanted and name not in wanted:
                 continue
-            rec = out.setdefault(name, {"id": pid, "seasons": []})
-            if rec.get("id") != pid:  # re-resolved to a different player: drop old rows
-                rec.update(id=pid, seasons=[], checked=[])
+            r = mapped.get(pid)
+            if not r:
+                continue
+            sid = r["source_player_id"]
+            rec = out.setdefault(sid, {"id": int(sid), "seasons": [], "checked": []})
+            if refresh or not rec.get("profile"):
+                p = fetch_profile(sid)
+                if p:
+                    rec["profile"] = profile_fields(p)
+                save("apifootball.json", out)
+            if refresh:
+                continue
             # "checked" = seasons that got a clean answer, including empty ones
             # (didn't play that year). Without it, empty seasons were re-requested
             # every run and burned the 100/day quota on the same few players.
@@ -202,14 +236,14 @@ def main() -> None:
             for season in SEASONS:
                 if int(season) in checked:
                     continue
-                rows = season_rows(pid, season)
-                if rows is None:
+                srows = season_rows(int(sid), season)
+                if srows is None:
                     continue
-                rec["seasons"].extend(rows)
+                rec["seasons"].extend(srows)
                 checked.add(int(season))
                 rec["checked"] = sorted(checked)
                 save("apifootball.json", out)
-            print(f"    {len(rec['seasons'])} season rows total")
+            print(f"  {name}: {len(rec['seasons'])} season rows total")
     except QuotaReached as q:
         print(f"  Daily quota reached ({q}); progress saved, will resume next run.")
 
