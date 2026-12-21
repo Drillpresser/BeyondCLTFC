@@ -13,10 +13,14 @@ Two important free-tier realities:
 
 Skipped entirely when APIFOOTBALL_KEY is unset.
 
+Matching (every run, ~10-12 requests): build the pool of every player API-FOOTBALL
+lists for Charlotte FC in any configured season, then match each unverified ASA
+player by name within that pool, falling back to a unique birth-date match.
+
 Usage:
   python fetch_apifootball.py              # profiles (once) + uncached seasons
   python fetch_apifootball.py "Ben Bender"
-  python fetch_apifootball.py --ids        # retry matching for unmatched players
+  python fetch_apifootball.py --ids        # id matching only (~10-12 requests)
   python fetch_apifootball.py --profiles   # refresh every stored profile (1 req each)
 
 Writes:
@@ -34,7 +38,6 @@ import unicodedata
 
 import config
 import source_ids
-from fetch_wikipedia import title_matches
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -92,52 +95,88 @@ def save(fname: str, data) -> None:
     )
 
 
-def search_term(name: str) -> str:
-    """Longest plain-ASCII word of the surname: the search field only takes
-    letters/digits/spaces (so "Saint-Maximin" -> "Maximin", "Ortíz" -> "Ortiz")."""
-    surname = unicodedata.normalize("NFKD", name.split()[-1]).encode("ascii", "ignore").decode()
-    return max(re.findall(r"[A-Za-z0-9]+", surname) or [surname], key=len)
+def norm_tokens(text: str | None) -> list[str]:
+    ascii_ = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
+    return re.findall(r"[a-z]+", ascii_)
 
 
-def asa_birth_dates() -> dict[str, str]:
-    path = config.RAW_DIR / "asa_players.json"
-    rows = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
-    return {r["player_name"]: r["birth_date"] for r in rows if r.get("birth_date")}
+def cltfc_team_id() -> int | None:
+    """API-FOOTBALL's Charlotte FC team id (APIFOOTBALL_CLTFC_TEAM overrides)."""
+    if os.environ.get("APIFOOTBALL_CLTFC_TEAM"):
+        return int(os.environ["APIFOOTBALL_CLTFC_TEAM"])
+    body = api_get("/teams", search="Charlotte")
+    for row in body.get("response") or []:
+        t = row.get("team") or {}
+        if t.get("country") == "USA" and norm_tokens(t.get("name")) in (["charlotte"], ["charlotte", "fc"]):
+            return t.get("id")
+    return None
 
 
-def _surname(s: str) -> str:
-    words = re.findall(r"[a-z]+", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
-    return words[-1] if words else ""
+def cltfc_pool(team_id: int) -> dict[str, dict]:
+    """Every player API-FOOTBALL lists for Charlotte FC in any configured season.
+    /players?team=&season= is paginated (~20 per page), so walk every page."""
+    pool: dict[str, dict] = {}
+    for season in SEASONS:
+        page = 1
+        while True:
+            body = api_get("/players", team=team_id, season=season, page=page)
+            if body.get("errors"):
+                break  # e.g. a plan-restricted season
+            for row in body.get("response") or []:
+                p = row.get("player") or {}
+                if p.get("id"):
+                    pool[str(p["id"])] = p
+            paging = body.get("paging") or {}
+            if page >= int(paging.get("total") or 1):
+                break
+            page += 1
+    return pool
 
 
-def match(name: str, born: str | None) -> dict | None:
-    """Pick the API-FOOTBALL profile for an ASA player; never a blind first hit.
-
-    With an ASA birth date: surname must appear in the profile name AND the birth
-    date must be identical (two different Alan Francos both pass a name check).
-    Without one: the profile must pass title_matches() and be the only one that does.
-    """
-    term = search_term(name)
-    print(f"  searching '{name}' (as '{term}', born {born})...")
-    body = api_get("/players/profiles", search=term)
-    profiles = [row.get("player", {}) for row in body.get("response") or []]
-
-    def full(p):
-        return f"{p.get('firstname') or ''} {p.get('lastname') or ''}".strip()
-
+def match_in_pool(name: str, born: str | None, pool: dict[str, dict]) -> tuple[dict | None, str | None]:
+    """1) name: every token of the ASA name appears in the profile's names
+          ("Alan Steven Franco" ~ "Alan Steven Franco Palma"); must be unique.
+       2) birth date: the one pool player with the same birth date."""
+    want = set(norm_tokens(name))
+    named = [
+        p for p in pool.values()
+        if want and want <= set(norm_tokens(f"{p.get('firstname') or ''} {p.get('lastname') or ''} {p.get('name') or ''}"))
+    ]
+    if len(named) == 1:
+        return named[0], "roster:name"
     if born:
-        sur = _surname(name)
-        hits = [
-            p for p in profiles
-            if (p.get("birth") or {}).get("date") == born
-            and sur in re.findall(r"[a-z]+", unicodedata.normalize("NFKD", full(p)).encode("ascii", "ignore").decode().lower())
-        ]
-    else:
-        hits = [p for p in profiles if title_matches(name, full(p)) or title_matches(name, p.get("name") or "")]
-        hits = hits if len(hits) == 1 else []  # ambiguous -> no data beats wrong data
-    best = hits[0] if hits else None
-    print(f"    -> {best.get('id') if best else None} {full(best) if best else ''}")
-    return best
+        dated = [p for p in pool.values() if (p.get("birth") or {}).get("date") == born]
+        if len(dated) == 1:
+            return dated[0], "roster:dob"
+    return None, None
+
+
+def match_all(players, rows: list[dict], out: dict) -> None:
+    """(Re)match every unverified player against the Charlotte FC pool."""
+    team_id = cltfc_team_id()
+    if not team_id:
+        print("  Could not resolve Charlotte FC's API-FOOTBALL team id; skipping matching.")
+        return
+    pool = cltfc_pool(team_id)
+    print(f"  Charlotte FC (team {team_id}): {len(pool)} players across seasons {SEASONS}")
+    have = source_ids.index(rows, "apifootball")
+    for pid, name, born in players:
+        existing = have.get(pid)
+        if existing and existing.get("verified"):
+            continue
+        best, method = match_in_pool(name, born, pool)
+        if not best:
+            if not existing:
+                print(f"  {name}: no match in Charlotte FC pool")
+            continue
+        sid = str(best["id"])
+        if existing and existing["source_player_id"] != sid:
+            print(f"  {name}: id changed {existing['source_player_id']} -> {sid} ({method})")
+        elif not existing:
+            print(f"  {name}: matched {sid} ({method})")
+        source_ids.upsert(rows, pid, "apifootball", sid, method)
+        rec = out.setdefault(sid, {"id": int(sid), "seasons": [], "checked": []})
+        rec.setdefault("profile", profile_fields(best))
 
 
 def fetch_profile(pid: str) -> dict | None:
@@ -193,19 +232,12 @@ def main() -> None:
     out = load("apifootball.json")
 
     try:
+        if args != ["--profiles"]:
+            print("API-FOOTBALL id matching (Charlotte FC pool -> name -> birth date)...")
+            match_all(players, rows, out)
+            source_ids.save(rows)
+            save("apifootball.json", out)
         if args == ["--ids"]:
-            have = source_ids.index(rows, "apifootball")
-            for pid, name, born in players:
-                if pid in have:
-                    continue
-                best = match(name, born)
-                if best:
-                    sid = str(best["id"])
-                    source_ids.upsert(rows, pid, "apifootball", sid,
-                                      "search:dob+surname" if born else "search:name")
-                    out.setdefault(sid, {"id": int(sid), "seasons": [], "checked": []})["profile"] = profile_fields(best)
-                source_ids.save(rows)
-                save("apifootball.json", out)
             print("API-FOOTBALL id matching complete.")
             return
 
