@@ -1,0 +1,813 @@
+[
+  {
+    "alt_names": [
+      "S. Arfield"
+    ],
+    "birth_date": "1988-11-01",
+    "name": "Scott Harry Nathaniel Arfield",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "1747"
+  },
+  {
+    "alt_names": [
+      "J. Uronen"
+    ],
+    "birth_date": "1994-07-13",
+    "name": "Jere Juhani Uronen",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "1932"
+  },
+  {
+    "alt_names": [
+      "K. Świderski"
+    ],
+    "birth_date": "1997-01-23",
+    "name": "Karol Grzegorz Świderski",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "2385"
+  },
+  {
+    "alt_names": [
+      "Y. Reyna"
+    ],
+    "birth_date": "1993-09-17",
+    "name": "José Yordy Reyna Serna",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "2432"
+  },
+  {
+    "alt_names": [
+      "H. Afful"
+    ],
+    "birth_date": "1986-07-24",
+    "name": "Harrison Afful",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "3414"
+  },
+  {
+    "alt_names": [
+      "E. Copetti"
+    ],
+    "birth_date": "1996-01-16",
+    "name": "Enzo Nahuel Copetti",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "5635"
+  },
+  {
+    "alt_names": [
+      "R. McGree"
+    ],
+    "birth_date": "1998-11-02",
+    "name": "Riley Patrick McGree",
+    "seasons": [
+      2022
+    ],
+    "source_player_id": "6913"
+  },
+  {
+    "alt_names": [
+      "B. Dejaegere"
+    ],
+    "birth_date": "1991-05-29",
+    "name": "Brecht Dejaegere",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "8482"
+  },
+  {
+    "alt_names": [
+      "Júnior Urso"
+    ],
+    "birth_date": "1989-03-10",
+    "name": "Ocimar de Almeida Júnior",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "10242"
+  },
+  {
+    "alt_names": [
+      "K. Kahlina"
+    ],
+    "birth_date": "1992-07-24",
+    "name": "Kristijan Kahlina",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "14356"
+  },
+  {
+    "alt_names": [
+      "A. Franco"
+    ],
+    "birth_date": "1998-08-21",
+    "name": "Alan Steven Franco Palma",
+    "seasons": [
+      2022
+    ],
+    "source_player_id": "16360"
+  },
+  {
+    "alt_names": [
+      "J. Alcívar"
+    ],
+    "birth_date": "1999-08-05",
+    "name": "Jordy José Alcívar Macías",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "16470"
+  },
+  {
+    "alt_names": [
+      "C. Fuchs"
+    ],
+    "birth_date": "1986-04-07",
+    "name": "Christian Fuchs",
+    "seasons": [
+      2022
+    ],
+    "source_player_id": "18773"
+  },
+  {
+    "alt_names": [
+      "A. Westwood"
+    ],
+    "birth_date": "1990-04-01",
+    "name": "Ashley Roy Westwood",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "18926"
+  },
+  {
+    "alt_names": [
+      "T. Ream"
+    ],
+    "birth_date": "1987-10-05",
+    "name": "Timothy Michael Ream",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "19023"
+  },
+  {
+    "alt_names": [
+      "J. Paterson"
+    ],
+    "birth_date": "1991-12-20",
+    "name": "Jamie Charles Stuart Paterson",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "19280"
+  },
+  {
+    "alt_names": [
+      "N. Byrne"
+    ],
+    "birth_date": "1992-06-05",
+    "name": "Nathan William Byrne",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "19551"
+  },
+  {
+    "alt_names": [
+      "A. Walkes"
+    ],
+    "birth_date": "1997-02-08",
+    "name": "Anton Charles Walkes",
+    "seasons": [
+      2022
+    ],
+    "source_player_id": "19856"
+  },
+  {
+    "alt_names": [
+      "M. Gaines"
+    ],
+    "birth_date": "1998-03-02",
+    "name": "Orrin McKinze Gaines II",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "26434"
+  },
+  {
+    "alt_names": [
+      "C. Ortíz"
+    ],
+    "birth_date": "1992-08-20",
+    "name": "Cristian Jonatan Ortíz",
+    "seasons": [
+      2022
+    ],
+    "source_player_id": "39797"
+  },
+  {
+    "alt_names": [
+      "K. Jóźwiak"
+    ],
+    "birth_date": "1998-04-22",
+    "name": "Kamil Jan Jóźwiak",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "40559"
+  },
+  {
+    "alt_names": [
+      "J. Sobociński"
+    ],
+    "birth_date": "1999-03-20",
+    "name": "Jan Andrzej Sobociński",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "40637"
+  },
+  {
+    "alt_names": [
+      "Nuno Santos"
+    ],
+    "birth_date": "1999-03-02",
+    "name": "Nuno Miguel Valente Santos",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "41587"
+  },
+  {
+    "alt_names": [
+      "Pep Biel"
+    ],
+    "birth_date": "1996-09-05",
+    "name": "Pep Biel Mas Jaume",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "47058"
+  },
+  {
+    "alt_names": [
+      "D. Diani"
+    ],
+    "birth_date": "1998-02-11",
+    "name": "Djibril Diani",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "48580"
+  },
+  {
+    "alt_names": [
+      "D. Jones"
+    ],
+    "birth_date": "1997-03-03",
+    "name": "Derrick Jones Amaniampong",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "50743"
+  },
+  {
+    "alt_names": [
+      "J. Mora"
+    ],
+    "birth_date": "1993-01-15",
+    "name": "Joseph Martín Mora Cortéz",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "50758"
+  },
+  {
+    "alt_names": [
+      "Justin Meram"
+    ],
+    "birth_date": "1988-12-04",
+    "name": "Justin Joseph Meram",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "50840"
+  },
+  {
+    "alt_names": [
+      "B. Bronico"
+    ],
+    "birth_date": "1995-06-20",
+    "name": "Brandt James Bronico",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "50905"
+  },
+  {
+    "alt_names": [
+      "P. Sisniega"
+    ],
+    "birth_date": "1995-07-07",
+    "name": "Pablo Eduardo Sisniega Fink",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "51023"
+  },
+  {
+    "alt_names": [
+      "D. Bingham"
+    ],
+    "birth_date": "1989-10-19",
+    "name": "David Matthew Bingham",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "51048"
+  },
+  {
+    "alt_names": [
+      "B. Tuiloma"
+    ],
+    "birth_date": "1995-03-27",
+    "name": "Bill Poni Tuiloma",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "51236"
+  },
+  {
+    "alt_names": [
+      "A. Zendejas"
+    ],
+    "birth_date": "1995-08-30",
+    "name": "Adrían Zendejas Rodríguez",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "51248"
+  },
+  {
+    "alt_names": [
+      "J. Lindsey"
+    ],
+    "birth_date": "2000-03-27",
+    "name": "Jaylin Chad Lindsey",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "51252"
+  },
+  {
+    "alt_names": [
+      "Andre Shinyashiki"
+    ],
+    "birth_date": "1997-06-11",
+    "name": "Andre Bava Shinyashiki",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "51324"
+  },
+  {
+    "alt_names": [
+      "G. Corujo"
+    ],
+    "birth_date": "1996-08-02",
+    "name": "Guzmán Corujo Bríccola",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "51566"
+  },
+  {
+    "alt_names": [
+      "C. Makoun"
+    ],
+    "birth_date": "2000-03-05",
+    "name": "Christian Frederick Bayoi Makoun Reyes",
+    "seasons": [
+      2022
+    ],
+    "source_player_id": "56290"
+  },
+  {
+    "alt_names": [
+      "N. Scardina"
+    ],
+    "birth_date": "2001-06-22",
+    "name": "Nicholas Scardina",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "71093"
+  },
+  {
+    "alt_names": [
+      "D. Ríos"
+    ],
+    "birth_date": "1995-02-22",
+    "name": "Daniel Armando Ríos Calderón",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "92590"
+  },
+  {
+    "alt_names": [
+      "R. Shealy"
+    ],
+    "birth_date": "1999-09-26",
+    "name": "Russell Shealy",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "103026"
+  },
+  {
+    "alt_names": [
+      "Sergio Ruiz"
+    ],
+    "birth_date": "1994-12-16",
+    "name": "Sergio Ruiz Alonso",
+    "seasons": [
+      2022
+    ],
+    "source_player_id": "122756"
+  },
+  {
+    "alt_names": [
+      "C. Hegardt"
+    ],
+    "birth_date": "2002-01-06",
+    "name": "Christopher Hegardt",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "127793"
+  },
+  {
+    "alt_names": [
+      "L. Abada"
+    ],
+    "birth_date": "2001-10-03",
+    "name": "Liel Abada",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "136138"
+  },
+  {
+    "alt_names": [
+      "A. Malanda"
+    ],
+    "birth_date": "2001-10-29",
+    "name": "Adilson Malanda",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "175037"
+  },
+  {
+    "alt_names": [
+      "Iuri Tavares"
+    ],
+    "birth_date": "2001-03-08",
+    "name": "Iuri António Teixeira Tavares",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "197736"
+  },
+  {
+    "alt_names": [],
+    "birth_date": "2002-02-05",
+    "name": "JahLane Forbes",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "203432"
+  },
+  {
+    "alt_names": [
+      "A. Armour"
+    ],
+    "birth_date": "2002-09-27",
+    "name": "Adam Edouard Armour",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "207033"
+  },
+  {
+    "alt_names": [],
+    "birth_date": "2002-10-14",
+    "name": "Chituru Ethan Odunze",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "237289"
+  },
+  {
+    "alt_names": [
+      "N. Holliday"
+    ],
+    "birth_date": "2006-01-17",
+    "name": "Nicholas Holliday",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "265866"
+  },
+  {
+    "alt_names": [
+      "Vinicius Mello"
+    ],
+    "birth_date": "2002-08-19",
+    "name": "Vinicius Silveira de Mello",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "279795"
+  },
+  {
+    "alt_names": [],
+    "birth_date": "2002-09-18",
+    "name": "Tyger Smalls",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "290894"
+  },
+  {
+    "alt_names": [
+      "João Pedro"
+    ],
+    "birth_date": "2003-03-14",
+    "name": "João Pedro Reginaldo",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "311286"
+  },
+  {
+    "alt_names": [
+      "N. Petković"
+    ],
+    "birth_date": "2003-02-23",
+    "name": "Nikola Petković",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "314420"
+  },
+  {
+    "alt_names": [
+      "K. Vargas"
+    ],
+    "birth_date": "2002-01-02",
+    "name": "Kerwin Andrés Calderón Vargas",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "323800"
+  },
+  {
+    "alt_names": [
+      "D. Poręba"
+    ],
+    "birth_date": "2002-12-01",
+    "name": "David Poręba",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "345106"
+  },
+  {
+    "alt_names": [
+      "I. Toklomati Giorno"
+    ],
+    "birth_date": "2004-08-09",
+    "name": "Idan Toklomati Giorno",
+    "seasons": [
+      2024
+    ],
+    "source_player_id": "348231"
+  },
+  {
+    "alt_names": [
+      "G. Marks"
+    ],
+    "birth_date": "1999-11-10",
+    "name": "George Marks",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "351567"
+  },
+  {
+    "alt_names": [
+      "B. Bender"
+    ],
+    "birth_date": "2001-03-07",
+    "name": "Benjamin Bender",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "351568"
+  },
+  {
+    "alt_names": [],
+    "birth_date": "2000-02-24",
+    "name": "Kyle Holcomb",
+    "seasons": [
+      2022
+    ],
+    "source_player_id": "351569"
+  },
+  {
+    "alt_names": [
+      "K. Santos"
+    ],
+    "birth_date": "1999-09-21",
+    "name": "Laukoa Santos",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "356964"
+  },
+  {
+    "alt_names": [
+      "Q. McNeill"
+    ],
+    "birth_date": "1998-08-30",
+    "name": "Quinn McNeill",
+    "seasons": [
+      2022,
+      2023
+    ],
+    "source_player_id": "363200"
+  },
+  {
+    "alt_names": [
+      "B. Romero"
+    ],
+    "birth_date": "2006-05-11",
+    "name": "Brian Carmona Romero",
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "source_player_id": "375344"
+  },
+  {
+    "alt_names": [
+      "N. Berchimas"
+    ],
+    "birth_date": "2008-02-22",
+    "name": "Nimfasha Berchimas",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "401644"
+  },
+  {
+    "alt_names": [
+      "B. Cambridge"
+    ],
+    "birth_date": "2002-02-09",
+    "name": "Akeil Omari Brandon Cambridge",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "402684"
+  },
+  {
+    "alt_names": [
+      "H. Diop"
+    ],
+    "birth_date": "2001-12-26",
+    "name": "Hamady Diop",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "406707"
+  },
+  {
+    "alt_names": [
+      "A. Privett"
+    ],
+    "birth_date": "2000-08-02",
+    "name": "Andrew Privett",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "407651"
+  },
+  {
+    "alt_names": [
+      "P. Agyemang"
+    ],
+    "birth_date": "2000-11-07",
+    "name": "Patrick Agyemang",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "407652"
+  },
+  {
+    "alt_names": [
+      "I. Walker"
+    ],
+    "birth_date": "2000-07-03",
+    "name": "Isaac Walker",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "410105"
+  },
+  {
+    "alt_names": [
+      "J. Neeley"
+    ],
+    "birth_date": "2005-03-11",
+    "name": "Jack Neeley",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "source_player_id": "413212"
+  }
+]

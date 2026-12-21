@@ -530,5 +530,61 @@
     "birth_date": "1993-09-17",
     "status": "grandfathered",
     "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0077",
+    "name": "Adrián Zendejas",
+    "birth_date": "1995-08-30",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0078",
+    "name": "Russell Shealy",
+    "birth_date": "1999-09-26",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0079",
+    "name": "Chituru Odunze",
+    "birth_date": "2002-10-14",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0080",
+    "name": "Nicholas Holliday",
+    "birth_date": "2006-01-17",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0081",
+    "name": "JahLane Forbes",
+    "birth_date": "2002-02-05",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0082",
+    "name": "Isaac Walker",
+    "birth_date": "2000-07-03",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0083",
+    "name": "Brian Carmona Romero",
+    "birth_date": "2006-05-11",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0084",
+    "name": "David Poreba",
+    "birth_date": "2002-12-01",
+    "status": "auto",
+    "added": "2026-12-21"
   }
 ]
