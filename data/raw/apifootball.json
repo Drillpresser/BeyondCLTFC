@@ -1,4 +1,154 @@
 {
+  "Abdoulaye Doucouré": {
+    "checked": [
+      2022,
+      2023,
+      2024
+    ],
+    "id": 18805,
+    "seasons": [
+      {
+        "apps": 25,
+        "assists": 2,
+        "country": "England",
+        "goals": 5,
+        "league": "Premier League",
+        "minutes": 1526,
+        "season": 2022,
+        "team": "Everton"
+      },
+      {
+        "apps": 1,
+        "assists": null,
+        "country": "England",
+        "goals": 0,
+        "league": "League Cup",
+        "minutes": 81,
+        "season": 2022,
+        "team": "Everton"
+      },
+      {
+        "apps": 1,
+        "assists": null,
+        "country": "England",
+        "goals": 0,
+        "league": "FA Cup",
+        "minutes": 39,
+        "season": 2022,
+        "team": "Everton"
+      },
+      {
+        "apps": 1,
+        "assists": null,
+        "country": "World",
+        "goals": 0,
+        "league": "Friendlies Clubs",
+        "minutes": 46,
+        "season": 2022,
+        "team": "Everton"
+      },
+      {
+        "apps": 2,
+        "assists": null,
+        "country": "World",
+        "goals": 0,
+        "league": "World Cup - Qualification Africa",
+        "minutes": 63,
+        "season": 2022,
+        "team": "Mali"
+      },
+      {
+        "apps": 0,
+        "assists": null,
+        "country": "World",
+        "goals": 0,
+        "league": "Friendlies",
+        "minutes": 0,
+        "season": 2022,
+        "team": "Mali"
+      },
+      {
+        "apps": 0,
+        "assists": null,
+        "country": "World",
+        "goals": 0,
+        "league": "Africa Cup of Nations",
+        "minutes": 0,
+        "season": 2023,
+        "team": "Mali"
+      },
+      {
+        "apps": 32,
+        "assists": 1,
+        "country": "England",
+        "goals": 7,
+        "league": "Premier League",
+        "minutes": 2643,
+        "season": 2023,
+        "team": "Everton"
+      },
+      {
+        "apps": 3,
+        "assists": 1,
+        "country": "England",
+        "goals": 0,
+        "league": "League Cup",
+        "minutes": 118,
+        "season": 2023,
+        "team": "Everton"
+      },
+      {
+        "apps": 0,
+        "assists": null,
+        "country": "England",
+        "goals": 0,
+        "league": "FA Cup",
+        "minutes": 0,
+        "season": 2023,
+        "team": "Everton"
+      },
+      {
+        "apps": 0,
+        "assists": null,
+        "country": null,
+        "goals": 0,
+        "league": "Africa Cup of Nations Qualification",
+        "minutes": 0,
+        "season": 2023,
+        "team": "Mali"
+      },
+      {
+        "apps": 33,
+        "assists": 2,
+        "country": "England",
+        "goals": 3,
+        "league": "Premier League",
+        "minutes": 2577,
+        "season": 2024,
+        "team": "Everton"
+      },
+      {
+        "apps": 1,
+        "assists": 0,
+        "country": "England",
+        "goals": 1,
+        "league": "League Cup",
+        "minutes": 79,
+        "season": 2024,
+        "team": "Everton"
+      },
+      {
+        "apps": 2,
+        "assists": 0,
+        "country": "England",
+        "goals": 0,
+        "league": "FA Cup",
+        "minutes": 66,
+        "season": 2024,
+        "team": "Everton"
+      }
+    ]
+  },
   "Adam Armour": {
     "checked": [
       2022,
