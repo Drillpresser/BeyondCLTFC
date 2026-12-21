@@ -1,14 +1,14 @@
 """Build ESPN's rows for the players staging table from data/raw/espn.json.
 
 One row per matched player (ESPN profile fields, normalised):
-  espn_id, asa_name, first_name, last_name, birth_date, age, height_cm, weight_kg,
+  espn_id, first_name, last_name, birth_date, age, height_cm, weight_kg,
   nationality, headshot_url, position, default_team, default_team_id,
   default_league, default_league_slug
 
 - birth_date: date part only (ESPN sends a UTC timestamp).
 - height/weight: ESPN's inches / lb converted to cm (whole) / kg (1 dp).
 - nationality: full country name (shared COUNTRY_NAMES map with ASA).
-- asa_name: the ASA player name this ESPN id was matched to (join key for now).
+- Keyed by espn_id only; data/tables/player_source_ids.json links it to our player_id.
 
 Writes data/tables/players_espn.json (sorted by name, byte-stable).
 """
@@ -31,7 +31,7 @@ def weight_kg(lb) -> float | None:
 def build() -> list[dict]:
     raw = json.loads((config.RAW_DIR / "espn.json").read_text(encoding="utf-8"))
     rows = []
-    for name, rec in raw.items():
+    for rec in raw.values():
         p = rec.get("profile")
         if not p:
             continue
@@ -41,7 +41,6 @@ def build() -> list[dict]:
         rows.append(
             {
                 "espn_id": p.get("id"),
-                "asa_name": name,
                 "first_name": p.get("firstName"),
                 "last_name": p.get("lastName"),
                 "birth_date": (p.get("dateOfBirth") or "")[:10] or None,
@@ -57,7 +56,7 @@ def build() -> list[dict]:
                 "default_league_slug": league.get("slug"),
             }
         )
-    return sorted(rows, key=lambda r: (r["asa_name"], r["espn_id"] or ""))
+    return sorted(rows, key=lambda r: int(r["espn_id"]))
 
 
 def main() -> None:

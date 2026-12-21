@@ -382,7 +382,14 @@ def main() -> None:
     worldfootball = load_map("worldfootball.json")
     wikidata = load_map("wikidata.json")
     thesportsdb = load_map("thesportsdb.json")
-    espn = load_map("espn.json")
+    # ESPN raw is keyed by ESPN athlete id; re-key by name via player_source_ids.
+    import source_ids
+    espn_raw = load_map("espn.json")
+    espn = {
+        player_names.get(pid, pid): espn_raw[r["source_player_id"]]
+        for pid, r in source_ids.index(source_ids.load(), "espn").items()
+        if r["source_player_id"] in espn_raw
+    }
 
     # (player_id, season, team_id) -> merged season row
     merged: dict[tuple, dict] = {}

@@ -18,10 +18,11 @@ Usage:
   python fetch_espn.py                    # all CLTFC players (asa_players.json)
   python fetch_espn.py "Kristijan Kahlina"
   python fetch_espn.py --profiles         # refresh athlete profiles only (fast)
+  python fetch_espn.py --ids              # (re)match ESPN ids only
 
 Writes:
-  data/raw/espn_ids.json   name -> ESPN athlete id (persistent cache; null = no match)
-  data/raw/espn.json       name -> {id, bio, seasons:[...]}
+  data/tables/player_source_ids.json  (source "espn" rows; verified ones never changed)
+  data/raw/espn.json       ESPN athlete id -> {id, bio, profile, seasons:[...]}
 """
 from __future__ import annotations
 
@@ -32,6 +33,7 @@ import time
 import unicodedata
 
 import config
+import source_ids
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -153,18 +155,18 @@ def roster_athletes(team_id: str) -> dict[str, dict]:
     return out
 
 
-def roster_match(name: str, birth_date: str | None, roster: dict[str, dict]) -> dict | None:
+def roster_match(name: str, birth_date: str | None, roster: dict[str, dict]) -> tuple[dict | None, str | None]:
     """Exact normalised-name hit, else a roster athlete with the same birth date
     sharing a name token (handles "Alan Steven Franco" vs ESPN's "Alan Franco")."""
     if hit := roster.get(norm(name)):
-        return hit
+        return hit, "roster:name"
     if not birth_date:
-        return None
+        return None, None
     tokens = set(norm(name).split())
     for a in roster.values():
         if (a.get("dateOfBirth") or "")[:10] == birth_date and tokens & set(norm(a.get("fullName", "")).split()):
-            return a
-    return None
+            return a, "roster:dob+name"
+    return None, None
 
 
 def search_id(name: str, birth_date: str | None) -> str | None:
@@ -277,66 +279,105 @@ def fetch_profile(athlete_id: str) -> dict:
     }
 
 
-def refresh_profiles() -> None:
-    """--profiles: refresh only the athlete profiles for already-matched ids."""
-    ids = load("espn_ids.json")
-    out = load("espn.json")
-    for name, aid in sorted(ids.items()):
-        if not aid or name not in out:
-            continue
-        try:
-            out[name]["profile"] = fetch_profile(aid)
-            print(f"  {name}: profile ok")
-        except Exception as exc:  # noqa: BLE001
-            print(f"    error for '{name}': {exc}")
-    save("espn.json", out)
-
-
-def main() -> None:
-    if sys.argv[1:] == ["--profiles"]:
-        return refresh_profiles()
+def asa_spine() -> list[tuple[str, str, str | None]]:
+    """(player_id, name, birth_date) for every ASA player."""
     asa = load("asa_players.json") or []
-    birth = {r["player_name"]: r.get("birth_date") for r in asa if r.get("player_name")}
-    names = sys.argv[1:] or sorted(birth)
-    if not names:
+    if not asa:
         sys.exit("Run fetch_asa.py first (need data/raw/asa_players.json).")
-    print(f"ESPN fetch for {len(names)} player(s).")
+    return sorted(
+        {(str(r["player_id"]), r["player_name"], r.get("birth_date")) for r in asa},
+        key=lambda t: t[1],
+    )
 
+
+def match_ids(players, rows: list[dict]) -> dict[str, dict]:
+    """Resolve ESPN ids into player_source_ids. Returns player_id -> roster
+    athlete (when the player is on an ESPN CLTFC roster)."""
     team_id = cltfc_team_id()
     if not team_id:
         sys.exit("Could not resolve Charlotte FC's ESPN team id (API changed?).")
     roster = roster_athletes(team_id)
     print(f"  {len(roster)} roster name keys from ESPN team {team_id}")
+    have = source_ids.index(rows, "espn")
+    on_roster: dict[str, dict] = {}
+    for pid, name, dob in players:
+        a, method = roster_match(name, dob, roster)
+        if a:
+            on_roster[pid] = a
+        existing = have.get(pid)
+        if existing and existing.get("verified"):
+            continue
+        if a:
+            source_ids.upsert(rows, pid, "espn", a["id"], method)
+        elif not existing:  # unmatched so far -> try search (cheap)
+            sid = search_id(name, dob)
+            source_ids.upsert(rows, pid, "espn", sid, "search:dob" if sid else None)
+    return on_roster
 
-    ids = load("espn_ids.json")
+
+def refresh_profiles() -> None:
+    """--profiles: refresh only the athlete profiles for already-matched ids."""
+    rows = source_ids.load()
     out = load("espn.json")
-
-    for name in names:
+    for r in source_ids.index(rows, "espn").values():
+        eid = r["source_player_id"]
+        if eid not in out:
+            continue
         try:
-            a = roster_match(name, birth.get(name), roster)
-            if a:
-                ids[name] = a["id"]
-            elif not ids.get(name):  # unmatched last time -> retry (search is cheap)
-                ids[name] = search_id(name, birth.get(name))
-            aid = ids.get(name)
-            if not aid:
-                print(f"  {name}: no ESPN match")
-                out.pop(name, None)
-                continue
+            out[eid]["profile"] = fetch_profile(eid)
+        except Exception as exc:  # noqa: BLE001
+            print(f"    error for ESPN {eid}: {exc}")
+    save("espn.json", out)
+    print("ESPN profiles refreshed.")
+
+
+def main() -> None:
+    args = sys.argv[1:]
+    if args == ["--profiles"]:
+        return refresh_profiles()
+
+    players = asa_spine()
+    rows = source_ids.load()
+    source_ids.seed_asa(rows)
+    print(f"ESPN id matching for {len(players)} player(s).")
+    on_roster = match_ids(players, rows)
+    source_ids.save(rows)
+    if args == ["--ids"]:
+        print("ESPN id matching complete.")
+        return
+
+    wanted = set(args)
+    espn_ids = source_ids.index(rows, "espn")
+    out = load("espn.json")
+    print("ESPN stats + profiles...")
+    for pid, name, dob in players:
+        if wanted and name not in wanted:
+            continue
+        r = espn_ids.get(pid)
+        if not r:
+            print(f"  {name}: no ESPN match")
+            continue
+        eid = r["source_player_id"]
+        try:
+            a = on_roster.get(pid)
             # Stats are refetched every run: the current season keeps changing.
-            out[name] = {
-                "id": aid,
-                "bio": bio_from(a) if a else (out.get(name) or {}).get("bio", {}),
-                "profile": fetch_profile(aid),
-                "seasons": season_rows(aid, (bio_from(a) if a else {}).get("birth_date") or birth.get(name)),
+            out[eid] = {
+                "id": eid,
+                "bio": bio_from(a) if a else (out.get(eid) or {}).get("bio", {}),
+                "profile": fetch_profile(eid),
+                "seasons": season_rows(eid, (bio_from(a) if a else {}).get("birth_date") or dob),
             }
-            print(f"  {name}: id {aid}, {len(out[name]['seasons'])} season rows")
+            print(f"  {name}: ESPN {eid}, {len(out[eid]['seasons'])} season rows")
         except Exception as exc:  # noqa: BLE001 - keep going past individual failures
             print(f"    error for '{name}': {exc}")
         finally:
-            save("espn_ids.json", ids)
             save("espn.json", out)
 
+    # Drop ids no longer mapped to any player.
+    live = {r["source_player_id"] for r in espn_ids.values()}
+    for eid in [k for k in out if k not in live]:
+        del out[eid]
+    save("espn.json", out)
     print("ESPN fetch complete.")
 
 
