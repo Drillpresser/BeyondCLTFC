@@ -105,6 +105,14 @@ jobs:
         working-directory: scripts
         run: python build_players.py
 
+      - name: Build staging tables
+        working-directory: scripts
+        continue-on-error: true
+        run: |
+          python table_players_asa.py
+          python table_players_espn.py
+          python table_players_apifootball.py
+
       - name: Stop Transfermarkt API sidecar
         if: always()
         continue-on-error: true

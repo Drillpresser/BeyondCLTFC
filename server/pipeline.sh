@@ -40,3 +40,8 @@ optional fetch_worldfootball.py
 optional fetch_espn.py
 
 required build_players.py
+
+# Staging tables (data/tables/) for the piece-by-piece rebuild.
+optional table_players_asa.py
+optional table_players_espn.py
+optional table_players_apifootball.py
