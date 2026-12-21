@@ -4,9 +4,12 @@
 # (which is exactly what failed on the GitHub runner).
 FROM rocker/r-ver:4
 
+# Use the -dev package names: they're stable across Ubuntu releases, whereas the
+# versioned runtime names (libssl3t64, libxml2 -> libxml2-16, ...) change when
+# rocker/r-ver moves to a newer Ubuntu base, which broke `build --pull` (2026-12).
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
-      python3 python3-venv ca-certificates libcurl4 libxml2 libssl3t64 \
+      python3 python3-venv ca-certificates libcurl4-openssl-dev libxml2-dev libssl-dev \
  && rm -rf /var/lib/apt/lists/*
 
 RUN Rscript -e 'install.packages(c("worldfootballR","jsonlite"))' \
