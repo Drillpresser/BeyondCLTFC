@@ -1,9 +1,32 @@
 [
   {
-    "source": "espn",
-    "source_player_id": "223042",
-    "name": "Adrián Zendejas",
-    "birth_date": "1995-08-30",
+    "source": "apifootball",
+    "source_player_id": "406707",
+    "name": "Hamady Diop",
+    "birth_date": "2001-12-26",
+    "seasons": [
+      2023,
+      2024
+    ],
+    "first_seen": "2026-12-21",
+    "decision": null
+  },
+  {
+    "source": "apifootball",
+    "source_player_id": "351569",
+    "name": "Kyle Holcomb",
+    "birth_date": "2000-02-24",
+    "seasons": [
+      2022
+    ],
+    "first_seen": "2026-12-21",
+    "decision": null
+  },
+  {
+    "source": "apifootball",
+    "source_player_id": "6913",
+    "name": "Riley Patrick McGree",
+    "birth_date": "1998-11-02",
     "seasons": [
       2022
     ],
@@ -17,42 +40,6 @@
     "birth_date": "2004-02-03",
     "seasons": [
       2026
-    ],
-    "first_seen": "2026-12-21",
-    "decision": null
-  },
-  {
-    "source": "espn",
-    "source_player_id": "345889",
-    "name": "Brian Carmona Romero",
-    "birth_date": "2006-05-11",
-    "seasons": [
-      2022,
-      2023,
-      2025
-    ],
-    "first_seen": "2026-12-21",
-    "decision": null
-  },
-  {
-    "source": "espn",
-    "source_player_id": "297374",
-    "name": "Chituru Odunze",
-    "birth_date": "2002-10-14",
-    "seasons": [
-      2024,
-      2025
-    ],
-    "first_seen": "2026-12-21",
-    "decision": null
-  },
-  {
-    "source": "espn",
-    "source_player_id": "362678",
-    "name": "David Poreba",
-    "birth_date": "2002-12-01",
-    "seasons": [
-      2023
     ],
     "first_seen": "2026-12-21",
     "decision": null
@@ -81,57 +68,12 @@
   },
   {
     "source": "espn",
-    "source_player_id": "316838",
-    "name": "Isaac Walker",
-    "birth_date": "2000-07-03",
-    "seasons": [
-      2023,
-      2026
-    ],
-    "first_seen": "2026-12-21",
-    "decision": null
-  },
-  {
-    "source": "espn",
-    "source_player_id": "308773",
-    "name": "JahLane Forbes",
-    "birth_date": "2002-02-05",
-    "seasons": [
-      2024
-    ],
-    "first_seen": "2026-12-21",
-    "decision": null
-  },
-  {
-    "source": "espn",
     "source_player_id": "360850",
     "name": "Mikah Thomas",
     "birth_date": "2005-02-21",
     "seasons": [
       2025,
       2026
-    ],
-    "first_seen": "2026-12-21",
-    "decision": null
-  },
-  {
-    "source": "espn",
-    "source_player_id": "304166",
-    "name": "Nicholas Holliday",
-    "birth_date": "2006-01-17",
-    "seasons": [
-      2024
-    ],
-    "first_seen": "2026-12-21",
-    "decision": null
-  },
-  {
-    "source": "espn",
-    "source_player_id": "273248",
-    "name": "Russell Shealy",
-    "birth_date": "1999-09-26",
-    "seasons": [
-      2023
     ],
     "first_seen": "2026-12-21",
     "decision": null

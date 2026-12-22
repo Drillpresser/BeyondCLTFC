@@ -904,6 +904,13 @@
   },
   {
     "player_id": "p0045",
+    "source": "apifootball",
+    "source_player_id": "311286",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0045",
     "source": "asa",
     "source_player_id": "jYQJgRXGMG",
     "match_method": "asa",
@@ -936,6 +943,13 @@
     "source_player_id": "156215",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0047",
+    "source": "apifootball",
+    "source_player_id": "10242",
+    "match_method": "match:name",
+    "verified": false
   },
   {
     "player_id": "p0047",
@@ -1013,6 +1027,13 @@
     "source_player_id": "340596",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0051",
+    "source": "apifootball",
+    "source_player_id": "356964",
+    "match_method": "match:dob",
+    "verified": false
   },
   {
     "player_id": "p0051",
@@ -1531,5 +1552,117 @@
     "source_player_id": "184976",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0077",
+    "source": "apifootball",
+    "source_player_id": "51248",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0077",
+    "source": "espn",
+    "source_player_id": "223042",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0078",
+    "source": "apifootball",
+    "source_player_id": "103026",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0078",
+    "source": "espn",
+    "source_player_id": "273248",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0079",
+    "source": "apifootball",
+    "source_player_id": "237289",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0079",
+    "source": "espn",
+    "source_player_id": "297374",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0080",
+    "source": "apifootball",
+    "source_player_id": "265866",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0080",
+    "source": "espn",
+    "source_player_id": "304166",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0081",
+    "source": "apifootball",
+    "source_player_id": "203432",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0081",
+    "source": "espn",
+    "source_player_id": "308773",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0082",
+    "source": "apifootball",
+    "source_player_id": "410105",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0082",
+    "source": "espn",
+    "source_player_id": "316838",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0083",
+    "source": "apifootball",
+    "source_player_id": "375344",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0083",
+    "source": "espn",
+    "source_player_id": "345889",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0084",
+    "source": "apifootball",
+    "source_player_id": "345106",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0084",
+    "source": "espn",
+    "source_player_id": "362678",
+    "match_method": "match:name",
+    "verified": false
   }
 ]
