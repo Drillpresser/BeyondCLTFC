@@ -17,10 +17,12 @@ Pipeline:
 Usage:
   python fetch_espn.py                    # all CLTFC players (asa_players.json)
   python fetch_espn.py "Kristijan Kahlina"
+  python fetch_espn.py --profiles         # refresh athlete profiles only (fast)
+  python fetch_espn.py --ids              # Charlotte FC list + id search only
 
 Writes:
-  data/raw/espn_ids.json   name -> ESPN athlete id (persistent cache; null = no match)
-  data/raw/espn.json       name -> {id, bio, seasons:[...]}
+  data/tables/player_source_ids.json  (source "espn" rows; verified ones never changed)
+  data/raw/espn.json       ESPN athlete id -> {id, bio, profile, seasons:[...]}
 """
 from __future__ import annotations
 
@@ -31,6 +33,8 @@ import time
 import unicodedata
 
 import config
+import registry
+import source_ids
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -139,31 +143,35 @@ def bio_from(a: dict) -> dict:
 
 
 def roster_athletes(team_id: str) -> dict[str, dict]:
-    """normalised name -> roster athlete record, across every configured season."""
+    """ESPN athlete id -> {"athlete": roster record, "seasons": [...]}, across
+    every configured season (later seasons win -> freshest bio)."""
     out: dict[str, dict] = {}
     for season in config.SEASONS:
         data = get(
             f"{config.ESPN_SITE_API}/{config.ESPN_MLS}/teams/{team_id}/roster", season=season
         ) or {}
         for a in data.get("athletes", []):
-            for key in {norm(a.get("fullName", "")), norm(a.get("displayName", ""))}:
-                if key:
-                    out[key] = a  # later seasons win -> freshest bio
+            rec = out.setdefault(str(a["id"]), {"athlete": a, "seasons": []})
+            rec["athlete"] = a
+            rec["seasons"].append(int(season))
     return out
 
 
-def roster_match(name: str, birth_date: str | None, roster: dict[str, dict]) -> dict | None:
-    """Exact normalised-name hit, else a roster athlete with the same birth date
-    sharing a name token (handles "Alan Steven Franco" vs ESPN's "Alan Franco")."""
-    if hit := roster.get(norm(name)):
-        return hit
-    if not birth_date:
-        return None
-    tokens = set(norm(name).split())
-    for a in roster.values():
-        if (a.get("dateOfBirth") or "")[:10] == birth_date and tokens & set(norm(a.get("fullName", "")).split()):
-            return a
-    return None
+def roster_list(roster: dict[str, dict]) -> list[dict]:
+    """ESPN's Charlotte FC list in reconcile.py's candidate shape."""
+    rows = []
+    for eid, rec in roster.items():
+        a = rec["athlete"]
+        names = {a.get("fullName"), a.get("displayName")} - {None, ""}
+        name = a.get("fullName") or a.get("displayName")
+        rows.append({
+            "source_player_id": eid,
+            "name": name,
+            "alt_names": sorted(names - {name}),
+            "birth_date": (a.get("dateOfBirth") or "")[:10] or None,
+            "seasons": sorted(rec["seasons"]),
+        })
+    return sorted(rows, key=lambda r: int(r["source_player_id"]))
 
 
 def search_id(name: str, birth_date: str | None) -> str | None:
@@ -248,48 +256,115 @@ def season_rows(athlete_id: str, birth_date: str | None = None) -> list[dict]:
     return rows
 
 
+def fetch_profile(athlete_id: str) -> dict:
+    """Raw athlete profile with the position/team/league $refs resolved.
+    Kept close to ESPN's own shape; table_players_espn.py normalises it."""
+    a = get(f"{config.ESPN_CORE_API}/athletes/{athlete_id}") or {}
+
+    def ref(key: str, fields: tuple[str, ...]) -> dict | None:
+        r = a.get(key)
+        if not (isinstance(r, dict) and "$ref" in r):
+            return None
+        doc = get_ref(r["$ref"])
+        return {f: doc.get(f) for f in fields if doc.get(f) is not None}
+
+    return {
+        "id": a.get("id"),
+        "firstName": a.get("firstName"),
+        "lastName": a.get("lastName"),
+        "dateOfBirth": a.get("dateOfBirth"),
+        "age": a.get("age"),
+        "height": a.get("height"),  # inches
+        "weight": a.get("weight"),  # lb
+        "citizenship": a.get("citizenship"),
+        "headshot": (a.get("headshot") or {}).get("href"),
+        "position": ref("position", ("id", "name", "abbreviation")),
+        "defaultTeam": ref("defaultTeam", ("id", "displayName", "abbreviation")),
+        "defaultLeague": ref("defaultLeague", ("id", "name", "slug")),
+    }
+
+
+def attach_by_search(players: list[dict], rows: list[dict]) -> None:
+    """Registered players with no ESPN id yet (often short stays missing from
+    ESPN's rosters): site search, accepted only on an exact birth-date match."""
+    have = source_ids.index(rows, "espn")
+    for p in players:
+        if p["player_id"] in have:
+            continue
+        sid = search_id(p["name"], p.get("birth_date"))
+        if sid:
+            source_ids.upsert(rows, p["player_id"], "espn", sid, "search:dob")
+            print(f"  {p['name']}: linked ESPN {sid} by search")
+
+
+def refresh_profiles() -> None:
+    """--profiles: refresh only the athlete profiles for already-matched ids."""
+    rows = source_ids.load()
+    out = load("espn.json")
+    for r in source_ids.index(rows, "espn").values():
+        eid = r["source_player_id"]
+        if eid not in out:
+            continue
+        try:
+            out[eid]["profile"] = fetch_profile(eid)
+        except Exception as exc:  # noqa: BLE001
+            print(f"    error for ESPN {eid}: {exc}")
+    save("espn.json", out)
+    print("ESPN profiles refreshed.")
+
+
 def main() -> None:
-    asa = load("asa_players.json") or []
-    birth = {r["player_name"]: r.get("birth_date") for r in asa if r.get("player_name")}
-    names = sys.argv[1:] or sorted(birth)
-    if not names:
-        sys.exit("Run fetch_asa.py first (need data/raw/asa_players.json).")
-    print(f"ESPN fetch for {len(names)} player(s).")
+    args = sys.argv[1:]
+    if args == ["--profiles"]:
+        return refresh_profiles()
 
     team_id = cltfc_team_id()
     if not team_id:
         sys.exit("Could not resolve Charlotte FC's ESPN team id (API changed?).")
     roster = roster_athletes(team_id)
-    print(f"  {len(roster)} roster name keys from ESPN team {team_id}")
+    save("espn_roster.json", roster_list(roster))
+    print(f"  ESPN Charlotte FC list: {len(roster)} athletes (team {team_id}) -> espn_roster.json")
 
-    ids = load("espn_ids.json")
+    players = registry.load()
+    rows = source_ids.load()
+    attach_by_search(players, rows)
+    source_ids.save(rows)
+    if args == ["--ids"]:
+        print("ESPN list + id search complete.")
+        return
+
+    wanted = set(args)
+    espn_ids = source_ids.index(rows, "espn")
     out = load("espn.json")
-
-    for name in names:
+    print("ESPN stats + profiles...")
+    for p in players:
+        name, dob = p["name"], p.get("birth_date")
+        if wanted and name not in wanted:
+            continue
+        r = espn_ids.get(p["player_id"])
+        if not r:
+            continue
+        eid = r["source_player_id"]
         try:
-            a = roster_match(name, birth.get(name), roster)
-            if a:
-                ids[name] = a["id"]
-            elif not ids.get(name):  # unmatched last time -> retry (search is cheap)
-                ids[name] = search_id(name, birth.get(name))
-            aid = ids.get(name)
-            if not aid:
-                print(f"  {name}: no ESPN match")
-                out.pop(name, None)
-                continue
+            a = (roster.get(eid) or {}).get("athlete")
             # Stats are refetched every run: the current season keeps changing.
-            out[name] = {
-                "id": aid,
-                "bio": bio_from(a) if a else (out.get(name) or {}).get("bio", {}),
-                "seasons": season_rows(aid, (bio_from(a) if a else {}).get("birth_date") or birth.get(name)),
+            out[eid] = {
+                "id": eid,
+                "bio": bio_from(a) if a else (out.get(eid) or {}).get("bio", {}),
+                "profile": fetch_profile(eid),
+                "seasons": season_rows(eid, (bio_from(a) if a else {}).get("birth_date") or dob),
             }
-            print(f"  {name}: id {aid}, {len(out[name]['seasons'])} season rows")
+            print(f"  {name}: ESPN {eid}, {len(out[eid]['seasons'])} season rows")
         except Exception as exc:  # noqa: BLE001 - keep going past individual failures
             print(f"    error for '{name}': {exc}")
         finally:
-            save("espn_ids.json", ids)
             save("espn.json", out)
 
+    # Drop ids no longer mapped to any player.
+    live = {r["source_player_id"] for r in espn_ids.values()}
+    for eid in [k for k in out if k not in live]:
+        del out[eid]
+    save("espn.json", out)
     print("ESPN fetch complete.")
 
 

@@ -15,7 +15,12 @@ Usage:
   python fetch_wikipedia.py                       # all CLTFC players (asa_players.json)
   python fetch_wikipedia.py "Ashley Westwood"     # just these (testing)
 
+Also saves the "List of Charlotte FC players" article (name, position, country,
+page title) as data/raw/wikipedia_list.json. Raw wikitext (?action=raw) is used
+because the MediaWiki API rate-limits shared cloud IPs.
+
 Writes:
+  data/raw/wikipedia_list.json      [{wiki_title, name, position, country}]
   data/raw/wikipedia_titles.json    name -> resolved page title (persistent cache)
   data/raw/wikipedia_careers.json   name -> [season rows]
 """
@@ -227,6 +232,58 @@ def parse_career(html: str) -> list[dict]:
     return rows
 
 
+LIST_TITLE = "List of Charlotte FC players"
+SORTNAME_RE = re.compile(r"\{\{sortname\|([^|}]*)\|([^|}]*)((?:\|[^}]*)?)\}\}")
+FLAG_RE = re.compile(r"\{\{flag(?:icon)?\|([^|}]+)")
+POS_RE = re.compile(r"\[\[[^\]|]*\|(GK|DF|MF|FW)\]\]|\b(GK|DF|MF|FW)\b")
+
+
+def parse_player_list(wikitext: str) -> list[dict]:
+    """Rows of the outfield + goalkeeper tables. Goalkeepers have no position column."""
+    rows, section = [], None
+    for line in wikitext.splitlines():
+        if line.startswith("=="):
+            low = line.lower()
+            section = "GK" if "goalkeeper" in low else "outfield" if "outfield" in low else None
+            continue
+        if not section or not line.startswith("|") or line.startswith(("|-", "|}")):
+            continue
+        m = SORTNAME_RE.search(line)
+        if not m:
+            continue
+        first, last, extra = m.group(1).strip(), m.group(2).strip(), m.group(3)
+        name = f"{first} {last}".strip()
+        title = name
+        for arg in filter(None, extra.split("|")):
+            if arg.startswith("dab="):
+                title = f"{name} ({arg[4:].strip()})"
+            elif "=" not in arg:
+                title = arg.strip()
+        cells = line[m.end():].split("||")
+        pos = "GK"
+        if section == "outfield":
+            pm = POS_RE.search(cells[1] if len(cells) > 1 else "")
+            pos = (pm.group(1) or pm.group(2)) if pm else None
+        fm = FLAG_RE.search(line)
+        rows.append(
+            {
+                "wiki_title": title,
+                "name": name,
+                "position": pos,
+                "country": fm.group(1).strip() if fm else None,
+            }
+        )
+    return rows
+
+
+def fetch_player_list() -> list[dict]:
+    resp = polite_get(config.WIKI_PAGE + LIST_TITLE.replace(" ", "_"), params={"action": "raw"})
+    rows = parse_player_list(resp.text)
+    if not rows:
+        raise RuntimeError(f"No players parsed from '{LIST_TITLE}' — page layout changed?")
+    return rows
+
+
 def load_cache(fname: str) -> dict:
     path = config.RAW_DIR / fname
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
@@ -247,6 +304,14 @@ def player_names_from_asa() -> list[str]:
 
 
 def main() -> None:
+    if not sys.argv[1:]:
+        try:
+            plist = fetch_player_list()
+            save("wikipedia_list.json", plist)
+            print(f"'{LIST_TITLE}': {len(plist)} players")
+        except Exception as exc:  # noqa: BLE001
+            print(f"  error reading '{LIST_TITLE}': {exc}")
+
     names = sys.argv[1:] or player_names_from_asa()
     print(f"Wikipedia career scrape for {len(names)} player(s).")
 

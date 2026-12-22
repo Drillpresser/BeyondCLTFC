@@ -39,4 +39,14 @@ optional fetch_apifootball.py
 optional fetch_worldfootball.py
 optional fetch_espn.py
 
+# Decide who is a player from every source's Charlotte FC list (2+ lists ->
+# added; 1 list -> data/tables/player_review.json for review).
+optional reconcile.py
+
 required build_players.py
+
+# Staging tables (data/tables/) for the piece-by-piece rebuild.
+optional table_players_asa.py
+optional table_players_espn.py
+optional table_players_apifootball.py
+optional table_players_wikipedia.py

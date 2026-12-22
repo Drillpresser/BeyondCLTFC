@@ -16,7 +16,7 @@ scheduled commit is a snapshot, so **git history is the time series** — no dat
 | --- | --- | --- |
 | [American Soccer Analysis (ASA)](https://app.americansocceranalysis.com) | MLS per-season stats (goals, shots, assists, minutes) during CLTFC tenure | Public API (`itscalledsoccer`) |
 | [Transfermarkt](https://www.transfermarkt.com) | **Primary** cross-league career stats (apps/goals/assists/minutes by competition & season) + bio | Self-hosted [`felipeall/transfermarkt-api`](https://github.com/felipeall/transfermarkt-api) over HTTP |
-| [Wikipedia](https://en.wikipedia.org) | Cross-league career season stats (before/after) | MediaWiki API + `pandas.read_html` |
+| [Wikipedia](https://en.wikipedia.org) | "List of Charlotte FC players" (name, position, country) + cross-league career season stats | raw wikitext (`?action=raw`) + `pandas.read_html` |
 | [Wikidata](https://www.wikidata.org) | Bio + club-membership timelines (with match/goal counts) for tenure cross-check | SPARQL (ToS-clean, any IP) |
 | [TheSportsDB](https://www.thesportsdb.com) | Bio, photos, former teams, honours | Free JSON API |
 | [API-FOOTBALL](https://www.api-football.com) | Sanctioned MLS/Liga MX/Europe per-season backstop | REST API (free key, 100 req/day) |
@@ -75,10 +75,10 @@ scripts/                 Python fetch + build pipeline
   config.py              CLTFC identity, tenure boundaries, phase logic, source config
   fetch_asa.py           ASA API        -> data/raw/asa_*.json
   fetch_transfermarkt.py Transfermarkt  -> data/raw/transfermarkt.json (self-hosted API)
-  fetch_wikipedia.py     Wikipedia      -> data/raw/wikipedia_careers.json
+  fetch_wikipedia.py     Wikipedia      -> data/raw/wikipedia_list.json, wikipedia_careers.json
   fetch_wikidata.py      Wikidata SPARQL-> data/raw/wikidata.json (bio + club timelines)
   fetch_thesportsdb.py   TheSportsDB    -> data/raw/thesportsdb.json (bio, former teams)
-  fetch_apifootball.py   API-FOOTBALL   -> data/raw/apifootball.json (needs APIFOOTBALL_KEY)
+  fetch_apifootball.py   API-FOOTBALL   -> data/raw/apifootball.json (needs APIFOOTBALL_KEY; ids in data/tables/player_source_ids.json)
   fetch_espn.py          ESPN           -> data/raw/espn.json (unofficial API, no key)
   fetch_worldfootball.py → fetch_worldfootball.R -> data/raw/worldfootball.json (needs R)
   fetch_fbref.py         FBref          -> data/raw/fbref_careers.json (best-effort)
@@ -131,6 +131,28 @@ API-FOOTBALL in CI; leave it unset to skip that source.
 
 In production the `deploy-site.yml` workflow copies `data/` into the build, so the
 site fetches `./data/players.json` in both dev and prod.
+
+## Who counts as a player (registry + reconcile)
+
+Players have our own ids (`p0001`, …) in `data/tables/players.json`; each source's id
+for them is in `data/tables/player_source_ids.json`. Every refresh, each source saves
+its **Charlotte FC list** (ASA: players with CLTFC minutes; ESPN: season rosters;
+API-FOOTBALL: team-season squads) and `scripts/reconcile.py` matches them with
+`scripts/matching.py` (name, then unique birth date):
+
+- on **2+ lists** → added automatically (`status: auto`);
+- on **1 list** → logged and queued in `data/tables/player_review.json`;
+- the original 76 ASA players are `grandfathered`.
+
+Review single-list players with:
+
+```bash
+python reconcile.py --confirm espn:219661   # add (status: confirmed)
+python reconcile.py --reject  espn:223042   # never add
+python reconcile.py --link apifootball:406707 p0031   # same person as an existing player
+```
+
+`--confirm` refuses if an existing player has the same name; use `--link` instead.
 
 ## Ad-hoc lookups via MCP (ESPN)
 

@@ -1,0 +1,590 @@
+[
+  {
+    "player_id": "p0001",
+    "name": "Abdoulaye Doucouré",
+    "birth_date": "1993-01-01",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0002",
+    "name": "Adam Armour",
+    "birth_date": "2002-09-27",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0003",
+    "name": "Adilson Malanda",
+    "birth_date": "2001-10-29",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0004",
+    "name": "Alan Steven Franco",
+    "birth_date": "1998-08-21",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0005",
+    "name": "Allan Saint-Maximin",
+    "birth_date": "1997-03-12",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0006",
+    "name": "Andre Shinyashiki",
+    "birth_date": "1997-06-11",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0007",
+    "name": "Andrew Privett",
+    "birth_date": "2000-08-02",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0008",
+    "name": "Anton Walkes",
+    "birth_date": "1997-02-08",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0009",
+    "name": "Archie Goodwin",
+    "birth_date": "2004-11-07",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0010",
+    "name": "Aron John",
+    "birth_date": "2006-04-03",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0011",
+    "name": "Ashley Westwood",
+    "birth_date": "1990-04-01",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0012",
+    "name": "Baye Coulibaly",
+    "birth_date": "2006-01-08",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0013",
+    "name": "Ben Bender",
+    "birth_date": "2001-03-07",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0014",
+    "name": "Bill Tuiloma",
+    "birth_date": "1995-03-27",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0015",
+    "name": "Brandon Cambridge",
+    "birth_date": "2002-02-09",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0016",
+    "name": "Brandt Bronico",
+    "birth_date": "1995-06-20",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0017",
+    "name": "Brecht Dejaegere",
+    "birth_date": "1991-05-29",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0018",
+    "name": "Christian Fuchs",
+    "birth_date": "1986-04-07",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0019",
+    "name": "Christian Makoun",
+    "birth_date": "2000-03-05",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0020",
+    "name": "Christian Ortíz",
+    "birth_date": "1992-08-20",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0021",
+    "name": "Christopher Hegardt",
+    "birth_date": "2002-01-06",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0022",
+    "name": "Daniel Ríos",
+    "birth_date": "1995-02-22",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0023",
+    "name": "David Bingham",
+    "birth_date": "1989-10-19",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0024",
+    "name": "David Schnegg",
+    "birth_date": "1998-09-29",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0025",
+    "name": "Derrick Jones",
+    "birth_date": "1997-03-03",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0026",
+    "name": "Djibril Diani",
+    "birth_date": "1998-02-11",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0027",
+    "name": "Enzo Copetti",
+    "birth_date": "1996-01-16",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0028",
+    "name": "Eryk Williamson",
+    "birth_date": "1997-06-11",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0029",
+    "name": "George Marks",
+    "birth_date": "1999-11-10",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0030",
+    "name": "Guzmán Corujo",
+    "birth_date": "1996-08-02",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0031",
+    "name": "Hamady Diop",
+    "birth_date": "2002-06-06",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0032",
+    "name": "Harrison Afful",
+    "birth_date": "1986-07-24",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0033",
+    "name": "Harry Toffolo",
+    "birth_date": "1995-08-19",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0034",
+    "name": "Henry Kessler",
+    "birth_date": "1998-06-25",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0035",
+    "name": "Idan Toklomati",
+    "birth_date": "2004-08-09",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0036",
+    "name": "Iuri Tavares",
+    "birth_date": "2001-03-08",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0037",
+    "name": "Jack Neeley",
+    "birth_date": "2005-03-11",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0038",
+    "name": "Jahkeele Marshall-Rutty",
+    "birth_date": "2004-06-16",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0039",
+    "name": "Jamie Paterson",
+    "birth_date": "1991-12-20",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0040",
+    "name": "Jan Sobociński",
+    "birth_date": "1999-03-20",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0041",
+    "name": "Jaylin Lindsey",
+    "birth_date": "2000-03-27",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0042",
+    "name": "Jere Uronen",
+    "birth_date": "1994-07-13",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0043",
+    "name": "Jordy Alcívar",
+    "birth_date": "1999-08-05",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0044",
+    "name": "Joseph Mora",
+    "birth_date": "1993-01-15",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0045",
+    "name": "João Pedro",
+    "birth_date": "2003-03-14",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0046",
+    "name": "Justin Meram",
+    "birth_date": "1988-12-04",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0047",
+    "name": "Júnior Urso",
+    "birth_date": "1989-03-10",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0048",
+    "name": "Kamil Jozwiak",
+    "birth_date": "1998-04-22",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0049",
+    "name": "Karol Swiderski",
+    "birth_date": "1997-01-23",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0050",
+    "name": "Kerwin Vargas",
+    "birth_date": "2002-01-02",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0051",
+    "name": "Koa Santos",
+    "birth_date": "1999-09-21",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0052",
+    "name": "Kristijan Kahlina",
+    "birth_date": "1992-07-24",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0053",
+    "name": "Liel Abada",
+    "birth_date": "2001-10-03",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0054",
+    "name": "Luca De La Torre",
+    "birth_date": "1998-05-23",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0055",
+    "name": "McKinze Gaines",
+    "birth_date": "1998-03-02",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0056",
+    "name": "Morrison Agyemang",
+    "birth_date": "2004-12-21",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0057",
+    "name": "Nathan Byrne",
+    "birth_date": "1992-06-05",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0058",
+    "name": "Nathan Richmond",
+    "birth_date": "2004-01-26",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0059",
+    "name": "Nick Scardina",
+    "birth_date": "2001-06-22",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0060",
+    "name": "Nikola Petkovic",
+    "birth_date": "2003-02-23",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0061",
+    "name": "Nimfasha Berchimas",
+    "birth_date": "2008-02-22",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0062",
+    "name": "Nuno Santos",
+    "birth_date": "1999-03-02",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0063",
+    "name": "Pablo Sisniega",
+    "birth_date": "1995-07-07",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0064",
+    "name": "Patrick Agyemang",
+    "birth_date": "2000-11-07",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0065",
+    "name": "Pep Biel",
+    "birth_date": "1996-09-05",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0066",
+    "name": "Quinn McNeill",
+    "birth_date": "1998-08-30",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0067",
+    "name": "Rodolfo Aloko",
+    "birth_date": "2006-12-26",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0068",
+    "name": "Scott Arfield",
+    "birth_date": "1988-11-01",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0069",
+    "name": "Sergio Ruiz",
+    "birth_date": "1994-12-16",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0070",
+    "name": "Souleyman Doumbia",
+    "birth_date": "1996-09-24",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0071",
+    "name": "Tim Ream",
+    "birth_date": "1987-10-05",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0072",
+    "name": "Tyger Smalls",
+    "birth_date": "2002-09-18",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0073",
+    "name": "Vinicius Mello",
+    "birth_date": "2002-08-19",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0074",
+    "name": "Wilfried Zaha",
+    "birth_date": "1992-11-10",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0075",
+    "name": "Will Cleary",
+    "birth_date": "2003-02-17",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0076",
+    "name": "Yordy Reyna",
+    "birth_date": "1993-09-17",
+    "status": "grandfathered",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0077",
+    "name": "Adrián Zendejas",
+    "birth_date": "1995-08-30",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0078",
+    "name": "Russell Shealy",
+    "birth_date": "1999-09-26",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0079",
+    "name": "Chituru Odunze",
+    "birth_date": "2002-10-14",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0080",
+    "name": "Nicholas Holliday",
+    "birth_date": "2006-01-17",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0081",
+    "name": "JahLane Forbes",
+    "birth_date": "2002-02-05",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0082",
+    "name": "Isaac Walker",
+    "birth_date": "2000-07-03",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0083",
+    "name": "Brian Carmona Romero",
+    "birth_date": "2006-05-11",
+    "status": "auto",
+    "added": "2026-12-21"
+  },
+  {
+    "player_id": "p0084",
+    "name": "David Poreba",
+    "birth_date": "2002-12-01",
+    "status": "auto",
+    "added": "2026-12-21"
+  }
+]

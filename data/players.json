@@ -26171,7 +26171,7 @@
         "wikidata": {
           "birth_date": "2004-08-09",
           "height_m": "1.83",
-          "nationality": "Israel",
+          "nationality": "Benin",
           "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NCFC%20vs%20Charlotte%20%282025%20US%20Open%20Cup%29%20044%20%28cropped%29.jpg",
           "position": "forward"
         },
@@ -26817,7 +26817,8 @@
           "matches": null,
           "start": 2024
         }
-      ]
+      ],
+      "edited": true
     },
     {
       "player_id": "asa:Oa5wApPjQ1",

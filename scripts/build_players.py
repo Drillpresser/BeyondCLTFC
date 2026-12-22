@@ -378,11 +378,27 @@ def main() -> None:
     fbref_careers = load_map("fbref_careers.json")
     wiki_careers = load_map("wikipedia_careers.json")
     transfermarkt = load_map("transfermarkt.json")
-    apifootball = load_map("apifootball.json")
     worldfootball = load_map("worldfootball.json")
     wikidata = load_map("wikidata.json")
     thesportsdb = load_map("thesportsdb.json")
-    espn = load_map("espn.json")
+    # ESPN / API-FOOTBALL raw files are keyed by provider id; re-key by name
+    # via player_source_ids.
+    import source_ids
+    id_rows = source_ids.load()
+
+    # our player_id -> ASA name (this legacy build is still keyed by ASA player).
+    asa_of = {pid: r["source_player_id"] for pid, r in source_ids.index(id_rows, "asa").items()}
+
+    def by_name(fname: str, source: str) -> dict:
+        raw = load_map(fname)
+        return {
+            player_names.get(asa_of[pid], asa_of[pid]): raw[r["source_player_id"]]
+            for pid, r in source_ids.index(id_rows, source).items()
+            if r["source_player_id"] in raw and pid in asa_of
+        }
+
+    espn = by_name("espn.json", "espn")
+    apifootball = by_name("apifootball.json", "apifootball")
 
     # (player_id, season, team_id) -> merged season row
     merged: dict[tuple, dict] = {}
