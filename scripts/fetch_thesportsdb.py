@@ -34,9 +34,9 @@ except ImportError:
 session = requests.Session()
 session.headers.update({"User-Agent": config.WIKI_USER_AGENT})
 
-# The shared test key is limited to about 30 requests a minute, so we go slow and back
+# The shared test key is limited to roughly 10 requests a minute (then a 2-minute wait), so we go slow and back
 # off on 429. Set THESPORTSDB_KEY to your own key for faster, more complete runs.
-DELAY = 2.0
+DELAY = 6.0
 
 
 def polite_get(path: str, *, retries: int = 5, **params):

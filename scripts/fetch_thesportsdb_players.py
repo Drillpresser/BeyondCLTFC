@@ -1,4 +1,4 @@
-"""Fetch our players' records from TheSportsDB (free API, about 30 requests a minute).
+"""Fetch our players' records from TheSportsDB (free API, roughly 10 requests a minute).
 
 Finding a player: search every spelling our sources use for them, and accept a
 footballer with a matching name (matching.py) AND the same birth date. The free
@@ -7,7 +7,7 @@ with a different birth date is queued in player_review.json only if the record
 is at Charlotte FC or carries an id we already have for the player.
 
 Found players are linked in player_source_ids straight away and refreshed by id
-from then on. TheSportsDB is not a Charlotte FC list in reconcile.py: the free
+from then on, saving after each one. TheSportsDB is not a Charlotte FC list in reconcile.py: the free
 API only returns part of a squad.
 
 Writes data/raw/thesportsdb_players.json: TheSportsDB id -> record.
@@ -76,6 +76,11 @@ def main() -> None:
     rejected = {r["source_player_id"] for r in review if r["source"] == SOURCE and r["decision"] == "reject"}
     queued = {r["source_player_id"] for r in review if r["source"] == SOURCE}
 
+    def save() -> None:
+        path.write_text(json.dumps(recs, indent=2, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+        source_ids.save(ids)
+        reconcile.save_review(review)
+
     failures = 0
     for p in registry.load():
         pid = p["player_id"]
@@ -88,6 +93,7 @@ def main() -> None:
                     review.append({"source": SOURCE, "source_player_id": h["idPlayer"], "name": h["strPlayer"],
                                    "birth_date": h.get("dateBorn"), "seasons": [],
                                    "first_seen": date.today().isoformat(), "decision": None})
+                    save()
                 if outcome:
                     print(f"  {outcome:<7} {pid} {p['name']} <- {h['idPlayer']} {h['strPlayer']} b.{h.get('dateBorn')}")
                 if outcome != "match":
@@ -99,6 +105,7 @@ def main() -> None:
             if rec:
                 recs[sid] = rec
                 source_ids.upsert(ids, pid, SOURCE, sid, "search:dob+name")
+                save()
             failures = 0
         except Exception as exc:  # noqa: BLE001 - one bad reply shouldn't lose the rest
             print(f"  error for {p['name']}: {exc}")
@@ -107,9 +114,7 @@ def main() -> None:
                 print("  three failures in a row; stopping")
                 break
 
-    path.write_text(json.dumps(recs, indent=2, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
-    source_ids.save(ids)
-    reconcile.save_review(review)
+    save()
     print(f"  wrote {FNAME}: {len(recs)} players")
     if failures == 3:
         sys.exit(1)
