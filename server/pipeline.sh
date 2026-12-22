@@ -37,6 +37,7 @@ fi
 # fetch_fbref.py is off: Cloudflare 403'd every request, here and on GitHub.
 # worldfootballR still reads FBref via its own URL dictionary.
 optional fetch_wikidata_players.py
+optional fetch_thesportsdb_players.py
 optional fetch_thesportsdb.py
 optional fetch_apifootball.py
 optional fetch_worldfootball.py
@@ -58,3 +59,4 @@ optional table_players_apifootball.py
 optional table_players_wikipedia.py
 optional table_players_transfermarkt.py
 optional table_players_wikidata.py
+optional table_players_thesportsdb.py

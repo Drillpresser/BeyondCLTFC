@@ -4,16 +4,15 @@ TheSportsDB is a free, crowd-sourced JSON API (no scraping, works from any IP).
 Coverage/quality varies by player, so we treat it as a *supplement* for cross-
 checking bio and for the "former teams" timeline + photos — not as a stats spine.
 
-Pipeline per player:
-  1. searchplayers.php?p=NAME -> pick the first Soccer match; cache its idPlayer.
-  2. lookupformerteams.php + lookuphonours.php for that id.
+Players and their bio come from fetch_thesportsdb_players.py (run it first), never
+from a name search here. This adds lookupformerteams.php + lookuphonours.php,
+fetched once per player.
 
 Usage:
   python fetch_thesportsdb.py                 # all CLTFC players (asa_players.json)
   python fetch_thesportsdb.py "Ashley Westwood"
 
 Writes:
-  data/raw/thesportsdb_ids.json   name -> idPlayer (persistent cache)
   data/raw/thesportsdb.json       name -> {id, bio, former_teams:[...], honours:[...]}
 """
 from __future__ import annotations
@@ -23,6 +22,7 @@ import sys
 import time
 
 import config
+import source_ids
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -34,7 +34,7 @@ except ImportError:
 session = requests.Session()
 session.headers.update({"User-Agent": config.WIKI_USER_AGENT})
 
-# The shared test key ("3") is aggressively rate-limited, so we go slow and back
+# The shared test key is limited to about 30 requests a minute, so we go slow and back
 # off on 429. Set THESPORTSDB_KEY to your own key for faster, more complete runs.
 DELAY = 2.0
 
@@ -64,19 +64,6 @@ def save(fname: str, data) -> None:
     (config.RAW_DIR / fname).write_text(
         json.dumps(data, indent=2, ensure_ascii=False, sort_keys=True), encoding="utf-8"
     )
-
-
-def resolve_id(name: str, cache: dict) -> str | None:
-    if name in cache:
-        return cache[name]
-    print(f"  searching '{name}'...")
-    data = polite_get("searchplayers.php", p=name)
-    players = data.get("player") or []
-    soccer = next((p for p in players if (p.get("strSport") == "Soccer")), None)
-    hit = soccer or (players[0] if players else None)
-    cache[name] = hit.get("idPlayer") if hit else None
-    print(f"    -> {cache[name]}")
-    return cache[name]
 
 
 def bio_from(hit: dict) -> dict:
@@ -122,37 +109,32 @@ def main() -> None:
     names = sys.argv[1:] or player_names_from_asa()
     print(f"TheSportsDB fetch for {len(names)} player(s).")
 
-    ids = load("thesportsdb_ids.json")
-    out = load("thesportsdb.json")
+    rows = source_ids.load()
+    sids = source_ids.index(rows, "thesportsdb")
+    asa_names = {str(p["player_id"]): p["player_name"] for p in load("asa_players.json")}
+    linked = {asa_names.get(r["source_player_id"]): sids[pid]["source_player_id"]
+              for pid, r in source_ids.index(rows, "asa").items() if pid in sids}
+    records = load("thesportsdb_players.json")
+    if not records:
+        sys.exit("  no player records yet (run fetch_thesportsdb_players.py); saved data kept")
+    # Drop anyone saved under a record that isn't linked to them.
+    out = {n: v for n, v in load("thesportsdb.json").items() if n in linked and v.get("id") == linked[n]}
 
     for name in names:
-        if name in out:  # already fetched (or a cached no-match) — resume, don't re-hammer
+        sid = linked.get(name)
+        if not sid or sid not in records:
+            continue
+        bio = bio_from(records[sid])
+        if name in out:
+            out[name]["bio"] = bio
             continue
         try:
-            data = polite_get("searchplayers.php", p=name)
-            players = data.get("player") or []
-            hit = next((p for p in players if p.get("strSport") == "Soccer"), None) or (
-                players[0] if players else None
-            )
-            pid = hit.get("idPlayer") if hit else None
-            ids[name] = pid
-            if not pid:
-                out[name] = {"id": None, "bio": {}, "former_teams": [], "honours": []}
-                print(f"  {name}: no match")
-                continue
-            out[name] = {
-                "id": pid,
-                "bio": bio_from(hit),
-                "former_teams": former_teams(pid),
-                "honours": honours(pid),
-            }
+            out[name] = {"id": sid, "bio": bio, "former_teams": former_teams(sid), "honours": honours(sid)}
             print(f"  {name}: {len(out[name]['former_teams'])} former teams, "
                   f"{len(out[name]['honours'])} honours")
         except Exception as exc:  # noqa: BLE001 - keep going past individual failures
             print(f"    error for '{name}': {exc}")
-        finally:
-            save("thesportsdb_ids.json", ids)
-            save("thesportsdb.json", out)
+    save("thesportsdb.json", out)
 
     print("TheSportsDB fetch complete.")
 

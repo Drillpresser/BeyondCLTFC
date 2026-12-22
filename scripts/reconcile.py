@@ -74,6 +74,16 @@ def source_lists() -> dict[str, list[dict]]:
     return lists
 
 
+def other_names(ids: list[dict]) -> dict[str, list[str]]:
+    """player_id -> every name and alias our sources' lists use for the player."""
+    names = {(c["source"], c["source_player_id"]): [c["name"], *(c.get("alt_names") or [])]
+             for cands in source_lists().values() for c in cands}
+    out: dict[str, list[str]] = {}
+    for r in ids:
+        out.setdefault(r["player_id"], []).extend(n for n in names.get((r["source"], r["source_player_id"]), []) if n)
+    return out
+
+
 def load_review() -> list[dict]:
     return load_json(REVIEW_PATH, [])
 

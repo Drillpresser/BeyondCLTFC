@@ -43,10 +43,10 @@ WIKI_DELAY_SECONDS = 0.5  # Wikipedia is scrape-friendly; just be reasonable
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 
 # TheSportsDB — free, crowd-sourced JSON API. Good for bio, photos, former teams
-# and honours. "3" is the shared public test key; set THESPORTSDB_KEY for your own.
+# and honours. "123" is the shared public test key; set THESPORTSDB_KEY for your own.
 import os  # noqa: E402 - kept local to the config section that uses it
 
-THESPORTSDB_KEY = os.environ.get("THESPORTSDB_KEY", "3")
+THESPORTSDB_KEY = os.environ.get("THESPORTSDB_KEY", "123")
 THESPORTSDB_API = f"https://www.thesportsdb.com/api/v1/json/{THESPORTSDB_KEY}"
 
 # Transfermarkt — revived via a self-hosted felipeall/transfermarkt-api container

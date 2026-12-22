@@ -94,14 +94,12 @@ def unlinked_players(ids: list[dict], members: dict[str, dict]) -> list[dict]:
     """Our players with no Wikidata link and no club member that fits them,
     with every name our other sources use for them."""
     linked = source_ids.index(ids, "wikidata")
-    names = {(c["source"], c["source_player_id"]): c["name"]
-             for cands in reconcile.source_lists().values() for c in cands}
+    names = reconcile.other_names(ids)
     out = []
     for p in registry.load():
         if p["player_id"] in linked or not p.get("birth_date"):
             continue
-        alt = [names.get((r["source"], r["source_player_id"])) for r in ids if r["player_id"] == p["player_id"]]
-        cand = {**p, "alt_names": [n for n in alt if n]}
+        cand = {**p, "alt_names": names.get(p["player_id"], [])}
         if not any(name_match(cand, {**m, "birth_date": None, "alt_birth_dates": m.get("birth_date"),
                                      "alt_names": m["aliases"]}) for m in members.values()):
             out.append(cand)

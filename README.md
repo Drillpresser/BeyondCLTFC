@@ -79,6 +79,7 @@ scripts/                 Python fetch + build pipeline
   fetch_wikipedia.py     Wikipedia      -> data/raw/wikipedia_list.json, wikipedia_careers.json
   fetch_wikidata_players.py  Charlotte FC players -> data/raw/wikidata_players.json
   fetch_wikidata.py      Wikidata SPARQL-> data/raw/wikidata.json (bio + club timelines)
+  fetch_thesportsdb_players.py  our players -> data/raw/thesportsdb_players.json
   fetch_thesportsdb.py   TheSportsDB    -> data/raw/thesportsdb.json (bio, former teams)
   fetch_apifootball.py   API-FOOTBALL   -> data/raw/apifootball.json (needs APIFOOTBALL_KEY; ids in data/tables/player_source_ids.json)
   fetch_espn.py          ESPN           -> data/raw/espn.json (unofficial API, no key)

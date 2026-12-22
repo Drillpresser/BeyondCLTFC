@@ -75,6 +75,11 @@ jobs:
         continue-on-error: true
         run: python fetch_wikidata_players.py
 
+      - name: Fetch TheSportsDB players
+        working-directory: scripts
+        continue-on-error: true
+        run: python fetch_thesportsdb_players.py
+
       - name: Fetch TheSportsDB (bio, former teams, honours)
         working-directory: scripts
         continue-on-error: true
@@ -130,6 +135,7 @@ jobs:
           python table_players_wikipedia.py
           python table_players_transfermarkt.py
           python table_players_wikidata.py
+          python table_players_thesportsdb.py
 
       - name: Stop Transfermarkt API sidecar
         if: always()

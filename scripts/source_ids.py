@@ -2,7 +2,7 @@
 
 One row per (player_id, source):
   player_id         our id ("p0001", ...; see registry.py)
-  source            "asa", "espn", "apifootball", "transfermarkt", "wikidata", ...
+  source            "asa", "espn", "apifootball", "transfermarkt", "wikidata", "thesportsdb", ...
   source_player_id  that provider's id for the player
   match_method      how the link was made (see below)
   verified          True once a person has confirmed the match
