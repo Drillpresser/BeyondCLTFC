@@ -28,6 +28,13 @@
     "verified": false
   },
   {
+    "player_id": "p0001",
+    "source": "wikidata",
+    "source_player_id": "Q13427925",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0002",
     "source": "apifootball",
     "source_player_id": "207033",
@@ -52,6 +59,13 @@
     "player_id": "p0002",
     "source": "transfermarkt",
     "source_player_id": "627199",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0002",
+    "source": "wikidata",
+    "source_player_id": "Q97482668",
     "match_method": "match:name",
     "verified": false
   },
@@ -84,6 +98,13 @@
     "verified": false
   },
   {
+    "player_id": "p0003",
+    "source": "wikidata",
+    "source_player_id": "Q104443739",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0004",
     "source": "apifootball",
     "source_player_id": "16360",
@@ -108,6 +129,13 @@
     "player_id": "p0004",
     "source": "transfermarkt",
     "source_player_id": "400960",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0004",
+    "source": "wikidata",
+    "source_player_id": "Q56164119",
     "match_method": "match:name",
     "verified": false
   },
@@ -140,6 +168,13 @@
     "verified": false
   },
   {
+    "player_id": "p0005",
+    "source": "wikidata",
+    "source_player_id": "Q15044053",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0006",
     "source": "apifootball",
     "source_player_id": "51324",
@@ -164,6 +199,13 @@
     "player_id": "p0006",
     "source": "transfermarkt",
     "source_player_id": "636331",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0006",
+    "source": "wikidata",
+    "source_player_id": "Q60736667",
     "match_method": "match:name",
     "verified": false
   },
@@ -196,6 +238,13 @@
     "verified": false
   },
   {
+    "player_id": "p0007",
+    "source": "wikidata",
+    "source_player_id": "Q118083259",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0008",
     "source": "apifootball",
     "source_player_id": "19856",
@@ -220,6 +269,13 @@
     "player_id": "p0008",
     "source": "transfermarkt",
     "source_player_id": "307763",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0008",
+    "source": "wikidata",
+    "source_player_id": "Q26973027",
     "match_method": "match:name",
     "verified": false
   },
@@ -252,6 +308,13 @@
     "verified": false
   },
   {
+    "player_id": "p0009",
+    "source": "wikidata",
+    "source_player_id": "Q105656187",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0010",
     "source": "asa",
     "source_player_id": "Oa5wdglAq1",
@@ -269,6 +332,13 @@
     "player_id": "p0010",
     "source": "transfermarkt",
     "source_player_id": "1140229",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0010",
+    "source": "wikidata",
+    "source_player_id": "Q138607920",
     "match_method": "match:name",
     "verified": false
   },
@@ -301,6 +371,13 @@
     "verified": false
   },
   {
+    "player_id": "p0011",
+    "source": "wikidata",
+    "source_player_id": "Q59428",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0012",
     "source": "apifootball",
     "source_player_id": "418193",
@@ -325,6 +402,13 @@
     "player_id": "p0012",
     "source": "transfermarkt",
     "source_player_id": "1132631",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0012",
+    "source": "wikidata",
+    "source_player_id": "Q136440124",
     "match_method": "match:name",
     "verified": false
   },
@@ -385,6 +469,13 @@
     "verified": false
   },
   {
+    "player_id": "p0014",
+    "source": "wikidata",
+    "source_player_id": "Q5728588",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0015",
     "source": "apifootball",
     "source_player_id": "402684",
@@ -409,6 +500,13 @@
     "player_id": "p0015",
     "source": "transfermarkt",
     "source_player_id": "1089531",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0015",
+    "source": "wikidata",
+    "source_player_id": "Q117357737",
     "match_method": "match:name",
     "verified": false
   },
@@ -441,6 +539,13 @@
     "verified": false
   },
   {
+    "player_id": "p0016",
+    "source": "wikidata",
+    "source_player_id": "Q28935441",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0017",
     "source": "apifootball",
     "source_player_id": "8482",
@@ -465,6 +570,13 @@
     "player_id": "p0017",
     "source": "transfermarkt",
     "source_player_id": "159098",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0017",
+    "source": "wikidata",
+    "source_player_id": "Q1858098",
     "match_method": "match:name",
     "verified": false
   },
@@ -497,6 +609,13 @@
     "verified": false
   },
   {
+    "player_id": "p0018",
+    "source": "wikidata",
+    "source_player_id": "Q355837",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0019",
     "source": "apifootball",
     "source_player_id": "56290",
@@ -521,6 +640,13 @@
     "player_id": "p0019",
     "source": "transfermarkt",
     "source_player_id": "463667",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0019",
+    "source": "wikidata",
+    "source_player_id": "Q30126492",
     "match_method": "match:name",
     "verified": false
   },
@@ -553,6 +679,13 @@
     "verified": false
   },
   {
+    "player_id": "p0020",
+    "source": "wikidata",
+    "source_player_id": "Q16301412",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0021",
     "source": "apifootball",
     "source_player_id": "127793",
@@ -581,6 +714,13 @@
     "verified": false
   },
   {
+    "player_id": "p0021",
+    "source": "wikidata",
+    "source_player_id": "Q66604859",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0022",
     "source": "apifootball",
     "source_player_id": "92590",
@@ -605,6 +745,13 @@
     "player_id": "p0022",
     "source": "transfermarkt",
     "source_player_id": "325603",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0022",
+    "source": "wikidata",
+    "source_player_id": "Q22162748",
     "match_method": "match:name",
     "verified": false
   },
@@ -637,6 +784,13 @@
     "verified": false
   },
   {
+    "player_id": "p0023",
+    "source": "wikidata",
+    "source_player_id": "Q902570",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0024",
     "source": "apifootball",
     "source_player_id": "7343",
@@ -661,6 +815,13 @@
     "player_id": "p0024",
     "source": "transfermarkt",
     "source_player_id": "378260",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0024",
+    "source": "wikidata",
+    "source_player_id": "Q50381450",
     "match_method": "match:name",
     "verified": false
   },
@@ -693,6 +854,13 @@
     "verified": false
   },
   {
+    "player_id": "p0025",
+    "source": "wikidata",
+    "source_player_id": "Q24007463",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0026",
     "source": "apifootball",
     "source_player_id": "48580",
@@ -717,6 +885,13 @@
     "player_id": "p0026",
     "source": "transfermarkt",
     "source_player_id": "354335",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0026",
+    "source": "wikidata",
+    "source_player_id": "Q64009826",
     "match_method": "match:name",
     "verified": false
   },
@@ -749,6 +924,13 @@
     "verified": false
   },
   {
+    "player_id": "p0027",
+    "source": "wikidata",
+    "source_player_id": "Q28203311",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0028",
     "source": "apifootball",
     "source_player_id": "51238",
@@ -773,6 +955,13 @@
     "player_id": "p0028",
     "source": "transfermarkt",
     "source_player_id": "349706",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0028",
+    "source": "wikidata",
+    "source_player_id": "Q38777095",
     "match_method": "match:name",
     "verified": false
   },
@@ -805,6 +994,13 @@
     "verified": false
   },
   {
+    "player_id": "p0029",
+    "source": "wikidata",
+    "source_player_id": "Q97670778",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0030",
     "source": "apifootball",
     "source_player_id": "51566",
@@ -829,6 +1025,13 @@
     "player_id": "p0030",
     "source": "transfermarkt",
     "source_player_id": "486210",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0030",
+    "source": "wikidata",
+    "source_player_id": "Q50811863",
     "match_method": "match:name",
     "verified": false
   },
@@ -861,6 +1064,13 @@
     "verified": false
   },
   {
+    "player_id": "p0031",
+    "source": "wikidata",
+    "source_player_id": "Q115791843",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0032",
     "source": "apifootball",
     "source_player_id": "3414",
@@ -885,6 +1095,13 @@
     "player_id": "p0032",
     "source": "transfermarkt",
     "source_player_id": "65830",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0032",
+    "source": "wikidata",
+    "source_player_id": "Q577537",
     "match_method": "match:name",
     "verified": false
   },
@@ -917,6 +1134,13 @@
     "verified": false
   },
   {
+    "player_id": "p0033",
+    "source": "wikidata",
+    "source_player_id": "Q18638102",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0034",
     "source": "apifootball",
     "source_player_id": "194846",
@@ -941,6 +1165,13 @@
     "player_id": "p0034",
     "source": "transfermarkt",
     "source_player_id": "638732",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0034",
+    "source": "wikidata",
+    "source_player_id": "Q86344281",
     "match_method": "match:name",
     "verified": false
   },
@@ -973,6 +1204,13 @@
     "verified": false
   },
   {
+    "player_id": "p0035",
+    "source": "wikidata",
+    "source_player_id": "Q112943999",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0036",
     "source": "apifootball",
     "source_player_id": "197736",
@@ -997,6 +1235,13 @@
     "player_id": "p0036",
     "source": "transfermarkt",
     "source_player_id": "549016",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0036",
+    "source": "wikidata",
+    "source_player_id": "Q111365608",
     "match_method": "match:name",
     "verified": false
   },
@@ -1029,6 +1274,13 @@
     "verified": false
   },
   {
+    "player_id": "p0037",
+    "source": "wikidata",
+    "source_player_id": "Q134576567",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0038",
     "source": "apifootball",
     "source_player_id": "201707",
@@ -1053,6 +1305,13 @@
     "player_id": "p0038",
     "source": "transfermarkt",
     "source_player_id": "640852",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0038",
+    "source": "wikidata",
+    "source_player_id": "Q65951205",
     "match_method": "match:name",
     "verified": false
   },
@@ -1085,6 +1344,13 @@
     "verified": false
   },
   {
+    "player_id": "p0039",
+    "source": "wikidata",
+    "source_player_id": "Q6147336",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0040",
     "source": "apifootball",
     "source_player_id": "40637",
@@ -1109,6 +1375,13 @@
     "player_id": "p0040",
     "source": "transfermarkt",
     "source_player_id": "320747",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0040",
+    "source": "wikidata",
+    "source_player_id": "Q64031825",
     "match_method": "match:name",
     "verified": false
   },
@@ -1141,6 +1414,13 @@
     "verified": false
   },
   {
+    "player_id": "p0041",
+    "source": "wikidata",
+    "source_player_id": "Q24084640",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0042",
     "source": "apifootball",
     "source_player_id": "1932",
@@ -1165,6 +1445,13 @@
     "player_id": "p0042",
     "source": "transfermarkt",
     "source_player_id": "131827",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0042",
+    "source": "wikidata",
+    "source_player_id": "Q378667",
     "match_method": "match:name",
     "verified": false
   },
@@ -1197,6 +1484,13 @@
     "verified": false
   },
   {
+    "player_id": "p0043",
+    "source": "wikidata",
+    "source_player_id": "Q60842122",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0044",
     "source": "apifootball",
     "source_player_id": "50758",
@@ -1221,6 +1515,13 @@
     "player_id": "p0044",
     "source": "transfermarkt",
     "source_player_id": "131255",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0044",
+    "source": "wikidata",
+    "source_player_id": "Q20744389",
     "match_method": "match:name",
     "verified": false
   },
@@ -1253,6 +1554,13 @@
     "verified": false
   },
   {
+    "player_id": "p0045",
+    "source": "wikidata",
+    "source_player_id": "Q124407157",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0046",
     "source": "apifootball",
     "source_player_id": "50840",
@@ -1277,6 +1585,13 @@
     "player_id": "p0046",
     "source": "transfermarkt",
     "source_player_id": "175387",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0046",
+    "source": "wikidata",
+    "source_player_id": "Q10514049",
     "match_method": "match:name",
     "verified": false
   },
@@ -1309,6 +1624,13 @@
     "verified": false
   },
   {
+    "player_id": "p0047",
+    "source": "wikidata",
+    "source_player_id": "Q3184106",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0048",
     "source": "apifootball",
     "source_player_id": "40559",
@@ -1333,6 +1655,13 @@
     "player_id": "p0048",
     "source": "transfermarkt",
     "source_player_id": "289167",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0048",
+    "source": "wikidata",
+    "source_player_id": "Q23772487",
     "match_method": "match:name",
     "verified": false
   },
@@ -1365,6 +1694,13 @@
     "verified": false
   },
   {
+    "player_id": "p0049",
+    "source": "wikidata",
+    "source_player_id": "Q19662767",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0050",
     "source": "apifootball",
     "source_player_id": "323800",
@@ -1389,6 +1725,13 @@
     "player_id": "p0050",
     "source": "transfermarkt",
     "source_player_id": "907649",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0050",
+    "source": "wikidata",
+    "source_player_id": "Q109349059",
     "match_method": "match:name",
     "verified": false
   },
@@ -1421,6 +1764,13 @@
     "verified": false
   },
   {
+    "player_id": "p0051",
+    "source": "wikidata",
+    "source_player_id": "Q111633646",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0052",
     "source": "apifootball",
     "source_player_id": "14356",
@@ -1445,6 +1795,13 @@
     "player_id": "p0052",
     "source": "transfermarkt",
     "source_player_id": "133831",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0052",
+    "source": "wikidata",
+    "source_player_id": "Q58973274",
     "match_method": "match:name",
     "verified": false
   },
@@ -1477,6 +1834,13 @@
     "verified": false
   },
   {
+    "player_id": "p0053",
+    "source": "wikidata",
+    "source_player_id": "Q106096041",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0054",
     "source": "apifootball",
     "source_player_id": "19026",
@@ -1501,6 +1865,13 @@
     "player_id": "p0054",
     "source": "transfermarkt",
     "source_player_id": "315762",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0054",
+    "source": "wikidata",
+    "source_player_id": "Q26251807",
     "match_method": "match:name",
     "verified": false
   },
@@ -1533,6 +1904,13 @@
     "verified": false
   },
   {
+    "player_id": "p0055",
+    "source": "wikidata",
+    "source_player_id": "Q36180347",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0056",
     "source": "apifootball",
     "source_player_id": "461237",
@@ -1557,6 +1935,13 @@
     "player_id": "p0056",
     "source": "transfermarkt",
     "source_player_id": "1246704",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0056",
+    "source": "wikidata",
+    "source_player_id": "Q135189834",
     "match_method": "match:name",
     "verified": false
   },
@@ -1589,6 +1974,13 @@
     "verified": false
   },
   {
+    "player_id": "p0057",
+    "source": "wikidata",
+    "source_player_id": "Q6968947",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0058",
     "source": "asa",
     "source_player_id": "9YqdoLVo5v",
@@ -1606,6 +1998,13 @@
     "player_id": "p0058",
     "source": "transfermarkt",
     "source_player_id": "1520098",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0058",
+    "source": "wikidata",
+    "source_player_id": "Q141576191",
     "match_method": "match:name",
     "verified": false
   },
@@ -1638,6 +2037,13 @@
     "verified": false
   },
   {
+    "player_id": "p0059",
+    "source": "wikidata",
+    "source_player_id": "Q97656393",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0060",
     "source": "apifootball",
     "source_player_id": "314420",
@@ -1662,6 +2068,13 @@
     "player_id": "p0060",
     "source": "transfermarkt",
     "source_player_id": "619303",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0060",
+    "source": "wikidata",
+    "source_player_id": "Q117039259",
     "match_method": "match:name",
     "verified": false
   },
@@ -1694,6 +2107,13 @@
     "verified": false
   },
   {
+    "player_id": "p0061",
+    "source": "wikidata",
+    "source_player_id": "Q123422206",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0062",
     "source": "apifootball",
     "source_player_id": "41587",
@@ -1718,6 +2138,13 @@
     "player_id": "p0062",
     "source": "transfermarkt",
     "source_player_id": "367468",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0062",
+    "source": "wikidata",
+    "source_player_id": "Q41225921",
     "match_method": "match:name",
     "verified": false
   },
@@ -1750,6 +2177,13 @@
     "verified": false
   },
   {
+    "player_id": "p0063",
+    "source": "wikidata",
+    "source_player_id": "Q64878618",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0064",
     "source": "apifootball",
     "source_player_id": "407652",
@@ -1774,6 +2208,13 @@
     "player_id": "p0064",
     "source": "transfermarkt",
     "source_player_id": "1089574",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0064",
+    "source": "wikidata",
+    "source_player_id": "Q118954382",
     "match_method": "match:name",
     "verified": false
   },
@@ -1806,6 +2247,13 @@
     "verified": false
   },
   {
+    "player_id": "p0065",
+    "source": "wikidata",
+    "source_player_id": "Q47478674",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0066",
     "source": "apifootball",
     "source_player_id": "363200",
@@ -1834,6 +2282,13 @@
     "verified": false
   },
   {
+    "player_id": "p0066",
+    "source": "wikidata",
+    "source_player_id": "Q111588680",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0067",
     "source": "asa",
     "source_player_id": "7vQ7ew0z5D",
@@ -1851,6 +2306,13 @@
     "player_id": "p0067",
     "source": "transfermarkt",
     "source_player_id": "1111922",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0067",
+    "source": "wikidata",
+    "source_player_id": "Q136108709",
     "match_method": "match:name",
     "verified": false
   },
@@ -1883,6 +2345,13 @@
     "verified": false
   },
   {
+    "player_id": "p0068",
+    "source": "wikidata",
+    "source_player_id": "Q3952812",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0069",
     "source": "apifootball",
     "source_player_id": "122756",
@@ -1911,6 +2380,13 @@
     "verified": false
   },
   {
+    "player_id": "p0069",
+    "source": "wikidata",
+    "source_player_id": "Q66528992",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0070",
     "source": "apifootball",
     "source_player_id": "2198",
@@ -1930,6 +2406,13 @@
     "source_player_id": "222174",
     "match_method": "search:dob",
     "verified": true
+  },
+  {
+    "player_id": "p0070",
+    "source": "wikidata",
+    "source_player_id": "Q27829252",
+    "match_method": "match:name",
+    "verified": false
   },
   {
     "player_id": "p0071",
@@ -1956,6 +2439,13 @@
     "player_id": "p0071",
     "source": "transfermarkt",
     "source_player_id": "145466",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0071",
+    "source": "wikidata",
+    "source_player_id": "Q716113",
     "match_method": "match:name",
     "verified": false
   },
@@ -1988,6 +2478,13 @@
     "verified": false
   },
   {
+    "player_id": "p0072",
+    "source": "wikidata",
+    "source_player_id": "Q124646163",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0073",
     "source": "apifootball",
     "source_player_id": "279795",
@@ -2012,6 +2509,13 @@
     "player_id": "p0073",
     "source": "transfermarkt",
     "source_player_id": "815677",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0073",
+    "source": "wikidata",
+    "source_player_id": "Q107285833",
     "match_method": "match:name",
     "verified": false
   },
@@ -2044,6 +2548,13 @@
     "verified": false
   },
   {
+    "player_id": "p0074",
+    "source": "wikidata",
+    "source_player_id": "Q713711",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0075",
     "source": "asa",
     "source_player_id": "N6MmkXx0qE",
@@ -2061,6 +2572,13 @@
     "player_id": "p0075",
     "source": "transfermarkt",
     "source_player_id": "1516900",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0075",
+    "source": "wikidata",
+    "source_player_id": "Q139823608",
     "match_method": "match:name",
     "verified": false
   },
@@ -2093,6 +2611,13 @@
     "verified": false
   },
   {
+    "player_id": "p0076",
+    "source": "wikidata",
+    "source_player_id": "Q1753185",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0077",
     "source": "apifootball",
     "source_player_id": "51248",
@@ -2114,6 +2639,13 @@
     "verified": false
   },
   {
+    "player_id": "p0077",
+    "source": "wikidata",
+    "source_player_id": "Q27049210",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0078",
     "source": "apifootball",
     "source_player_id": "103026",
@@ -2125,6 +2657,13 @@
     "source": "espn",
     "source_player_id": "273248",
     "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0078",
+    "source": "wikidata",
+    "source_player_id": "Q97669945",
+    "match_method": "search:dob+name",
     "verified": false
   },
   {
@@ -2149,6 +2688,13 @@
     "verified": false
   },
   {
+    "player_id": "p0079",
+    "source": "wikidata",
+    "source_player_id": "Q101477741",
+    "match_method": "search:dob+name",
+    "verified": false
+  },
+  {
     "player_id": "p0080",
     "source": "apifootball",
     "source_player_id": "265866",
@@ -2170,6 +2716,13 @@
     "verified": false
   },
   {
+    "player_id": "p0080",
+    "source": "wikidata",
+    "source_player_id": "Q107919689",
+    "match_method": "search:dob+name",
+    "verified": false
+  },
+  {
     "player_id": "p0081",
     "source": "apifootball",
     "source_player_id": "203432",
@@ -2188,6 +2741,13 @@
     "source": "transfermarkt",
     "source_player_id": "654135",
     "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0081",
+    "source": "wikidata",
+    "source_player_id": "Q67152148",
+    "match_method": "search:dob+name",
     "verified": false
   },
   {
@@ -2233,6 +2793,13 @@
     "verified": false
   },
   {
+    "player_id": "p0083",
+    "source": "wikidata",
+    "source_player_id": "Q116927290",
+    "match_method": "search:dob+name",
+    "verified": false
+  },
+  {
     "player_id": "p0084",
     "source": "apifootball",
     "source_player_id": "345106",
@@ -2254,6 +2821,13 @@
     "verified": false
   },
   {
+    "player_id": "p0084",
+    "source": "wikidata",
+    "source_player_id": "Q124353042",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
     "player_id": "p0085",
     "source": "espn",
     "source_player_id": "219661",
@@ -2264,6 +2838,13 @@
     "player_id": "p0085",
     "source": "transfermarkt",
     "source_player_id": "353479",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0085",
+    "source": "wikidata",
+    "source_player_id": "Q20709860",
     "match_method": "match:name",
     "verified": false
   },
@@ -2279,6 +2860,13 @@
     "source": "transfermarkt",
     "source_player_id": "723561",
     "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0086",
+    "source": "wikidata",
+    "source_player_id": "Q86315871",
+    "match_method": "search:dob+name",
     "verified": false
   },
   {
@@ -2307,6 +2895,13 @@
     "source": "transfermarkt",
     "source_player_id": "1379255",
     "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0088",
+    "source": "wikidata",
+    "source_player_id": "Q135190891",
+    "match_method": "search:dob+name",
     "verified": false
   },
   {

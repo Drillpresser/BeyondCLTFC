@@ -2,6 +2,7 @@
 
 A *candidate* is one source's record of a player on its Charlotte FC list:
   {"source", "source_player_id", "name", "birth_date", "alt_names": [...]}
+(plus optional "alt_birth_dates", for a source that records more than one)
 
 Two candidates from different sources are the same person when:
   1. name: every word of the shorter name appears in the longer one
@@ -30,8 +31,13 @@ def name_sets(c: dict) -> list[frozenset[str]]:
     return [t for t in (tokens(n) for n in [c.get("name"), *(c.get("alt_names") or [])]) if t]
 
 
+def birth_dates(c: dict) -> set[str]:
+    return {d for d in [c.get("birth_date"), *(c.get("alt_birth_dates") or [])] if d}
+
+
 def dob_conflict(a: dict, b: dict) -> bool:
-    return bool(a.get("birth_date") and b.get("birth_date") and a["birth_date"] != b["birth_date"])
+    x, y = birth_dates(a), birth_dates(b)
+    return bool(x and y and not x & y)
 
 
 def name_match(a: dict, b: dict) -> bool:
@@ -41,7 +47,7 @@ def name_match(a: dict, b: dict) -> bool:
         for y in name_sets(b):
             small, big = (x, y) if len(x) <= len(y) else (y, x)
             if small <= big:
-                if len(small) > 1 or (a.get("birth_date") and a.get("birth_date") == b.get("birth_date")):
+                if len(small) > 1 or birth_dates(a) & birth_dates(b):
                     return True
     return False
 

@@ -77,6 +77,7 @@ scripts/                 Python fetch + build pipeline
   fetch_transfermarkt.py Transfermarkt  -> data/raw/transfermarkt.json (self-hosted API)
   fetch_transfermarkt_squads.py  squad lists -> data/raw/transfermarkt_squads.json (1 request a run)
   fetch_wikipedia.py     Wikipedia      -> data/raw/wikipedia_list.json, wikipedia_careers.json
+  fetch_wikidata_players.py  Charlotte FC players -> data/raw/wikidata_players.json
   fetch_wikidata.py      Wikidata SPARQL-> data/raw/wikidata.json (bio + club timelines)
   fetch_thesportsdb.py   TheSportsDB    -> data/raw/thesportsdb.json (bio, former teams)
   fetch_apifootball.py   API-FOOTBALL   -> data/raw/apifootball.json (needs APIFOOTBALL_KEY; ids in data/tables/player_source_ids.json)
@@ -138,7 +139,7 @@ site fetches `./data/players.json` in both dev and prod.
 Players have our own ids (`p0001`, …) in `data/tables/players.json`; each source's id
 for them is in `data/tables/player_source_ids.json`. Every refresh, each source saves
 its **Charlotte FC list** (ASA: players with CLTFC minutes; ESPN: season rosters;
-API-FOOTBALL: team-season squads; Transfermarkt: season squad lists) and `scripts/reconcile.py` matches them with
+API-FOOTBALL: team-season squads; Transfermarkt: season squad lists; Wikidata: players with CLTFC among their teams) and `scripts/reconcile.py` matches them with
 `scripts/matching.py` (name, then unique birth date):
 
 - on **2+ lists** → added automatically (`status: auto`);

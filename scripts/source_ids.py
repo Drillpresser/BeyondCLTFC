@@ -2,7 +2,7 @@
 
 One row per (player_id, source):
   player_id         our id ("p0001", ...; see registry.py)
-  source            "asa", "espn", "apifootball", "transfermarkt", ...
+  source            "asa", "espn", "apifootball", "transfermarkt", "wikidata", ...
   source_player_id  that provider's id for the player
   match_method      how the link was made (see below)
   verified          True once a person has confirmed the match
@@ -15,6 +15,7 @@ match_method values:
   roster:name       on the provider's CLTFC roster, exact normalised name
   roster:dob+name   on the roster, same birth date + a shared name token
   search:dob        provider search hit with an exact birth-date match
+  search:dob+name   provider search hit, same birth date + matching name
   manual            set by hand
 
 Fetchers never overwrite a verified row; if they find a different id for a

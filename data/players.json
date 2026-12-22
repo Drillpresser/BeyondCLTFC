@@ -6721,8 +6721,8 @@
       },
       "bio": {
         "birth_date": "2006-04-03",
-        "nationality": "USA",
-        "position": "DM",
+        "nationality": "United States",
+        "position": "midfielder",
         "current_team": "Crown Legacy"
       },
       "bio_sources": {
@@ -6730,6 +6730,11 @@
           "birth_date": "2006-04-03",
           "nationality": "USA",
           "position": "DM"
+        },
+        "wikidata": {
+          "birth_date": "2006-04-03",
+          "nationality": "United States",
+          "position": "midfielder"
         },
         "thesportsdb": {
           "birth_date": "2006-04-03",
@@ -6806,6 +6811,15 @@
             "assists": 0,
             "minutes": 90
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ]
     },
@@ -8427,8 +8441,9 @@
       },
       "bio": {
         "birth_date": "2006-01-08",
+        "height_m": "1.85",
         "nationality": "Mali",
-        "position": "DM",
+        "position": "midfielder",
         "height": "6.0'0\"",
         "current_team": "Charlotte FC",
         "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/p2k6hy1777662609.png"
@@ -8439,6 +8454,12 @@
           "nationality": "Mali",
           "position": "DM",
           "height": "6.0'0\""
+        },
+        "wikidata": {
+          "birth_date": "2006-01-08",
+          "height_m": "1.85",
+          "nationality": "Mali",
+          "position": "midfielder"
         },
         "thesportsdb": {
           "birth_date": "2006-01-08",
@@ -8603,6 +8624,15 @@
             "minutes": 29
           }
         }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2025
+        }
       ]
     },
     {
@@ -8614,26 +8644,18 @@
         "end": 2024
       },
       "bio": {
-        "birth_date": "2001-10-03",
-        "height_m": "182",
-        "nationality": "United States",
-        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Bender%20Philadelphia%20Union%20New%20York%20City%20FC%20Nov%2023%202025-023%20%28cropped%29.jpg",
-        "position": "midfielder",
+        "birth_date": "2001-03-07",
+        "nationality": "USA",
+        "position": "W",
         "current_team": "_Retired Basketball",
-        "height": "6' 0\""
+        "height": "6' 0\"",
+        "photo_url": "https://a.espncdn.com/i/headshots/soccer/players/full/288060.png"
       },
       "bio_sources": {
         "asa": {
           "birth_date": "2001-03-07",
           "nationality": "USA",
           "position": "W"
-        },
-        "wikidata": {
-          "birth_date": "2001-10-03",
-          "height_m": "182",
-          "nationality": "United States",
-          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Bender%20Philadelphia%20Union%20New%20York%20City%20FC%20Nov%2023%202025-023%20%28cropped%29.jpg",
-          "position": "midfielder"
         },
         "thesportsdb": {
           "birth_date": "1981-01-30",
@@ -9090,22 +9112,6 @@
             "assists": 2,
             "minutes": 637
           }
-        }
-      ],
-      "wikidata_clubs": [
-        {
-          "club": "Charlotte FC",
-          "end": 2025,
-          "goals": null,
-          "matches": null,
-          "start": 2022
-        },
-        {
-          "club": "Philadelphia Union",
-          "end": null,
-          "goals": null,
-          "matches": null,
-          "start": 2025
         }
       ]
     },
@@ -21949,12 +21955,13 @@
       },
       "bio": {
         "birth_date": "1999-11-10",
-        "nationality": "USA",
-        "position": "GK",
+        "height_m": "185",
+        "nationality": "United States",
+        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/George%20Marks%20Philadelphia%20Union%20New%20York%20City%20FC%20Nov%2023%202025-006%20%28cropped%29.jpg",
+        "position": "goalkeeper",
         "height": "6.0'1.0\"",
         "weight": "165.0 lb",
-        "current_team": "Philadelphia Union",
-        "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/uw028x1778675665.png"
+        "current_team": "Philadelphia Union"
       },
       "bio_sources": {
         "asa": {
@@ -21963,6 +21970,13 @@
           "position": "GK",
           "height": "6.0'1.0\"",
           "weight": "165.0 lb"
+        },
+        "wikidata": {
+          "birth_date": "1999-11-10",
+          "height_m": "185",
+          "nationality": "United States",
+          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/George%20Marks%20Philadelphia%20Union%20New%20York%20City%20FC%20Nov%2023%202025-006%20%28cropped%29.jpg",
+          "position": "goalkeeper"
         },
         "thesportsdb": {
           "birth_date": "1999-11-10",
@@ -22262,6 +22276,22 @@
             "assists": 0,
             "minutes": 180
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
+        },
+        {
+          "club": "Philadelphia Union",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ],
       "former_teams": [
@@ -27176,8 +27206,8 @@
       },
       "bio": {
         "birth_date": "2005-03-11",
-        "nationality": "USA",
-        "position": "FB",
+        "nationality": "United States",
+        "position": "defender",
         "height": "6.0'1.0\"",
         "weight": "170.0 lb",
         "current_team": "Charlotte FC",
@@ -27190,6 +27220,11 @@
           "position": "FB",
           "height": "6.0'1.0\"",
           "weight": "170.0 lb"
+        },
+        "wikidata": {
+          "birth_date": "2005-03-11",
+          "nationality": "United States",
+          "position": "defender"
         },
         "thesportsdb": {
           "birth_date": "2005-03-11",
@@ -27418,6 +27453,15 @@
             "assists": 0,
             "minutes": 31
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ]
     },
@@ -33837,11 +33881,10 @@
         "end": 2024
       },
       "bio": {
-        "birth_date": "1993-04-03",
-        "height_m": "176",
-        "nationality": "Portugal",
-        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jo%C3%A3o%20Pedro%202017-05-21%20%2834779600136%29%20%28cropped%29.jpg",
-        "position": "defender",
+        "birth_date": "2003-03-14",
+        "height_m": "184",
+        "nationality": "Brazil",
+        "position": "FB",
         "height": "6.0'0\"",
         "weight": "161.0 lb",
         "current_team": "Penafiel"
@@ -33855,11 +33898,9 @@
           "weight": "161.0 lb"
         },
         "wikidata": {
-          "birth_date": "1993-04-03",
-          "height_m": "176",
-          "nationality": "Portugal",
-          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jo%C3%A3o%20Pedro%202017-05-21%20%2834779600136%29%20%28cropped%29.jpg",
-          "position": "defender"
+          "birth_date": "2003-03-14",
+          "height_m": "184",
+          "nationality": "Brazil"
         },
         "thesportsdb": {
           "birth_date": "1987-12-29",
@@ -34195,52 +34236,10 @@
       ],
       "wikidata_clubs": [
         {
-          "club": "Vitória S.C.",
-          "end": 2017,
-          "goals": 1,
-          "matches": 21,
-          "start": 2011
-        },
-        {
-          "club": "Vitória S.C. B",
-          "end": 2016,
-          "goals": 5,
-          "matches": 118,
-          "start": 2012
-        },
-        {
-          "club": "LA Galaxy",
-          "end": 2020,
-          "goals": 1,
-          "matches": 31,
-          "start": 2017
-        },
-        {
-          "club": "CD Tondela",
-          "end": 2019,
-          "goals": 2,
-          "matches": 28,
-          "start": 2019
-        },
-        {
-          "club": "CD Tondela",
-          "end": 2022,
-          "goals": 16,
-          "matches": 78,
-          "start": 2020
-        },
-        {
-          "club": "G.D. Chaves",
+          "club": "Charlotte FC",
           "end": 2024,
-          "goals": 0,
-          "matches": 27,
-          "start": 2023
-        },
-        {
-          "club": "FC UTA Arad",
-          "end": null,
-          "goals": 5,
-          "matches": 20,
+          "goals": null,
+          "matches": null,
           "start": 2024
         }
       ]
@@ -44381,14 +44380,19 @@
       },
       "bio": {
         "birth_date": "2004-01-26",
-        "nationality": "USA",
-        "position": "W"
+        "nationality": "United States",
+        "position": "forward"
       },
       "bio_sources": {
         "asa": {
           "birth_date": "2004-01-26",
           "nationality": "USA",
           "position": "W"
+        },
+        "wikidata": {
+          "birth_date": "2004-01-26",
+          "nationality": "United States",
+          "position": "forward"
         },
         "espn": {
           "position": "Forward"
@@ -44472,6 +44476,15 @@
             "assists": 0,
             "minutes": 15
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ]
     },
@@ -45552,14 +45565,14 @@
         "end": 2023
       },
       "bio": {
-        "birth_date": "1974-01-25",
-        "height_m": "188",
+        "birth_date": "1999-03-02",
+        "height_m": "176",
         "nationality": "Portugal",
-        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nuno%20Esp%C3%ADrito%20Santo%20%28cropped%29.jpg",
-        "position": "goalkeeper",
+        "position": "midfielder",
         "height": "5.0'5.0\"",
         "weight": "126.0 lb",
-        "current_team": "Sporting CP"
+        "current_team": "Sporting CP",
+        "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/z2wua31527595157.jpg"
       },
       "bio_sources": {
         "asa": {
@@ -45570,11 +45583,10 @@
           "weight": "126.0 lb"
         },
         "wikidata": {
-          "birth_date": "1974-01-25",
-          "height_m": "188",
+          "birth_date": "1999-03-02",
+          "height_m": "176",
           "nationality": "Portugal",
-          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nuno%20Esp%C3%ADrito%20Santo%20%28cropped%29.jpg",
-          "position": "goalkeeper"
+          "position": "midfielder"
         },
         "thesportsdb": {
           "birth_date": "1995-02-13",
@@ -46238,81 +46250,18 @@
       ],
       "wikidata_clubs": [
         {
-          "club": "Vitória S.C.",
-          "end": 1996,
-          "goals": 0,
-          "matches": 34,
-          "start": 1992
-        },
-        {
-          "club": "SC Vila Real",
-          "end": 1994,
-          "goals": 0,
-          "matches": 19,
-          "start": 1993
-        },
-        {
-          "club": "Portugal national under-21 football team",
-          "end": 1996,
-          "goals": 0,
-          "matches": 3,
-          "start": 1994
-        },
-        {
-          "club": "Deportivo de A Coruña",
-          "end": 2002,
-          "goals": 0,
-          "matches": 4,
-          "start": 1997
-        },
-        {
-          "club": "CP Mérida",
-          "end": 2000,
-          "goals": 0,
-          "matches": 69,
-          "start": 1998
-        },
-        {
-          "club": "Club Atlético Osasuna",
-          "end": 2001,
-          "goals": 0,
-          "matches": 33,
-          "start": 2000
-        },
-        {
           "club": "FC Porto",
-          "end": 2004,
-          "goals": 0,
-          "matches": 6,
-          "start": 2002
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": null
         },
         {
-          "club": "FC Dinamo Moscow",
-          "end": 2006,
-          "goals": 0,
-          "matches": 11,
-          "start": 2005
-        },
-        {
-          "club": "Clube Desportivo das Aves",
-          "end": 2007,
-          "goals": 0,
-          "matches": 15,
-          "start": 2006
-        },
-        {
-          "club": "Clube Desportivo das Aves",
-          "end": 2007,
-          "goals": 0,
-          "matches": 15,
-          "start": 2007
-        },
-        {
-          "club": "FC Porto",
-          "end": 2010,
-          "goals": 0,
-          "matches": 8,
-          "start": 2007
+          "club": "Charlotte FC",
+          "end": 2023,
+          "goals": null,
+          "matches": null,
+          "start": 2022
         }
       ],
       "former_teams": [
@@ -51304,12 +51253,13 @@
       },
       "bio": {
         "birth_date": "1996-09-24",
-        "nationality": "Ivory Coast",
-        "position": "FB",
+        "height_m": "175",
+        "nationality": "France",
+        "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lens%20-%20Angers%20%2829-11-2020%29%2058.jpg",
+        "position": "defender",
         "height": "5.0'10.0\"",
         "weight": "161.0 lb",
-        "current_team": "Charlotte FC",
-        "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/0ptiqs1766482286.png"
+        "current_team": "Charlotte FC"
       },
       "bio_sources": {
         "asa": {
@@ -51318,6 +51268,13 @@
           "position": "FB",
           "height": "5.0'10.0\"",
           "weight": "161.0 lb"
+        },
+        "wikidata": {
+          "birth_date": "1996-09-24",
+          "height_m": "175",
+          "nationality": "France",
+          "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lens%20-%20Angers%20%2829-11-2020%29%2058.jpg",
+          "position": "defender"
         },
         "thesportsdb": {
           "birth_date": "1996-09-24",
@@ -51747,6 +51704,50 @@
             "assists": 2,
             "minutes": 602
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Ivory Coast men's national football team",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": null
+        },
+        {
+          "club": "SSC Bari",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": null
+        },
+        {
+          "club": "Stade Rennais F.C.",
+          "end": 2020,
+          "goals": null,
+          "matches": null,
+          "start": 2019
+        },
+        {
+          "club": "Angers SCO",
+          "end": 2020,
+          "goals": null,
+          "matches": null,
+          "start": 2020
+        },
+        {
+          "club": "Angers SCO",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2020
+        },
+        {
+          "club": "Charlotte FC",
+          "end": 2025,
+          "goals": null,
+          "matches": null,
+          "start": 2025
         }
       ],
       "former_teams": [
@@ -55994,8 +55995,8 @@
       },
       "bio": {
         "birth_date": "2003-02-17",
-        "nationality": "USA",
-        "position": "FB",
+        "nationality": "United States",
+        "position": "defender",
         "height": "6.0'2.0\""
       },
       "bio_sources": {
@@ -56004,6 +56005,11 @@
           "nationality": "USA",
           "position": "FB",
           "height": "6.0'2.0\""
+        },
+        "wikidata": {
+          "birth_date": "2003-02-17",
+          "nationality": "United States",
+          "position": "defender"
         },
         "espn": {
           "birth_date": "2003-02-17",
@@ -56090,6 +56096,15 @@
             "assists": 0,
             "minutes": 135
           }
+        }
+      ],
+      "wikidata_clubs": [
+        {
+          "club": "Charlotte FC",
+          "end": null,
+          "goals": null,
+          "matches": null,
+          "start": 2026
         }
       ]
     },

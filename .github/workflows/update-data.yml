@@ -70,10 +70,10 @@ jobs:
       # fetch_fbref.py is off: Cloudflare 403'd every request from CI and from the
       # home server. worldfootballR still reads FBref via its own URL dictionary.
 
-      - name: Fetch Wikidata (bio + club timelines)
+      - name: Fetch Wikidata players
         working-directory: scripts
         continue-on-error: true
-        run: python fetch_wikidata.py
+        run: python fetch_wikidata_players.py
 
       - name: Fetch TheSportsDB (bio, former teams, honours)
         working-directory: scripts
@@ -94,6 +94,11 @@ jobs:
         working-directory: scripts
         continue-on-error: true
         run: python reconcile.py
+
+      - name: Fetch Wikidata (bio + club timelines)
+        working-directory: scripts
+        continue-on-error: true
+        run: python fetch_wikidata.py
 
       # --- worldfootballR (R): independent FBref + Transfermarkt cross-read ------
       - uses: r-lib/actions/setup-r@v2
@@ -124,6 +129,7 @@ jobs:
           python table_players_apifootball.py
           python table_players_wikipedia.py
           python table_players_transfermarkt.py
+          python table_players_wikidata.py
 
       - name: Stop Transfermarkt API sidecar
         if: always()

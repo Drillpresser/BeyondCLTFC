@@ -5,6 +5,7 @@ Each source contributes one list (data/raw/*):
   espn         espn_roster.json         CLTFC season rosters
   apifootball  apifootball_pool.json    CLTFC team-season squads
   transfermarkt  transfermarkt_squads.json  CLTFC season squad lists
+  wikidata     wikidata_players.json    players with CLTFC among their teams
 
 Rule:
   - On 2+ sources' lists      -> added to the registry (status "auto").
@@ -33,7 +34,7 @@ from matching import Grouper, name_match, tokens
 
 REVIEW_PATH = config.DATA_DIR / "tables" / "player_review.json"
 # Which source's name/birth date wins for a brand-new player.
-NAME_PRECEDENCE = ("asa", "espn", "apifootball", "transfermarkt")
+NAME_PRECEDENCE = ("asa", "espn", "apifootball", "transfermarkt", "wikidata")
 
 
 def load_json(path, default):
@@ -62,6 +63,14 @@ def source_lists() -> dict[str, list[dict]]:
             c["seasons"].append(int(season))
     if squads:
         lists["transfermarkt"] = list(squads.values())
+    wikidata = [
+        {"source": "wikidata", "source_player_id": qid, "name": r["name"],
+         "birth_date": (r.get("birth_date") or [None])[0], "alt_names": r["aliases"], "seasons": [],
+         "alt_birth_dates": (r.get("birth_date") or [])[1:]}
+        for qid, r in load_json(config.RAW_DIR / "wikidata_players.json", {}).items() if r["cltfc"]
+    ]
+    if wikidata:
+        lists["wikidata"] = wikidata
     return lists
 
 

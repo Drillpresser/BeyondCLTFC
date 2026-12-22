@@ -6,14 +6,10 @@ the facts we want to *cross-check*: bio (birth date, citizenship, position,
 height, photo) and the club-membership timeline (P54) with per-club match counts
 (P1350) and goals (P1351) — which also helps confirm each player's CLTFC tenure.
 
-Pipeline per player:
-  1. Resolve the Wikidata QID. We prefer the already-resolved Wikipedia title
-     (data/raw/wikipedia_titles.json) -> QID via MediaWiki pageprops, which is
-     exact; otherwise we fall back to a Wikidata entity search by name.
-  2. Batch-query all QIDs in one SPARQL request for bio + memberships.
+Players come from player_source_ids (fetch_wikidata_players.py + reconcile.py),
+never from a name search. All QIDs are batch-queried for bio + memberships.
 
 Writes:
-  data/raw/wikidata_ids.json   name -> QID (persistent cache)
   data/raw/wikidata.json       name -> {qid, bio, memberships:[...]}
 """
 from __future__ import annotations
@@ -23,18 +19,10 @@ import sys
 import time
 
 import config
+import source_ids
+from fetch_wikidata_players import query
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-
-try:
-    import requests
-except ImportError:
-    sys.exit("Missing deps. Run: pip install -r requirements.txt")
-
-WIKIDATA_API = "https://www.wikidata.org/w/api.php"
-
-session = requests.Session()
-session.headers.update({"User-Agent": config.WIKI_USER_AGENT})
 
 # One SPARQL query for the whole roster. Bio scalars are collapsed with SAMPLE so
 # a player with two citizenships/positions doesn't multiply the membership rows;
@@ -66,24 +54,6 @@ GROUP BY ?player ?club ?clubLabel ?start ?end ?matches ?goals
 """
 
 
-def polite_get(url: str, *, retries: int = 4, **kwargs):
-    """GET with a fixed delay and exponential backoff on 429 (Wikimedia APIs
-    rate-limit shared IPs; respect Retry-After when present)."""
-    delay = config.WIKI_DELAY_SECONDS
-    for attempt in range(retries):
-        time.sleep(delay)
-        resp = session.get(url, timeout=45, **kwargs)
-        if resp.status_code == 429:
-            wait = int(resp.headers.get("Retry-After", 2 ** (attempt + 1)))
-            print(f"    429 rate-limited; waiting {wait}s")
-            time.sleep(wait)
-            continue
-        resp.raise_for_status()
-        return resp
-    resp.raise_for_status()
-    return resp
-
-
 def load(fname: str) -> dict:
     path = config.RAW_DIR / fname
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
@@ -95,63 +65,17 @@ def save(fname: str, data) -> None:
     )
 
 
-def qid_from_title(title: str) -> str | None:
-    """Exact QID for a Wikipedia article title via MediaWiki pageprops."""
-    resp = polite_get(
-        config.WIKI_API,
-        params={
-            "action": "query", "prop": "pageprops", "ppprop": "wikibase_item",
-            "titles": title, "format": "json", "formatversion": 2,
-        },
-    )
-    pages = resp.json().get("query", {}).get("pages", [])
-    for p in pages:
-        item = p.get("pageprops", {}).get("wikibase_item")
-        if item:
-            return item
-    return None
-
-
-def qid_from_search(name: str) -> str | None:
-    """Fallback: best-effort Wikidata entity search by name."""
-    resp = polite_get(
-        WIKIDATA_API,
-        params={
-            "action": "wbsearchentities", "search": name, "language": "en",
-            "type": "item", "limit": 1, "format": "json",
-        },
-    )
-    hits = resp.json().get("search", [])
-    return hits[0]["id"] if hits else None
-
-
-def resolve_qids(names: list[str], titles: dict, ids: dict) -> dict:
-    for name in names:
-        if name in ids:  # cached (including cached misses stored as None)
-            continue
-        try:
-            title = titles.get(name)
-            qid = qid_from_title(title) if title else None
-            if not qid:
-                qid = qid_from_search(name)
-            ids[name] = qid
-            print(f"  {name} -> {qid}")
-            save("wikidata_ids.json", ids)
-        except Exception as exc:  # noqa: BLE001 - skip this name, keep the run alive
-            print(f"  error resolving '{name}': {exc}")
-    return ids
-
-
-def run_sparql(qids: list[str]) -> list[dict]:
-    values = " ".join(f"wd:{q}" for q in qids)
-    resp = session.post(
-        config.WIKIDATA_SPARQL,
-        data={"query": SPARQL % values, "format": "json"},
-        headers={"Accept": "application/sparql-results+json"},
-        timeout=90,
-    )
-    resp.raise_for_status()
-    return resp.json()["results"]["bindings"]
+def linked_qids() -> dict[str, str]:
+    """ASA player name -> QID, from player_source_ids (this legacy file is keyed
+    by ASA name)."""
+    rows = source_ids.load()
+    asa_names = {str(p["player_id"]): p["player_name"] for p in load("asa_players.json")}
+    qids = source_ids.index(rows, "wikidata")
+    return {
+        asa_names[r["source_player_id"]]: qids[pid]["source_player_id"]
+        for pid, r in source_ids.index(rows, "asa").items()
+        if pid in qids and r["source_player_id"] in asa_names
+    }
 
 
 def year(val: str | None) -> int | None:
@@ -176,8 +100,8 @@ def main() -> None:
     names = sys.argv[1:] or player_names_from_asa()
     print(f"Wikidata fetch for {len(names)} player(s).")
 
-    titles = load("wikipedia_titles.json")
-    ids = resolve_qids(names, titles, load("wikidata_ids.json"))
+    linked = linked_qids()
+    ids = {n: linked[n] for n in names if n in linked}
 
     qid_to_name = {q: n for n, q in ids.items() if q}
     if not qid_to_name:
@@ -190,33 +114,40 @@ def main() -> None:
     # Chunk to keep the SPARQL VALUES clause a sane size.
     qids = list(qid_to_name)
     for i in range(0, len(qids), 50):
-        for row in run_sparql(qids[i : i + 50]):
-            qid = row["player"]["value"].rsplit("/", 1)[-1]
+        for row in query(SPARQL % " ".join(f"wd:{q}" for q in qids[i : i + 50])):
+            qid = row["player"]
             rec = out.get(qid_to_name.get(qid))
             if rec is None:
                 continue
             bio = rec["bio"]
             if "dob" in row and not bio.get("birth_date"):
-                bio["birth_date"] = row["dob"]["value"][:10]
+                bio["birth_date"] = row["dob"][:10]
             if "citizen" in row and not bio.get("nationality"):
-                bio["nationality"] = row["citizen"]["value"]
+                bio["nationality"] = row["citizen"]
             if "position" in row and not bio.get("position"):
-                bio["position"] = row["position"]["value"]
+                bio["position"] = row["position"]
             if "image" in row and not bio.get("photo_url"):
-                bio["photo_url"] = row["image"]["value"]
+                bio["photo_url"] = row["image"]
             if "height" in row and not bio.get("height_m"):
-                bio["height_m"] = row["height"]["value"]
+                bio["height_m"] = row["height"]
             if "clubLabel" in row:
                 rec["memberships"].append(
                     {
-                        "club": row["clubLabel"]["value"],
-                        "start": year(row.get("start", {}).get("value")),
-                        "end": year(row.get("end", {}).get("value")),
-                        "matches": to_int(row.get("matches", {}).get("value")),
-                        "goals": to_int(row.get("goals", {}).get("value")),
+                        "club": row["clubLabel"],
+                        "start": year(row.get("start")),
+                        "end": year(row.get("end")),
+                        "matches": to_int(row.get("matches")),
+                        "goals": to_int(row.get("goals")),
                     }
                 )
         time.sleep(config.WIKI_DELAY_SECONDS)
+
+    # Same birth date as the players table when Wikidata records several.
+    from table_players_wikidata import build
+    born = {r["wikidata_id"]: r["birth_date"] for r in build()}
+    for rec in out.values():
+        if born.get(rec["qid"]):
+            rec["bio"]["birth_date"] = born[rec["qid"]]
 
     # De-duplicate memberships (the query can repeat rows across chunks/labels).
     for rec in out.values():
