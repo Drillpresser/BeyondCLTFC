@@ -12101,25 +12101,25 @@
         "yellow_cards": 5
       },
       {
-        "apps": 13,
+        "apps": 14,
         "assists": 0,
         "clean_sheets": 0,
         "goals": 0,
-        "goals_conceded": 18,
+        "goals_conceded": 23,
         "league": "Belgian Pro League",
         "league_slug": "bel.1",
-        "minutes": 990,
+        "minutes": 1080,
         "red_cards": 0,
         "saves": 0,
         "season": 2026,
         "season_label": "2026-27 Belgian Pro League",
         "season_type": "regular",
-        "shots": 4,
+        "shots": 5,
         "shots_on_target": 0,
-        "starts": 12,
+        "starts": 13,
         "sub_ins": 1,
         "team": "KV Kortrijk",
-        "yellow_cards": 3
+        "yellow_cards": 4
       }
     ]
   },

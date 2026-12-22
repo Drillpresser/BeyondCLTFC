@@ -837,6 +837,84 @@
         },
         {
           "season": 2022,
+          "team": "Everton",
+          "league": "FA Cup",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 1,
+            "goals": 0,
+            "assists": null,
+            "minutes": 39
+          }
+        },
+        {
+          "season": 2022,
+          "team": "Everton",
+          "league": "Friendlies Clubs",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 1,
+            "goals": 0,
+            "assists": null,
+            "minutes": 46
+          }
+        },
+        {
+          "season": 2022,
+          "team": "Everton",
+          "league": "League Cup",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 1,
+            "goals": 0,
+            "assists": null,
+            "minutes": 81
+          }
+        },
+        {
+          "season": 2022,
+          "team": "Everton",
+          "league": "Premier League",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 25,
+            "goals": 5,
+            "assists": 2,
+            "minutes": 1526
+          }
+        },
+        {
+          "season": 2022,
+          "team": "Mali",
+          "league": "Friendlies",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 0,
+            "goals": 0,
+            "assists": null,
+            "minutes": 0
+          }
+        },
+        {
+          "season": 2022,
+          "team": "Mali",
+          "league": "World Cup - Qualification Africa",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 2,
+            "goals": 0,
+            "assists": null,
+            "minutes": 63
+          }
+        },
+        {
+          "season": 2022,
           "season_label": "2022-23 English Carabao Cup",
           "team": "Everton",
           "league": "English Carabao Cup",
@@ -896,6 +974,71 @@
         },
         {
           "season": 2023,
+          "team": "Everton",
+          "league": "FA Cup",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 0,
+            "goals": 0,
+            "assists": null,
+            "minutes": 0
+          }
+        },
+        {
+          "season": 2023,
+          "team": "Everton",
+          "league": "League Cup",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 3,
+            "goals": 0,
+            "assists": 1,
+            "minutes": 118
+          }
+        },
+        {
+          "season": 2023,
+          "team": "Everton",
+          "league": "Premier League",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 32,
+            "goals": 7,
+            "assists": 1,
+            "minutes": 2643
+          }
+        },
+        {
+          "season": 2023,
+          "team": "Mali",
+          "league": "Africa Cup of Nations",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 0,
+            "goals": 0,
+            "assists": null,
+            "minutes": 0
+          }
+        },
+        {
+          "season": 2023,
+          "team": "Mali",
+          "league": "Africa Cup of Nations Qualification",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 0,
+            "goals": 0,
+            "assists": null,
+            "minutes": 0
+          }
+        },
+        {
+          "season": 2023,
           "season_label": "2023-24 English Carabao Cup",
           "team": "Everton",
           "league": "English Carabao Cup",
@@ -936,6 +1079,45 @@
             "goals": 7,
             "total_apps": 35,
             "total_goals": 7
+          }
+        },
+        {
+          "season": 2024,
+          "team": "Everton",
+          "league": "FA Cup",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 2,
+            "goals": 0,
+            "assists": 0,
+            "minutes": 66
+          }
+        },
+        {
+          "season": 2024,
+          "team": "Everton",
+          "league": "League Cup",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 1,
+            "goals": 1,
+            "assists": 0,
+            "minutes": 79
+          }
+        },
+        {
+          "season": 2024,
+          "team": "Everton",
+          "league": "Premier League",
+          "source": "apifootball",
+          "phase": "before",
+          "apifootball": {
+            "apps": 33,
+            "goals": 3,
+            "assists": 2,
+            "minutes": 2577
           }
         },
         {
@@ -12126,11 +12308,11 @@
           "source": "espn",
           "phase": "after",
           "espn": {
-            "apps": 13,
-            "starts": 12,
+            "apps": 14,
+            "starts": 13,
             "goals": 0,
             "assists": 0,
-            "minutes": 990
+            "minutes": 1080
           }
         }
       ],
