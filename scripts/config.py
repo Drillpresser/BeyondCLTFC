@@ -53,6 +53,10 @@ THESPORTSDB_API = f"https://www.thesportsdb.com/api/v1/json/{THESPORTSDB_KEY}"
 # (see README). We query it over HTTP so nothing here scrapes Transfermarkt
 # directly. Point TRANSFERMARKT_API at your running instance.
 TRANSFERMARKT_API = os.environ.get("TRANSFERMARKT_API", "http://localhost:8000").rstrip("/")
+TRANSFERMARKT_CLUB_ID = "78435"
+# Newest squad list to fetch, as an MLS season (Transfermarkt's own id is one
+# less). Bump it when Transfermarkt starts a new season; older lists are kept.
+TRANSFERMARKT_LATEST_SEASON = 2027
 
 # API-FOOTBALL (api-sports.io) — sanctioned REST API, covers MLS + Liga MX +
 # Europe. Needs a free key in APIFOOTBALL_KEY; skipped entirely when unset.

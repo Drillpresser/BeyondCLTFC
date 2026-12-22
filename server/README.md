@@ -8,7 +8,8 @@ Findings from the first test run (2026-09-28), with the same blocks seen from th
 - **FBref** returns Cloudflare 403s here too, so `fetch_fbref.py` is turned off. worldfootballR now takes its roster from ASA and finds FBref/Transfermarkt URLs through its own player dictionary (`worldfootball_ids.json`). Its FBref reads get 403s as well, so they are opt-in too: `ENABLE_FBREF=1`.
 - **Transfermarkt**: the API has to be built from source (it isn't on Docker Hub). Its
   stats endpoint returned no rows, and Transfermarkt 403'd the house IP after about 12
-  players. It is now **opt-in**, including worldfootballR bios: add `ENABLE_TRANSFERMARKT=1` to the env file below.
+  players. Career stats are now **opt-in**, including worldfootballR bios: add `ENABLE_TRANSFERMARKT=1` to the env file below.
+  The squad lists (`fetch_transfermarkt_squads.py`) always run: one request a week.
 
 ```
 cron (Mon 09:17 UTC) → server/run.sh

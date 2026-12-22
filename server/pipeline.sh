@@ -17,16 +17,19 @@ optional() {
 required fetch_asa.py
 required fetch_wikipedia.py
 
-# Transfermarkt is opt-in (ENABLE_TRANSFERMARKT=1 in ~/.config/beyondcltfc.env).
+# The API container takes a few seconds to come up; don't burn the fetches on it.
+for _ in $(seq 1 30); do
+  python -c "import requests,os; requests.get(os.environ['TRANSFERMARKT_API'], timeout=3)" 2>/dev/null && break
+  sleep 2
+done
+# Squad lists: one request a week (the current squad), so always on.
+optional fetch_transfermarkt_squads.py
+
+# Transfermarkt career stats are opt-in (ENABLE_TRANSFERMARKT=1 in ~/.config/beyondcltfc.env).
 # In testing (2026-09-28) the API's stats endpoint returned no rows, and
 # Transfermarkt 403'd the home IP after ~12 players — a block that also hits
 # normal browsing from the house. Its raw file is left as-is when skipped.
 if [ "${ENABLE_TRANSFERMARKT:-0}" = 1 ]; then
-  # The API container takes a few seconds to come up; don't burn the fetch on it.
-  for _ in $(seq 1 30); do
-    python -c "import requests,os; requests.get(os.environ['TRANSFERMARKT_API'], timeout=3)" 2>/dev/null && break
-    sleep 2
-  done
   optional fetch_transfermarkt.py
 else
   echo "=== fetch_transfermarkt.py skipped (ENABLE_TRANSFERMARKT!=1)"
@@ -50,3 +53,4 @@ optional table_players_asa.py
 optional table_players_espn.py
 optional table_players_apifootball.py
 optional table_players_wikipedia.py
+optional table_players_transfermarkt.py

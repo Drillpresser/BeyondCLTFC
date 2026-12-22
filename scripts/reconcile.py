@@ -4,6 +4,7 @@ Each source contributes one list (data/raw/*):
   asa          asa_players.json         players with CLTFC minutes
   espn         espn_roster.json         CLTFC season rosters
   apifootball  apifootball_pool.json    CLTFC team-season squads
+  transfermarkt  transfermarkt_squads.json  CLTFC season squad lists
 
 Rule:
   - On 2+ sources' lists      -> added to the registry (status "auto").
@@ -32,7 +33,7 @@ from matching import Grouper, name_match, tokens
 
 REVIEW_PATH = config.DATA_DIR / "tables" / "player_review.json"
 # Which source's name/birth date wins for a brand-new player.
-NAME_PRECEDENCE = ("asa", "espn", "apifootball")
+NAME_PRECEDENCE = ("asa", "espn", "apifootball", "transfermarkt")
 
 
 def load_json(path, default):
@@ -52,6 +53,15 @@ def source_lists() -> dict[str, list[dict]]:
         rows = load_json(config.RAW_DIR / fname, None)
         if rows:
             lists[source] = [{"source": source, **r, "source_player_id": str(r["source_player_id"])} for r in rows]
+    squads: dict[str, dict] = {}
+    for season, squad in sorted(load_json(config.RAW_DIR / "transfermarkt_squads.json", {}).items()):
+        for p in squad:
+            c = squads.setdefault(str(p["id"]), {
+                "source": "transfermarkt", "source_player_id": str(p["id"]), "name": p["name"],
+                "birth_date": p.get("dateOfBirth"), "alt_names": [], "seasons": []})
+            c["seasons"].append(int(season))
+    if squads:
+        lists["transfermarkt"] = list(squads.values())
     return lists
 
 

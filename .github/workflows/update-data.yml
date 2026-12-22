@@ -56,6 +56,11 @@ jobs:
             curl -sf http://localhost:8000/ >/dev/null && break || sleep 3
           done
 
+      - name: Fetch Transfermarkt squad lists
+        working-directory: scripts
+        continue-on-error: true
+        run: python fetch_transfermarkt_squads.py
+
       - name: Fetch Transfermarkt
         working-directory: scripts
         continue-on-error: true
@@ -118,6 +123,7 @@ jobs:
           python table_players_espn.py
           python table_players_apifootball.py
           python table_players_wikipedia.py
+          python table_players_transfermarkt.py
 
       - name: Stop Transfermarkt API sidecar
         if: always()

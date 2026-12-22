@@ -1,0 +1,4018 @@
+{
+  "2022": [
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-07-24",
+      "foot": "right",
+      "height": 188,
+      "id": "133831",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/133831-1740509673.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Kristijan Kahlina",
+      "nationality": [
+        "Croatia"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 1,
+      "signedFrom": "Ludogorets Razgrad"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "San Diego FC",
+      "dateOfBirth": "1995-07-07",
+      "foot": "right",
+      "height": 193,
+      "id": "351477",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/351477-1771754981.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-12",
+      "marketValue": null,
+      "name": "Pablo Sisniega",
+      "nationality": [
+        "Mexico",
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 23,
+      "signedFrom": "Los Angeles FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Vancouver Whitecaps FC",
+      "dateOfBirth": "1995-08-30",
+      "foot": "right",
+      "height": 195,
+      "id": "384129",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/384129-1771862104.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-17",
+      "marketValue": null,
+      "name": "Adrián Zendejas",
+      "nationality": [
+        "United States",
+        "Mexico"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 30,
+      "signedFrom": "Minnesota United FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Philadelphia Union",
+      "dateOfBirth": "1999-11-10",
+      "foot": null,
+      "height": 185,
+      "id": "497142",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/497142-1771714037.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-11",
+      "marketValue": null,
+      "name": "George Marks",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 31,
+      "signedFrom": "Clemson Tigers (Clemson University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Levski Sofia",
+      "dateOfBirth": "2000-03-05",
+      "foot": "left",
+      "height": 185,
+      "id": "463667",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/463667-1754077287.png",
+      "isCaptain": false,
+      "joinedOn": "2022-01-10",
+      "marketValue": null,
+      "name": "Christian Makoun",
+      "nationality": [
+        "Venezuela",
+        "Belgium"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 14,
+      "signedFrom": "Inter Miami CF"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "CA San Lorenzo de Almagro",
+      "dateOfBirth": "1996-08-02",
+      "foot": "right",
+      "height": 189,
+      "id": "486210",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/486210-1770562186.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Guzmán Corujo",
+      "nationality": [
+        "Uruguay"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 4,
+      "signedFrom": "Without Club"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Rekord Bielsko-Biala",
+      "dateOfBirth": "1999-03-20",
+      "foot": "left",
+      "height": 186,
+      "id": "320747",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/320747-1765563468.png",
+      "isCaptain": false,
+      "joinedOn": "2021-12-31",
+      "marketValue": null,
+      "name": "Jan Sobociński",
+      "nationality": [
+        "Poland"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 2,
+      "signedFrom": "LKS Lodz"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "---",
+      "dateOfBirth": "1997-02-08",
+      "foot": "right",
+      "height": 187,
+      "id": "307763",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/307763-1674138654.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-14",
+      "marketValue": null,
+      "name": "Anton Walkes",
+      "nationality": [
+        "England",
+        "Jamaica"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 5,
+      "signedFrom": "Atlanta United FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Deportivo Saprissa",
+      "dateOfBirth": "1993-01-15",
+      "foot": "left",
+      "height": 175,
+      "id": "131255",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/131255-1715904788.png",
+      "isCaptain": false,
+      "joinedOn": "2021-12-14",
+      "marketValue": null,
+      "name": "Joseph Mora",
+      "nationality": [
+        "Costa Rica"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 28,
+      "signedFrom": "D.C. United"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "2002-09-27",
+      "foot": "left",
+      "height": 178,
+      "id": "627199",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/627199-1678037074.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-11-30",
+      "marketValue": null,
+      "name": "Adam Armour",
+      "nationality": [
+        "United States",
+        "Jamaica"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 3,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Retired",
+      "dateOfBirth": "1986-04-07",
+      "foot": "left",
+      "height": 187,
+      "id": "6636",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/6636-1646522420.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Christian Fuchs",
+      "nationality": [
+        "Austria"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 22,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Orange County SC",
+      "dateOfBirth": "2000-03-27",
+      "foot": "right",
+      "height": 173,
+      "id": "370970",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/370970-1709368336.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-12",
+      "marketValue": null,
+      "name": "Jaylin Lindsey",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 24,
+      "signedFrom": "Sporting Kansas City"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Retired",
+      "dateOfBirth": "1986-07-24",
+      "foot": "right",
+      "height": 168,
+      "id": "65830",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/65830-1678036980.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-17",
+      "marketValue": null,
+      "name": "Harrison Afful",
+      "nationality": [
+        "Ghana"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 25,
+      "signedFrom": "Columbus Crew"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Retired",
+      "dateOfBirth": "1999-09-21",
+      "foot": null,
+      "height": 178,
+      "id": "987825",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/987825-1713029319.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-02-22",
+      "marketValue": null,
+      "name": "Koa Santos",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 36,
+      "signedFrom": "San Diego State Aztecs (San Diego State Univ.)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Independiente del Valle",
+      "dateOfBirth": "1999-08-05",
+      "foot": "right",
+      "height": 173,
+      "id": "598145",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/598145-1739214899.png",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Jordy Alcívar",
+      "nationality": [
+        "Ecuador"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 8,
+      "signedFrom": "LDU Quito"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Clube Atlético Mineiro",
+      "dateOfBirth": "1998-08-21",
+      "foot": "right",
+      "height": 175,
+      "id": "400960",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/400960-1719230549.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Alan Franco",
+      "nationality": [
+        "Ecuador"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 21,
+      "signedFrom": "Clube Atlético Mineiro"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1995-06-20",
+      "foot": null,
+      "height": 173,
+      "id": "271183",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/271183-1771611367.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-11-30",
+      "marketValue": null,
+      "name": "Brandt Bronico",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 13,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "UD Las Palmas",
+      "dateOfBirth": "1994-12-16",
+      "foot": "right",
+      "height": 176,
+      "id": "394694",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/394694-1646522962.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-31",
+      "marketValue": null,
+      "name": "Sergio Ruiz",
+      "nationality": [
+        "Spain"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 6,
+      "signedFrom": "UD Las Palmas"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Philadelphia Union",
+      "dateOfBirth": "2001-03-07",
+      "foot": "right",
+      "height": 183,
+      "id": "972143",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/972143-1771713637.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-11",
+      "marketValue": null,
+      "name": "Ben Bender",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 15,
+      "signedFrom": "Maryland Terrapins (University of Maryland)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Orange County SC",
+      "dateOfBirth": "2002-01-06",
+      "foot": "right",
+      "height": 175,
+      "id": "693378",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/693378-1678037540.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-06-19",
+      "marketValue": null,
+      "name": "Chris Hegardt",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 19,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1997-03-03",
+      "foot": "right",
+      "height": 190,
+      "id": "411554",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/411554-1740675789.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-03-09",
+      "marketValue": null,
+      "name": "Derrick Jones",
+      "nationality": [
+        "United States",
+        "Ghana"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 20,
+      "signedFrom": "Houston Dynamo FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Retired",
+      "dateOfBirth": "1998-08-30",
+      "foot": null,
+      "height": 180,
+      "id": "1002272",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1002272-1651511541.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-06-20",
+      "marketValue": null,
+      "name": "Quinn McNeill",
+      "nationality": [
+        "United States",
+        "Ireland"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 35,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Rodina Moscow",
+      "dateOfBirth": "1993-09-17",
+      "foot": "right",
+      "height": 175,
+      "id": "200779",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/200779-1753107243.png",
+      "isCaptain": false,
+      "joinedOn": "2021-12-17",
+      "marketValue": null,
+      "name": "Yordy Reyna",
+      "nationality": [
+        "Peru"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 26,
+      "signedFrom": "D.C. United"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Grêmio Novorizontino",
+      "dateOfBirth": "1992-08-20",
+      "foot": "right",
+      "height": 170,
+      "id": "126239",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/126239-1646522984.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-19",
+      "marketValue": null,
+      "name": "Christian Ortíz",
+      "nationality": [
+        "Argentina"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 10,
+      "signedFrom": "Club Tijuana"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1997-06-11",
+      "foot": "right",
+      "height": 175,
+      "id": "636331",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/636331-1754148552.png",
+      "isCaptain": false,
+      "joinedOn": "2022-05-03",
+      "marketValue": null,
+      "name": "André Shinyashiki",
+      "nationality": [
+        "Brazil",
+        "Italy"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 16,
+      "signedFrom": "Colorado Rapids"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Jagiellonia Bialystok",
+      "dateOfBirth": "1998-04-22",
+      "foot": "right",
+      "height": 176,
+      "id": "289167",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/289167-1760515689.JPG",
+      "isCaptain": false,
+      "joinedOn": "2022-03-11",
+      "marketValue": null,
+      "name": "Kamil Jóźwiak",
+      "nationality": [
+        "Poland"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 7,
+      "signedFrom": "Derby County"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Club Athletico Paranaense",
+      "dateOfBirth": "2002-01-02",
+      "foot": "right",
+      "height": 180,
+      "id": "907649",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/907649-1771612214.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-05-02",
+      "marketValue": null,
+      "name": "Kerwin Vargas",
+      "nationality": [
+        "Colombia"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 18,
+      "signedFrom": "CD Feirense"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1998-03-02",
+      "foot": "right",
+      "height": 181,
+      "id": "332708",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/332708-1710180935.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-14",
+      "marketValue": null,
+      "name": "McKinze Gaines",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 17,
+      "signedFrom": "Austin FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Widzew Lodz",
+      "dateOfBirth": "1997-01-23",
+      "foot": "left",
+      "height": 184,
+      "id": "330126",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/330126-1796058090.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-26",
+      "marketValue": null,
+      "name": "Karol Świderski",
+      "nationality": [
+        "Poland"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 11,
+      "signedFrom": "PAOK Thessaloniki"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "CF Montréal",
+      "dateOfBirth": "1995-02-22",
+      "foot": "right",
+      "height": 185,
+      "id": "325603",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/325603-1771707541.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-02-25",
+      "marketValue": null,
+      "name": "Daniel Ríos",
+      "nationality": [
+        "Mexico",
+        "Spain"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 12,
+      "signedFrom": "Nashville SC"
+    }
+  ],
+  "2023": [
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-07-24",
+      "foot": "right",
+      "height": 188,
+      "id": "133831",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/133831-1740509673.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Kristijan Kahlina",
+      "nationality": [
+        "Croatia"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 1,
+      "signedFrom": "Ludogorets Razgrad"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "San Diego FC",
+      "dateOfBirth": "1995-07-07",
+      "foot": "right",
+      "height": 193,
+      "id": "351477",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/351477-1771754981.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-12",
+      "marketValue": null,
+      "name": "Pablo Sisniega",
+      "nationality": [
+        "Mexico",
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 23,
+      "signedFrom": "Los Angeles FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Philadelphia Union",
+      "dateOfBirth": "1999-11-10",
+      "foot": null,
+      "height": 185,
+      "id": "497142",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/497142-1771714037.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-11",
+      "marketValue": null,
+      "name": "George Marks",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 31,
+      "signedFrom": "Clemson Tigers (Clemson University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Middlesbrough FC",
+      "dateOfBirth": "2001-10-29",
+      "foot": "right",
+      "height": 194,
+      "id": "847772",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/847772-1740509726.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-04",
+      "marketValue": null,
+      "name": "Adilson Malanda",
+      "nationality": [
+        "France",
+        "Congo"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 29,
+      "signedFrom": "Rodez AF"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2000-08-02",
+      "foot": null,
+      "height": 185,
+      "id": "1112735",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1112735-1771611789.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Andrew Privett",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 34,
+      "signedFrom": "Penn State Nittany Lions (Pennsylvania State Uni.)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Wellington Phoenix",
+      "dateOfBirth": "1995-03-27",
+      "foot": "right",
+      "height": 182,
+      "id": "172333",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/172333-1740594362.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-02-16",
+      "marketValue": null,
+      "name": "Bill Tuiloma",
+      "nationality": [
+        "New Zealand",
+        "Samoa"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 6,
+      "signedFrom": "Portland Timbers"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "CA San Lorenzo de Almagro",
+      "dateOfBirth": "1996-08-02",
+      "foot": "right",
+      "height": 189,
+      "id": "486210",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/486210-1770562186.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Guzmán Corujo",
+      "nationality": [
+        "Uruguay"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 4,
+      "signedFrom": "Without Club"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2005-03-11",
+      "foot": null,
+      "height": 185,
+      "id": "1122714",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1122714-1771611733.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-03-24",
+      "marketValue": null,
+      "name": "Jack Neeley",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 39,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Rekord Bielsko-Biala",
+      "dateOfBirth": "1999-03-20",
+      "foot": "left",
+      "height": 186,
+      "id": "320747",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/320747-1765563468.png",
+      "isCaptain": false,
+      "joinedOn": "2021-12-31",
+      "marketValue": null,
+      "name": "Jan Sobociński",
+      "nationality": [
+        "Poland"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 2,
+      "signedFrom": "LKS Lodz"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Atromitos Athens",
+      "dateOfBirth": "1994-07-13",
+      "foot": "left",
+      "height": 177,
+      "id": "131827",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/131827-1709368207.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Jere Uronen",
+      "nationality": [
+        "Finland"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 3,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Deportivo Saprissa",
+      "dateOfBirth": "1993-01-15",
+      "foot": "left",
+      "height": 175,
+      "id": "131255",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/131255-1715904788.png",
+      "isCaptain": false,
+      "joinedOn": "2021-12-14",
+      "marketValue": null,
+      "name": "Joseph Mora",
+      "nationality": [
+        "Costa Rica"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 28,
+      "signedFrom": "D.C. United"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Birmingham Legion FC",
+      "dateOfBirth": "2002-06-06",
+      "foot": "left",
+      "height": 183,
+      "id": "1089203",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1089203-1741027052.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Hamady Diop",
+      "nationality": [
+        "Senegal"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 32,
+      "signedFrom": "Clemson Tigers (Clemson University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-06-05",
+      "foot": "right",
+      "height": 180,
+      "id": "121276",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/121276-1771611407.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-04",
+      "marketValue": null,
+      "name": "Nathan Byrne",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 14,
+      "signedFrom": "Derby County"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Rhode Island FC",
+      "dateOfBirth": "2001-06-22",
+      "foot": "right",
+      "height": 180,
+      "id": "661662",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/661662-1740510008.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Nick Scardina",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 35,
+      "signedFrom": "Washington Huskies (University of Washington)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Orange County SC",
+      "dateOfBirth": "2000-03-27",
+      "foot": "right",
+      "height": 173,
+      "id": "370970",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/370970-1709368336.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-12",
+      "marketValue": null,
+      "name": "Jaylin Lindsey",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 24,
+      "signedFrom": "Sporting Kansas City"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Retired",
+      "dateOfBirth": "1986-07-24",
+      "foot": "right",
+      "height": 168,
+      "id": "65830",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/65830-1678036980.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-17",
+      "marketValue": null,
+      "name": "Harrison Afful",
+      "nationality": [
+        "Ghana"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 25,
+      "signedFrom": "Columbus Crew"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1990-04-01",
+      "foot": "right",
+      "height": 174,
+      "id": "91317",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/91317-1771612263.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-01-31",
+      "marketValue": null,
+      "name": "Ashley Westwood",
+      "nationality": [
+        "England"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 8,
+      "signedFrom": "Burnley FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1995-06-20",
+      "foot": null,
+      "height": 173,
+      "id": "271183",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/271183-1771611367.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-11-30",
+      "marketValue": null,
+      "name": "Brandt Bronico",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 13,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "KV Kortrijk",
+      "dateOfBirth": "1991-05-29",
+      "foot": "right",
+      "height": 173,
+      "id": "159098",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/159098-1709368362.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Brecht Dejaegere",
+      "nationality": [
+        "Belgium"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 10,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Philadelphia Union",
+      "dateOfBirth": "2001-03-07",
+      "foot": "right",
+      "height": 183,
+      "id": "972143",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/972143-1771713637.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-11",
+      "marketValue": null,
+      "name": "Ben Bender",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 15,
+      "signedFrom": "Maryland Terrapins (University of Maryland)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Orange County SC",
+      "dateOfBirth": "2002-01-06",
+      "foot": "right",
+      "height": 175,
+      "id": "693378",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/693378-1678037540.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-06-19",
+      "marketValue": null,
+      "name": "Chris Hegardt",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 19,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1997-03-03",
+      "foot": "right",
+      "height": 190,
+      "id": "411554",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/411554-1740675789.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-03-09",
+      "marketValue": null,
+      "name": "Derrick Jones",
+      "nationality": [
+        "United States",
+        "Ghana"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 20,
+      "signedFrom": "Houston Dynamo FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "East Fife FC",
+      "dateOfBirth": "1988-11-01",
+      "foot": "right",
+      "height": 178,
+      "id": "55291",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/55291-1709368059.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Scott Arfield",
+      "nationality": [
+        "Canada",
+        "Scotland"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 37,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Mamelodi Sundowns FC",
+      "dateOfBirth": "1999-03-02",
+      "foot": "right",
+      "height": 179,
+      "id": "367468",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/367468-1771236644.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-06-30",
+      "marketValue": null,
+      "name": "Nuno Santos",
+      "nationality": [
+        "Portugal"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 77,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Chicago Fire FC",
+      "dateOfBirth": "2002-12-01",
+      "foot": null,
+      "height": 182,
+      "id": "986794",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/986794-1740682253.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "David Poreba",
+      "nationality": [
+        "Poland",
+        "United States"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 58,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1997-06-11",
+      "foot": "right",
+      "height": 175,
+      "id": "636331",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/636331-1754148552.png",
+      "isCaptain": false,
+      "joinedOn": "2022-05-03",
+      "marketValue": null,
+      "name": "André Shinyashiki",
+      "nationality": [
+        "Brazil",
+        "Italy"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 16,
+      "signedFrom": "Colorado Rapids"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Jagiellonia Bialystok",
+      "dateOfBirth": "1998-04-22",
+      "foot": "right",
+      "height": 176,
+      "id": "289167",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/289167-1760515689.JPG",
+      "isCaptain": false,
+      "joinedOn": "2022-03-11",
+      "marketValue": null,
+      "name": "Kamil Jóźwiak",
+      "nationality": [
+        "Poland"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 7,
+      "signedFrom": "Derby County"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Retired",
+      "dateOfBirth": "1988-12-04",
+      "foot": "right",
+      "height": 185,
+      "id": "175387",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/175387-1678298731.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-04-24",
+      "marketValue": null,
+      "name": "Justin Meram",
+      "nationality": [
+        "Iraq",
+        "United States"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 22,
+      "signedFrom": "Real Salt Lake City"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Club Athletico Paranaense",
+      "dateOfBirth": "2002-01-02",
+      "foot": "right",
+      "height": 180,
+      "id": "907649",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/907649-1771612214.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-05-02",
+      "marketValue": null,
+      "name": "Kerwin Vargas",
+      "nationality": [
+        "Colombia"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 18,
+      "signedFrom": "CD Feirense"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1998-03-02",
+      "foot": "right",
+      "height": 181,
+      "id": "332708",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/332708-1710180935.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-14",
+      "marketValue": null,
+      "name": "McKinze Gaines",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 17,
+      "signedFrom": "Austin FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Orange County SC",
+      "dateOfBirth": "2002-02-09",
+      "foot": null,
+      "height": 183,
+      "id": "1089531",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1089531-1740509580.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Brandon Cambridge",
+      "nationality": [
+        "Canada",
+        "United States"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 36,
+      "signedFrom": "Portland Pilots (University of Portland)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Derby County",
+      "dateOfBirth": "2000-11-07",
+      "foot": null,
+      "height": 193,
+      "id": "1089574",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1089574-1740509246.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Patrick Agyemang",
+      "nationality": [
+        "United States",
+        "Ghana"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 33,
+      "signedFrom": "Rhode Island Rams (University of Rhode Island)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "CA Rosario Central",
+      "dateOfBirth": "1996-01-16",
+      "foot": "right",
+      "height": 180,
+      "id": "504254",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/504254-1742571191.png",
+      "isCaptain": false,
+      "joinedOn": "2023-01-31",
+      "marketValue": null,
+      "name": "Enzo Copetti",
+      "nationality": [
+        "Argentina"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 9,
+      "signedFrom": "Racing Club"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Widzew Lodz",
+      "dateOfBirth": "1997-01-23",
+      "foot": "left",
+      "height": 184,
+      "id": "330126",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/330126-1796058090.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-26",
+      "marketValue": null,
+      "name": "Karol Świderski",
+      "nationality": [
+        "Poland"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 11,
+      "signedFrom": "PAOK Thessaloniki"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Al-Jazira Club",
+      "dateOfBirth": "2002-08-19",
+      "foot": "left",
+      "height": 182,
+      "id": "815677",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/815677-1678037955.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Vinicius Mello",
+      "nationality": [
+        "Brazil",
+        "United Arab Emirates"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 21,
+      "signedFrom": "Sport Club Internacional"
+    }
+  ],
+  "2024": [
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-07-24",
+      "foot": "right",
+      "height": 188,
+      "id": "133831",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/133831-1740509673.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Kristijan Kahlina",
+      "nationality": [
+        "Croatia"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 1,
+      "signedFrom": "Ludogorets Razgrad"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2002-10-14",
+      "foot": "left",
+      "height": 200,
+      "id": "627198",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/627198-1740509804.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-01-18",
+      "marketValue": null,
+      "name": "Chituru Odunze",
+      "nationality": [
+        "United States",
+        "Canada"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 26,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Philadelphia Union",
+      "dateOfBirth": "1999-11-10",
+      "foot": null,
+      "height": 185,
+      "id": "497142",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/497142-1771714037.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-11",
+      "marketValue": null,
+      "name": "George Marks",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 31,
+      "signedFrom": "Clemson Tigers (Clemson University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1989-10-19",
+      "foot": null,
+      "height": 188,
+      "id": "176157",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/176157-1740509425.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-01-30",
+      "marketValue": null,
+      "name": "David Bingham",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 22,
+      "signedFrom": "Portland Timbers"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Carolina Core FC",
+      "dateOfBirth": "2006-01-17",
+      "foot": null,
+      "height": 185,
+      "id": "790704",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/790704-1684583612.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Nick Holliday",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 51,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Middlesbrough FC",
+      "dateOfBirth": "2001-10-29",
+      "foot": "right",
+      "height": 194,
+      "id": "847772",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/847772-1740509726.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-04",
+      "marketValue": null,
+      "name": "Adilson Malanda",
+      "nationality": [
+        "France",
+        "Congo"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 29,
+      "signedFrom": "Rodez AF"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2000-08-02",
+      "foot": null,
+      "height": 185,
+      "id": "1112735",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1112735-1771611789.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Andrew Privett",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 34,
+      "signedFrom": "Penn State Nittany Lions (Pennsylvania State Uni.)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Wellington Phoenix",
+      "dateOfBirth": "1995-03-27",
+      "foot": "right",
+      "height": 182,
+      "id": "172333",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/172333-1740594362.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-02-16",
+      "marketValue": null,
+      "name": "Bill Tuiloma",
+      "nationality": [
+        "New Zealand",
+        "Samoa"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 6,
+      "signedFrom": "Portland Timbers"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1987-10-05",
+      "foot": "left",
+      "height": 186,
+      "id": "145466",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/145466-1771611843.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Tim Ream",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 3,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2005-03-11",
+      "foot": null,
+      "height": 185,
+      "id": "1122714",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1122714-1771611733.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-03-24",
+      "marketValue": null,
+      "name": "Jack Neeley",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 39,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Atromitos Athens",
+      "dateOfBirth": "1994-07-13",
+      "foot": "left",
+      "height": 177,
+      "id": "131827",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/131827-1709368207.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-08-02",
+      "marketValue": null,
+      "name": "Jere Uronen",
+      "nationality": [
+        "Finland"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 21,
+      "signedFrom": "Stade Brestois 29"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Gwangju FC",
+      "dateOfBirth": "2003-03-14",
+      "foot": "left",
+      "height": 186,
+      "id": "876440",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/876440-1765224782.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-01-31",
+      "marketValue": null,
+      "name": "João Pedro",
+      "nationality": [
+        "Brazil"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 20,
+      "signedFrom": "Athletico Paranaense U20"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Birmingham Legion FC",
+      "dateOfBirth": "2002-06-06",
+      "foot": "left",
+      "height": 183,
+      "id": "1089203",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1089203-1741027052.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Hamady Diop",
+      "nationality": [
+        "Senegal"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 32,
+      "signedFrom": "Clemson Tigers (Clemson University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Forward Madison FC",
+      "dateOfBirth": "2002-02-05",
+      "foot": "left",
+      "height": 183,
+      "id": "654135",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/654135-1740509634.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-12-19",
+      "marketValue": null,
+      "name": "Jahlane Forbes",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 40,
+      "signedFrom": "Wake Forest Demon Deacons (Wake Forest University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-06-05",
+      "foot": "right",
+      "height": 180,
+      "id": "121276",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/121276-1771611407.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-04",
+      "marketValue": null,
+      "name": "Nathan Byrne",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 14,
+      "signedFrom": "Derby County"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Rhode Island FC",
+      "dateOfBirth": "2001-06-22",
+      "foot": "right",
+      "height": 180,
+      "id": "661662",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/661662-1740510008.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Nick Scardina",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 35,
+      "signedFrom": "Washington Huskies (University of Washington)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Orange County SC",
+      "dateOfBirth": "2000-03-27",
+      "foot": "right",
+      "height": 173,
+      "id": "370970",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/370970-1709368336.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-12-12",
+      "marketValue": null,
+      "name": "Jaylin Lindsey",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 24,
+      "signedFrom": "Sporting Kansas City"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1998-02-11",
+      "foot": "left",
+      "height": 195,
+      "id": "354335",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/354335-1771611597.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-02-13",
+      "marketValue": null,
+      "name": "Djibril Diani",
+      "nationality": [
+        "France",
+        "Mali"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 28,
+      "signedFrom": "SM Caen"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1990-04-01",
+      "foot": "right",
+      "height": 174,
+      "id": "91317",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/91317-1771612263.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-01-31",
+      "marketValue": null,
+      "name": "Ashley Westwood",
+      "nationality": [
+        "England"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 8,
+      "signedFrom": "Burnley FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1995-06-20",
+      "foot": null,
+      "height": 173,
+      "id": "271183",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/271183-1771611367.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-11-30",
+      "marketValue": null,
+      "name": "Brandt Bronico",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 13,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Seattle Sounders FC",
+      "dateOfBirth": "2003-02-23",
+      "foot": "right",
+      "height": 181,
+      "id": "619303",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/619303-1771757363.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-02-15",
+      "marketValue": null,
+      "name": "Nikola Petković",
+      "nationality": [
+        "Serbia"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 23,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "KV Kortrijk",
+      "dateOfBirth": "1991-05-29",
+      "foot": "right",
+      "height": 173,
+      "id": "159098",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/159098-1709368362.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-07-13",
+      "marketValue": null,
+      "name": "Brecht Dejaegere",
+      "nationality": [
+        "Belgium"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 10,
+      "signedFrom": "FC Toulouse"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Philadelphia Union",
+      "dateOfBirth": "2001-03-07",
+      "foot": "right",
+      "height": 183,
+      "id": "972143",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/972143-1771713637.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-11",
+      "marketValue": null,
+      "name": "Ben Bender",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 15,
+      "signedFrom": "Maryland Terrapins (University of Maryland)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1989-03-10",
+      "foot": "right",
+      "height": 181,
+      "id": "144789",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/144789-1740864285.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-02-21",
+      "marketValue": null,
+      "name": "Júnior Urso",
+      "nationality": [
+        "Brazil"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 30,
+      "signedFrom": "Orlando City SC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "East Fife FC",
+      "dateOfBirth": "1988-11-01",
+      "foot": "right",
+      "height": 178,
+      "id": "55291",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/55291-1709368059.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-07-05",
+      "marketValue": null,
+      "name": "Scott Arfield",
+      "nationality": [
+        "Canada",
+        "Scotland"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 37,
+      "signedFrom": "Rangers FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1996-09-05",
+      "foot": "left",
+      "height": 172,
+      "id": "263804",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/263804-1771611253.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Pep Biel",
+      "nationality": [
+        "Spain"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 10,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Rochdale AFC",
+      "dateOfBirth": "1991-12-20",
+      "foot": "right",
+      "height": 175,
+      "id": "156886",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/156886-1741272845.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Jamie Paterson",
+      "nationality": [
+        "England",
+        "Scotland"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 7,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "NK Varazdin",
+      "dateOfBirth": "2001-03-08",
+      "foot": "right",
+      "height": 191,
+      "id": "549016",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/549016-1790404839.png",
+      "isCaptain": false,
+      "joinedOn": "2024-02-20",
+      "marketValue": null,
+      "name": "Iuri Tavares",
+      "nationality": [
+        "Cape Verde",
+        "Portugal"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 38,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2008-02-22",
+      "foot": "right",
+      "height": 172,
+      "id": "1000273",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1000273-1771611212.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-11-17",
+      "marketValue": null,
+      "name": "Nimfasha Berchimas",
+      "nationality": [
+        "United States",
+        "Burundi"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 27,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Club Athletico Paranaense",
+      "dateOfBirth": "2002-01-02",
+      "foot": "right",
+      "height": 180,
+      "id": "907649",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/907649-1771612214.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-05-02",
+      "marketValue": null,
+      "name": "Kerwin Vargas",
+      "nationality": [
+        "Colombia"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 18,
+      "signedFrom": "CD Feirense"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2001-10-03",
+      "foot": "right",
+      "height": 172,
+      "id": "519514",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/519514-1771611156.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-03-07",
+      "marketValue": null,
+      "name": "Liel Abada",
+      "nationality": [
+        "Israel"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 11,
+      "signedFrom": "Celtic FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2002-09-18",
+      "foot": null,
+      "height": 185,
+      "id": "1214953",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1214953-1771611932.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-12-19",
+      "marketValue": null,
+      "name": "Tyger Smalls",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 25,
+      "signedFrom": "Loyola Marymount Lions (Loyola Marymount Uni.)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Orange County SC",
+      "dateOfBirth": "2002-02-09",
+      "foot": null,
+      "height": 183,
+      "id": "1089531",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1089531-1740509580.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Brandon Cambridge",
+      "nationality": [
+        "Canada",
+        "United States"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 36,
+      "signedFrom": "Portland Pilots (University of Portland)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2006-05-11",
+      "foot": null,
+      "height": 174,
+      "id": "1000274",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1000274-1784310762.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-03",
+      "marketValue": null,
+      "name": "Brian Romero",
+      "nationality": [
+        "United States",
+        "Mexico"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 41,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Derby County",
+      "dateOfBirth": "2000-11-07",
+      "foot": null,
+      "height": 193,
+      "id": "1089574",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1089574-1740509246.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Patrick Agyemang",
+      "nationality": [
+        "United States",
+        "Ghana"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 33,
+      "signedFrom": "Rhode Island Rams (University of Rhode Island)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2004-08-09",
+      "foot": "right",
+      "height": 183,
+      "id": "950443",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/950443-1771612171.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Idan Toklomati",
+      "nationality": [
+        "Israel",
+        "Benin"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 17,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "CA Rosario Central",
+      "dateOfBirth": "1996-01-16",
+      "foot": "right",
+      "height": 180,
+      "id": "504254",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/504254-1742571191.png",
+      "isCaptain": false,
+      "joinedOn": "2023-01-31",
+      "marketValue": null,
+      "name": "Enzo Copetti",
+      "nationality": [
+        "Argentina"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 9,
+      "signedFrom": "Racing Club"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Widzew Lodz",
+      "dateOfBirth": "1997-01-23",
+      "foot": "left",
+      "height": 184,
+      "id": "330126",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/330126-1796058090.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-06-30",
+      "marketValue": null,
+      "name": "Karol Świderski",
+      "nationality": [
+        "Poland"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 9,
+      "signedFrom": "Hellas Verona"
+    }
+  ],
+  "2025": [
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-07-24",
+      "foot": "right",
+      "height": 188,
+      "id": "133831",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/133831-1740509673.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Kristijan Kahlina",
+      "nationality": [
+        "Croatia"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 1,
+      "signedFrom": "Ludogorets Razgrad"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Minnesota United FC",
+      "dateOfBirth": "1997-10-07",
+      "foot": null,
+      "height": 191,
+      "id": "723561",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/723561-1771697138.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Drake Callender",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 12,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2002-10-14",
+      "foot": "left",
+      "height": 200,
+      "id": "627198",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/627198-1740509804.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-01-18",
+      "marketValue": null,
+      "name": "Chituru Odunze",
+      "nationality": [
+        "United States",
+        "Canada"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 26,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1989-10-19",
+      "foot": null,
+      "height": 188,
+      "id": "176157",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/176157-1740509425.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-01-30",
+      "marketValue": null,
+      "name": "David Bingham",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 22,
+      "signedFrom": "Portland Timbers"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Carolina Core FC",
+      "dateOfBirth": "2006-01-17",
+      "foot": null,
+      "height": 185,
+      "id": "790704",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/790704-1684583612.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-01-01",
+      "marketValue": null,
+      "name": "Nick Holliday",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 51,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Middlesbrough FC",
+      "dateOfBirth": "2001-10-29",
+      "foot": "right",
+      "height": 194,
+      "id": "847772",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/847772-1740509726.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-04",
+      "marketValue": null,
+      "name": "Adilson Malanda",
+      "nationality": [
+        "France",
+        "Congo"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 29,
+      "signedFrom": "Rodez AF"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2000-08-02",
+      "foot": null,
+      "height": 185,
+      "id": "1112735",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1112735-1771611789.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Andrew Privett",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 4,
+      "signedFrom": "Penn State Nittany Lions (Pennsylvania State Uni.)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Wellington Phoenix",
+      "dateOfBirth": "1995-03-27",
+      "foot": "right",
+      "height": 182,
+      "id": "172333",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/172333-1740594362.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-02-16",
+      "marketValue": null,
+      "name": "Bill Tuiloma",
+      "nationality": [
+        "New Zealand",
+        "Samoa"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 6,
+      "signedFrom": "Portland Timbers"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1987-10-05",
+      "foot": "left",
+      "height": 186,
+      "id": "145466",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/145466-1771611843.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-08-07",
+      "marketValue": null,
+      "name": "Tim Ream",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 3,
+      "signedFrom": "Fulham FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2005-03-11",
+      "foot": null,
+      "height": 185,
+      "id": "1122714",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1122714-1771611733.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-03-24",
+      "marketValue": null,
+      "name": "Jack Neeley",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 39,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1995-08-19",
+      "foot": "left",
+      "height": 183,
+      "id": "198516",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/198516-1771612013.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Harry Toffolo",
+      "nationality": [
+        "England",
+        "Italy"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 15,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Forward Madison FC",
+      "dateOfBirth": "2002-02-05",
+      "foot": "left",
+      "height": 183,
+      "id": "654135",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/654135-1740509634.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-12-19",
+      "marketValue": null,
+      "name": "Jahlane Forbes",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": null,
+      "signedFrom": "Wake Forest Demon Deacons (Wake Forest University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2005-02-21",
+      "foot": "left",
+      "height": 188,
+      "id": "1379255",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1379255-1771611975.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-12-20",
+      "marketValue": null,
+      "name": "Mikah Thomas",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 24,
+      "signedFrom": "UConn Huskies (University of Connecticut)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Red Bull New York",
+      "dateOfBirth": "2004-06-16",
+      "foot": null,
+      "height": 170,
+      "id": "640852",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/640852-1771716625.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-04-23",
+      "marketValue": null,
+      "name": "Jahkeele Marshall-Rutty",
+      "nationality": [
+        "Canada",
+        "Jamaica"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 2,
+      "signedFrom": "CF Montréal"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-06-05",
+      "foot": "right",
+      "height": 180,
+      "id": "121276",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/121276-1771611407.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-04",
+      "marketValue": null,
+      "name": "Nathan Byrne",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 14,
+      "signedFrom": "Derby County"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Rhode Island FC",
+      "dateOfBirth": "2001-06-22",
+      "foot": "right",
+      "height": 180,
+      "id": "661662",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/661662-1740510008.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Nick Scardina",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 35,
+      "signedFrom": "Washington Huskies (University of Washington)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1998-02-11",
+      "foot": "left",
+      "height": 195,
+      "id": "354335",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/354335-1771611597.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-02-13",
+      "marketValue": null,
+      "name": "Djibril Diani",
+      "nationality": [
+        "France",
+        "Mali"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 28,
+      "signedFrom": "SM Caen"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1990-04-01",
+      "foot": "right",
+      "height": 174,
+      "id": "91317",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/91317-1771612263.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-01-31",
+      "marketValue": null,
+      "name": "Ashley Westwood",
+      "nationality": [
+        "England"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 8,
+      "signedFrom": "Burnley FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2006-01-08",
+      "foot": null,
+      "height": 185,
+      "id": "1132631",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1132631-1771611505.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Baye Coulibaly",
+      "nationality": [
+        "Mali"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 55,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1995-06-20",
+      "foot": null,
+      "height": 173,
+      "id": "271183",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/271183-1771611367.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-11-30",
+      "marketValue": null,
+      "name": "Brandt Bronico",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 13,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Seattle Sounders FC",
+      "dateOfBirth": "2003-02-23",
+      "foot": "right",
+      "height": 181,
+      "id": "619303",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/619303-1771757363.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-02-15",
+      "marketValue": null,
+      "name": "Nikola Petković",
+      "nationality": [
+        "Serbia"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 23,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1997-06-11",
+      "foot": "right",
+      "height": 175,
+      "id": "349706",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/349706-1740594526.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-01-15",
+      "marketValue": null,
+      "name": "Eryk Williamson",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 19,
+      "signedFrom": "Portland Timbers"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1996-09-05",
+      "foot": "left",
+      "height": 172,
+      "id": "263804",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/263804-1771611253.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-08-14",
+      "marketValue": null,
+      "name": "Pep Biel",
+      "nationality": [
+        "Spain"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 16,
+      "signedFrom": "Olympiacos Piraeus"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Without Club",
+      "dateOfBirth": "1992-11-10",
+      "foot": "right",
+      "height": 180,
+      "id": "145988",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/145988-1771612319.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-01-31",
+      "marketValue": null,
+      "name": "Wilfried Zaha",
+      "nationality": [
+        "Cote d'Ivoire",
+        "England"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 10,
+      "signedFrom": "Galatasaray"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2008-02-22",
+      "foot": "right",
+      "height": 172,
+      "id": "1000273",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1000273-1771611212.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-11-17",
+      "marketValue": null,
+      "name": "Nimfasha Berchimas",
+      "nationality": [
+        "United States",
+        "Burundi"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 27,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Club Athletico Paranaense",
+      "dateOfBirth": "2002-01-02",
+      "foot": "right",
+      "height": 180,
+      "id": "907649",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/907649-1771612214.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-05-02",
+      "marketValue": null,
+      "name": "Kerwin Vargas",
+      "nationality": [
+        "Colombia"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 18,
+      "signedFrom": "CD Feirense"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2001-10-03",
+      "foot": "right",
+      "height": 172,
+      "id": "519514",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/519514-1771611156.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-03-07",
+      "marketValue": null,
+      "name": "Liel Abada",
+      "nationality": [
+        "Israel"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 11,
+      "signedFrom": "Celtic FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2002-09-18",
+      "foot": null,
+      "height": 185,
+      "id": "1214953",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1214953-1771611932.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-12-19",
+      "marketValue": null,
+      "name": "Tyger Smalls",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 25,
+      "signedFrom": "Loyola Marymount Lions (Loyola Marymount Uni.)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Orange County SC",
+      "dateOfBirth": "2002-02-09",
+      "foot": null,
+      "height": 183,
+      "id": "1089531",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1089531-1740509580.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Brandon Cambridge",
+      "nationality": [
+        "Canada",
+        "United States"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 36,
+      "signedFrom": "Portland Pilots (University of Portland)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2006-05-11",
+      "foot": null,
+      "height": 174,
+      "id": "1000274",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1000274-1784310762.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-03",
+      "marketValue": null,
+      "name": "Brian Romero",
+      "nationality": [
+        "United States",
+        "Mexico"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 41,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2004-08-09",
+      "foot": "right",
+      "height": 183,
+      "id": "950443",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/950443-1771612171.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-09-13",
+      "marketValue": null,
+      "name": "Idan Toklomati",
+      "nationality": [
+        "Israel",
+        "Benin"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 17,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2004-11-07",
+      "foot": "right",
+      "height": 179,
+      "id": "865590",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/865590-1757580620.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Archie Goodwin",
+      "nationality": [
+        "Australia"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 7,
+      "signedFrom": null
+    }
+  ],
+  "2026": [
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-07-24",
+      "foot": "right",
+      "height": 188,
+      "id": "133831",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/133831-1740509673.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": null,
+      "name": "Kristijan Kahlina",
+      "nationality": [
+        "Croatia"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 1,
+      "signedFrom": "Ludogorets Razgrad"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1993-03-12",
+      "foot": "right",
+      "height": 193,
+      "id": "353479",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/353479-1774702251.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-26",
+      "marketValue": null,
+      "name": "Tyler Miller",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 21,
+      "signedFrom": "Bolton Wanderers"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2000-07-03",
+      "foot": null,
+      "height": 193,
+      "id": "1115454",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1115454-1774702320.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-02-06",
+      "marketValue": null,
+      "name": "Isaac Walker",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 42,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1998-06-25",
+      "foot": null,
+      "height": 193,
+      "id": "638732",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/638732-1774702367.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-29",
+      "marketValue": null,
+      "name": "Henry Kessler",
+      "nationality": [
+        "United States",
+        "Ireland"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 22,
+      "signedFrom": "St. Louis CITY SC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2000-08-02",
+      "foot": null,
+      "height": 185,
+      "id": "1112735",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1112735-1771611789.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": null,
+      "name": "Andrew Privett",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 4,
+      "signedFrom": "Penn State Nittany Lions (Pennsylvania State Uni.)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2004-12-21",
+      "foot": "right",
+      "height": 192,
+      "id": "1246704",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1246704-1774702458.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-02-20",
+      "marketValue": null,
+      "name": "Morrison",
+      "nationality": [
+        "Ghana"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 44,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1987-10-05",
+      "foot": "left",
+      "height": 186,
+      "id": "145466",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/145466-1771611843.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-08-07",
+      "marketValue": null,
+      "name": "Tim Ream",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 3,
+      "signedFrom": "Fulham FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2005-03-11",
+      "foot": null,
+      "height": 185,
+      "id": "1122714",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1122714-1771611733.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-06-30",
+      "marketValue": null,
+      "name": "Jack Neeley",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 39,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2004-02-03",
+      "foot": "right",
+      "height": 188,
+      "id": "1305202",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1305202-1774702495.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-12-18",
+      "marketValue": null,
+      "name": "Andrew Johnson",
+      "nationality": [
+        "St. Vincent & Grenadinen",
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 34,
+      "signedFrom": "Cornell Big Red (Cornell University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1995-08-19",
+      "foot": "left",
+      "height": 183,
+      "id": "198516",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/198516-1771612013.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-08-05",
+      "marketValue": null,
+      "name": "Harry Toffolo",
+      "nationality": [
+        "England",
+        "Italy"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 15,
+      "signedFrom": "Nottingham Forest"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1998-09-29",
+      "foot": "left",
+      "height": 185,
+      "id": "378260",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/378260-1771611887.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-15",
+      "marketValue": null,
+      "name": "David Schnegg",
+      "nationality": [
+        "Austria"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 23,
+      "signedFrom": "D.C. United"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2005-02-21",
+      "foot": "left",
+      "height": 188,
+      "id": "1379255",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1379255-1771611975.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-06-05",
+      "marketValue": null,
+      "name": "Mikah Thomas",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 24,
+      "signedFrom": "Indy Eleven"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1992-06-05",
+      "foot": "right",
+      "height": 180,
+      "id": "121276",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/121276-1771611407.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-04",
+      "marketValue": null,
+      "name": "Nathan Byrne",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 14,
+      "signedFrom": "Derby County"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2003-02-17",
+      "foot": null,
+      "height": 188,
+      "id": "1516900",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1516900-1778845652.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-12-18",
+      "marketValue": null,
+      "name": "Will Cleary",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 35,
+      "signedFrom": "Stanford Cardinal (Stanford University)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1998-02-11",
+      "foot": "left",
+      "height": 195,
+      "id": "354335",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/354335-1771611597.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-02-13",
+      "marketValue": null,
+      "name": "Djibril Diani",
+      "nationality": [
+        "France",
+        "Mali"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 28,
+      "signedFrom": "SM Caen"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1990-04-01",
+      "foot": "right",
+      "height": 174,
+      "id": "91317",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/91317-1771612263.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-01-31",
+      "marketValue": null,
+      "name": "Ashley Westwood",
+      "nationality": [
+        "England"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 8,
+      "signedFrom": "Burnley FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1998-05-23",
+      "foot": "right",
+      "height": 177,
+      "id": "315762",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/315762-1771611557.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-26",
+      "marketValue": null,
+      "name": "Luca de la Torre",
+      "nationality": [
+        "United States",
+        "Spain"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 17,
+      "signedFrom": "Celta de Vigo"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2006-01-08",
+      "foot": null,
+      "height": 185,
+      "id": "1132631",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1132631-1771611505.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-09-03",
+      "marketValue": null,
+      "name": "Baye Coulibaly",
+      "nationality": [
+        "Mali"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 20,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1995-06-20",
+      "foot": null,
+      "height": 173,
+      "id": "271183",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/271183-1771611367.jpg",
+      "isCaptain": false,
+      "joinedOn": "2021-11-30",
+      "marketValue": null,
+      "name": "Brandt Bronico",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 13,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2006-04-03",
+      "foot": "right",
+      "height": null,
+      "id": "1140229",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1140229-1774702598.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-04-21",
+      "marketValue": null,
+      "name": "Aron John",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 48,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1996-09-05",
+      "foot": "left",
+      "height": 172,
+      "id": "263804",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/263804-1771611253.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-26",
+      "marketValue": null,
+      "name": "Pep Biel",
+      "nationality": [
+        "Spain"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 16,
+      "signedFrom": "Olympiacos Piraeus"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "1997-03-12",
+      "foot": "right",
+      "height": 173,
+      "id": "272642",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/272642-1789802189.jpg",
+      "isCaptain": false,
+      "joinedOn": null,
+      "marketValue": null,
+      "name": "Allan Saint-Maximin",
+      "nationality": [
+        "France",
+        "Guadeloupe"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 10,
+      "signedFrom": null
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2008-02-22",
+      "foot": "right",
+      "height": 172,
+      "id": "1000273",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1000273-1771611212.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-11-17",
+      "marketValue": null,
+      "name": "Nimfasha Berchimas",
+      "nationality": [
+        "United States",
+        "Burundi"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 27,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2001-10-03",
+      "foot": "right",
+      "height": 172,
+      "id": "519514",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/519514-1771611156.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-03-07",
+      "marketValue": null,
+      "name": "Liel Abada",
+      "nationality": [
+        "Israel"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 11,
+      "signedFrom": "Celtic FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2006-12-26",
+      "foot": "right",
+      "height": 176,
+      "id": "1111922",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1111922-1778845677.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-04-10",
+      "marketValue": null,
+      "name": "Rodolfo Aloko",
+      "nationality": [
+        "Benin"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 37,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2002-09-18",
+      "foot": null,
+      "height": 185,
+      "id": "1214953",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1214953-1771611932.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-12-19",
+      "marketValue": null,
+      "name": "Tyger Smalls",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 25,
+      "signedFrom": "Loyola Marymount Lions (Loyola Marymount Uni.)"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2006-05-11",
+      "foot": null,
+      "height": 174,
+      "id": "1000274",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1000274-1784310762.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-03",
+      "marketValue": null,
+      "name": "Brian Romero",
+      "nationality": [
+        "United States",
+        "Mexico"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 41,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2004-08-09",
+      "foot": "right",
+      "height": 183,
+      "id": "950443",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/950443-1771612171.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-09-13",
+      "marketValue": null,
+      "name": "Idan Toklomati",
+      "nationality": [
+        "Israel",
+        "Benin"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 9,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": null,
+      "contract": null,
+      "currentClub": "Charlotte FC",
+      "dateOfBirth": "2004-11-07",
+      "foot": "right",
+      "height": 179,
+      "id": "865590",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/865590-1757580620.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-08-13",
+      "marketValue": null,
+      "name": "Archie Goodwin",
+      "nationality": [
+        "Australia"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 7,
+      "signedFrom": "Adelaide United"
+    }
+  ],
+  "2027": [
+    {
+      "age": 34,
+      "contract": "2027-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1992-07-24",
+      "foot": "right",
+      "height": 188,
+      "id": "133831",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/133831-1740509673.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-01-01",
+      "marketValue": 1200000,
+      "name": "Kristijan Kahlina",
+      "nationality": [
+        "Croatia"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 1,
+      "signedFrom": "Ludogorets Razgrad"
+    },
+    {
+      "age": 24,
+      "contract": "2027-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2002-10-14",
+      "foot": "left",
+      "height": 200,
+      "id": "627198",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/627198-1740509804.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-01-18",
+      "marketValue": 100000,
+      "name": "Chituru Odunze",
+      "nationality": [
+        "United States",
+        "Canada"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": null,
+      "signedFrom": "Phoenix Rising FC"
+    },
+    {
+      "age": 33,
+      "contract": "2028-06-30",
+      "currentClub": null,
+      "dateOfBirth": "1993-03-12",
+      "foot": "right",
+      "height": 193,
+      "id": "353479",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/353479-1774702251.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-26",
+      "marketValue": 100000,
+      "name": "Tyler Miller",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 21,
+      "signedFrom": "Bolton Wanderers"
+    },
+    {
+      "age": 26,
+      "contract": "2027-06-30",
+      "currentClub": null,
+      "dateOfBirth": "2000-07-03",
+      "foot": null,
+      "height": 193,
+      "id": "1115454",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1115454-1774702320.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-02-06",
+      "marketValue": null,
+      "name": "Isaac Walker",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Goalkeeper",
+      "shirtNumber": 42,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": 28,
+      "contract": "2027-06-30",
+      "currentClub": null,
+      "dateOfBirth": "1998-06-25",
+      "foot": null,
+      "height": 193,
+      "id": "638732",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/638732-1774702367.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-29",
+      "marketValue": 1500000,
+      "name": "Henry Kessler",
+      "nationality": [
+        "United States",
+        "Ireland"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 22,
+      "signedFrom": "St. Louis CITY SC"
+    },
+    {
+      "age": 26,
+      "contract": "2028-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2000-08-02",
+      "foot": null,
+      "height": 185,
+      "id": "1112735",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1112735-1771611789.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-12-21",
+      "marketValue": 1200000,
+      "name": "Andrew Privett",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 4,
+      "signedFrom": "Penn State Nittany Lions (Pennsylvania State Uni.)"
+    },
+    {
+      "age": 22,
+      "contract": "2029-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2004-12-21",
+      "foot": "right",
+      "height": 192,
+      "id": "1246704",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1246704-1774702458.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-02-20",
+      "marketValue": 1200000,
+      "name": "Morrison",
+      "nationality": [
+        "Ghana"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 44,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": 39,
+      "contract": "2026-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1987-10-05",
+      "foot": "left",
+      "height": 186,
+      "id": "145466",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/145466-1771611843.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-08-07",
+      "marketValue": 150000,
+      "name": "Tim Ream",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 3,
+      "signedFrom": "Fulham FC"
+    },
+    {
+      "age": 21,
+      "contract": "2026-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2005-03-11",
+      "foot": null,
+      "height": 185,
+      "id": "1122714",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1122714-1771611733.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-03-24",
+      "marketValue": 50000,
+      "name": "Jack Neeley",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 39,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": 22,
+      "contract": "2027-06-30",
+      "currentClub": null,
+      "dateOfBirth": "2004-02-03",
+      "foot": "right",
+      "height": 188,
+      "id": "1305202",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1305202-1774702495.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-12-18",
+      "marketValue": null,
+      "name": "Andrew Johnson",
+      "nationality": [
+        "St. Vincent & Grenadinen",
+        "United States"
+      ],
+      "position": "Centre-Back",
+      "shirtNumber": 34,
+      "signedFrom": "Cornell Big Red (Cornell University)"
+    },
+    {
+      "age": 31,
+      "contract": "2028-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1995-08-19",
+      "foot": "left",
+      "height": 183,
+      "id": "198516",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/198516-1771612013.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-08-05",
+      "marketValue": 2000000,
+      "name": "Harry Toffolo",
+      "nationality": [
+        "England",
+        "Italy"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 15,
+      "signedFrom": "Nottingham Forest"
+    },
+    {
+      "age": 28,
+      "contract": "2027-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1998-09-29",
+      "foot": "left",
+      "height": 185,
+      "id": "378260",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/378260-1771611887.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-15",
+      "marketValue": 1500000,
+      "name": "David Schnegg",
+      "nationality": [
+        "Austria"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 23,
+      "signedFrom": "D.C. United"
+    },
+    {
+      "age": 21,
+      "contract": "2026-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2005-02-21",
+      "foot": "left",
+      "height": 188,
+      "id": "1379255",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1379255-1771611975.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-12-20",
+      "marketValue": null,
+      "name": "Mikah Thomas",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Left-Back",
+      "shirtNumber": 24,
+      "signedFrom": "Indy Eleven"
+    },
+    {
+      "age": 34,
+      "contract": "2027-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1992-06-05",
+      "foot": "right",
+      "height": 180,
+      "id": "121276",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/121276-1771611407.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-04",
+      "marketValue": 500000,
+      "name": "Nathan Byrne",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 14,
+      "signedFrom": "Derby County"
+    },
+    {
+      "age": 23,
+      "contract": "2027-06-30",
+      "currentClub": null,
+      "dateOfBirth": "2003-02-17",
+      "foot": null,
+      "height": 188,
+      "id": "1516900",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1516900-1778845652.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-12-18",
+      "marketValue": 75000,
+      "name": "Will Cleary",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right-Back",
+      "shirtNumber": 35,
+      "signedFrom": "Stanford Cardinal (Stanford University)"
+    },
+    {
+      "age": 28,
+      "contract": "2026-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1998-02-11",
+      "foot": "left",
+      "height": 195,
+      "id": "354335",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/354335-1771611597.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-02-13",
+      "marketValue": 1000000,
+      "name": "Djibril Diani",
+      "nationality": [
+        "France",
+        "Mali"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 28,
+      "signedFrom": "SM Caen"
+    },
+    {
+      "age": 36,
+      "contract": "2027-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1990-04-01",
+      "foot": "right",
+      "height": 174,
+      "id": "91317",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/91317-1771612263.jpg",
+      "isCaptain": true,
+      "joinedOn": "2023-01-31",
+      "marketValue": 300000,
+      "name": "Ashley Westwood",
+      "nationality": [
+        "England"
+      ],
+      "position": "Defensive Midfield",
+      "shirtNumber": 8,
+      "signedFrom": "Burnley FC"
+    },
+    {
+      "age": 33,
+      "contract": "2026-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1993-01-01",
+      "foot": "right",
+      "height": 183,
+      "id": "127187",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/127187-1793369019.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-10-09",
+      "marketValue": 4000000,
+      "name": "Abdoulaye Doucouré",
+      "nationality": [
+        "Mali",
+        "France"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 6,
+      "signedFrom": "Without Club"
+    },
+    {
+      "age": 28,
+      "contract": "2029-06-30",
+      "currentClub": null,
+      "dateOfBirth": "1998-05-23",
+      "foot": "right",
+      "height": 177,
+      "id": "315762",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/315762-1771611557.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-26",
+      "marketValue": 2500000,
+      "name": "Luca de la Torre",
+      "nationality": [
+        "United States",
+        "Spain"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 17,
+      "signedFrom": "Celta de Vigo"
+    },
+    {
+      "age": 20,
+      "contract": "2028-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2006-01-08",
+      "foot": null,
+      "height": 185,
+      "id": "1132631",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1132631-1771611505.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-09-03",
+      "marketValue": 1500000,
+      "name": "Baye Coulibaly",
+      "nationality": [
+        "Mali"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 20,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": 31,
+      "contract": "2027-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1995-06-20",
+      "foot": null,
+      "height": 173,
+      "id": "271183",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/271183-1771611367.jpg",
+      "isCaptain": false,
+      "joinedOn": "2020-12-18",
+      "marketValue": 1200000,
+      "name": "Brandt Bronico",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 13,
+      "signedFrom": "Charlotte Independence"
+    },
+    {
+      "age": 20,
+      "contract": "2028-06-30",
+      "currentClub": null,
+      "dateOfBirth": "2006-04-03",
+      "foot": "right",
+      "height": null,
+      "id": "1140229",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1140229-1774702598.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-04-21",
+      "marketValue": 75000,
+      "name": "Aron John",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Central Midfield",
+      "shirtNumber": 48,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": 30,
+      "contract": "2027-12-31",
+      "currentClub": null,
+      "dateOfBirth": "1996-09-05",
+      "foot": "left",
+      "height": 172,
+      "id": "263804",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/263804-1771611253.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-01-26",
+      "marketValue": 5500000,
+      "name": "Pep Biel",
+      "nationality": [
+        "Spain"
+      ],
+      "position": "Attacking Midfield",
+      "shirtNumber": 16,
+      "signedFrom": "Olympiacos Piraeus"
+    },
+    {
+      "age": 29,
+      "contract": "2029-06-30",
+      "currentClub": null,
+      "dateOfBirth": "1997-03-12",
+      "foot": "right",
+      "height": 173,
+      "id": "272642",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/272642-1789802189.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-07-13",
+      "marketValue": 8000000,
+      "name": "Allan Saint-Maximin",
+      "nationality": [
+        "France",
+        "Guadeloupe"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 10,
+      "signedFrom": "RC Lens"
+    },
+    {
+      "age": 18,
+      "contract": "2027-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2008-02-22",
+      "foot": "right",
+      "height": 172,
+      "id": "1000273",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1000273-1771611212.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-11-17",
+      "marketValue": 1500000,
+      "name": "Nimfasha Berchimas",
+      "nationality": [
+        "United States",
+        "Burundi"
+      ],
+      "position": "Left Winger",
+      "shirtNumber": 27,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": 25,
+      "contract": "2026-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2001-10-03",
+      "foot": "right",
+      "height": 172,
+      "id": "519514",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/519514-1771611156.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-03-07",
+      "marketValue": 5000000,
+      "name": "Liel Abada",
+      "nationality": [
+        "Israel"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 11,
+      "signedFrom": "Celtic FC"
+    },
+    {
+      "age": 19,
+      "contract": "2030-06-30",
+      "currentClub": null,
+      "dateOfBirth": "2006-12-26",
+      "foot": "right",
+      "height": 176,
+      "id": "1111922",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1111922-1778845677.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-04-10",
+      "marketValue": 1000000,
+      "name": "Rodolfo Aloko",
+      "nationality": [
+        "Benin"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 37,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": 24,
+      "contract": "2026-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2002-09-18",
+      "foot": null,
+      "height": 185,
+      "id": "1214953",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1214953-1771611932.jpg",
+      "isCaptain": false,
+      "joinedOn": "2023-12-19",
+      "marketValue": 200000,
+      "name": "Tyger Smalls",
+      "nationality": [
+        "England"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 25,
+      "signedFrom": "Loyola Marymount Lions (Loyola Marymount Uni.)"
+    },
+    {
+      "age": 22,
+      "contract": "2027-06-30",
+      "currentClub": null,
+      "dateOfBirth": "2004-01-26",
+      "foot": null,
+      "height": 167,
+      "id": "1520098",
+      "imageUrl": null,
+      "isCaptain": false,
+      "joinedOn": "2026-10-09",
+      "marketValue": 150000,
+      "name": "Nathan Richmond",
+      "nationality": [
+        "United States"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 71,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": 20,
+      "contract": "2026-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2006-05-11",
+      "foot": null,
+      "height": 174,
+      "id": "1000274",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1000274-1784310762.jpg",
+      "isCaptain": false,
+      "joinedOn": "2022-08-03",
+      "marketValue": 125000,
+      "name": "Brian Romero",
+      "nationality": [
+        "United States",
+        "Mexico"
+      ],
+      "position": "Right Winger",
+      "shirtNumber": 41,
+      "signedFrom": "Charlotte FC Academy"
+    },
+    {
+      "age": 22,
+      "contract": "2029-06-30",
+      "currentClub": null,
+      "dateOfBirth": "2004-08-09",
+      "foot": "right",
+      "height": 183,
+      "id": "950443",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/950443-1771612171.jpg",
+      "isCaptain": false,
+      "joinedOn": "2024-09-13",
+      "marketValue": 4500000,
+      "name": "Idan Toklomati",
+      "nationality": [
+        "Israel",
+        "Benin"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 9,
+      "signedFrom": "Crown Legacy FC"
+    },
+    {
+      "age": 22,
+      "contract": "2028-12-31",
+      "currentClub": null,
+      "dateOfBirth": "2004-11-07",
+      "foot": "right",
+      "height": 179,
+      "id": "865590",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/865590-1757580620.jpg",
+      "isCaptain": false,
+      "joinedOn": "2025-08-13",
+      "marketValue": 750000,
+      "name": "Archie Goodwin",
+      "nationality": [
+        "Australia"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 7,
+      "signedFrom": "Adelaide United"
+    },
+    {
+      "age": 22,
+      "contract": "2027-06-30",
+      "currentClub": null,
+      "dateOfBirth": "2004-07-27",
+      "foot": null,
+      "height": 178,
+      "id": "895650",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/895650-1740819649.jpg",
+      "isCaptain": false,
+      "joinedOn": "2026-10-09",
+      "marketValue": null,
+      "name": "Hugo Mbongue",
+      "nationality": [
+        "Canada",
+        "Cameroon"
+      ],
+      "position": "Centre-Forward",
+      "shirtNumber": 83,
+      "signedFrom": "Crown Legacy FC"
+    }
+  ]
+}
