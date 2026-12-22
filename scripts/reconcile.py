@@ -28,7 +28,7 @@ from datetime import date
 import config
 import registry
 import source_ids
-from matching import Grouper
+from matching import Grouper, name_match, tokens
 
 REVIEW_PATH = config.DATA_DIR / "tables" / "player_review.json"
 # Which source's name/birth date wins for a brand-new player.
@@ -65,11 +65,26 @@ def save_review(rows: list[dict]) -> None:
     REVIEW_PATH.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def same_name_players(entry: dict) -> list[dict]:
+    """Existing players whose name matches a review entry, ignoring birth dates."""
+    c = {"name": entry["name"]}
+    return [p for p in registry.load()
+            if name_match(c, {"name": p["name"]}) or tokens(p["name"]) == tokens(entry["name"])]
+
+
 def set_decision(ref: str, decision: str) -> None:
     source, _, sid = ref.partition(":")
     review = load_review()
     for r in review:
         if r["source"] == source and r["source_player_id"] == sid:
+            same = same_name_players(r) if decision == "confirm" else []
+            if same:
+                sys.exit("\n".join([
+                    f"Not confirmed: {ref} {r['name']} (b.{r.get('birth_date')}) has the same name as:",
+                    *(f"  {p['player_id']} {p['name']} (b.{p.get('birth_date')})" for p in same),
+                    f"Same person? Run: python reconcile.py --link {ref} {same[0]['player_id']}",
+                    f'Different person? Set "decision": "confirm" on the entry in {REVIEW_PATH.name} and re-run.',
+                ]))
             r["decision"] = decision
             save_review(review)
             print(f"{ref}: {decision}")

@@ -152,6 +152,8 @@ python reconcile.py --reject  espn:223042   # never add
 python reconcile.py --link apifootball:406707 p0031   # same person as an existing player
 ```
 
+`--confirm` refuses if an existing player has the same name; use `--link` instead.
+
 ## Ad-hoc lookups via MCP (ESPN)
 
 `.mcp.json` registers the [Pipeworx ESPN MCP server](https://glama.ai/mcp/servers/pipeworx-io/mcp-espn)

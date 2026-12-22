@@ -1,4 +1,4 @@
-"""Tests for reconcile.py --link. Run: python -m unittest test_reconcile (from scripts/)."""
+"""Tests for reconcile.py --link and --confirm. Run: python -m unittest test_reconcile (from scripts/)."""
 import io
 import json
 import tempfile
@@ -67,6 +67,23 @@ class LinkTest(unittest.TestCase):
         source_ids.save([{"player_id": "p0031", "source": "apifootball", "source_player_id": "5",
                           "match_method": "manual", "verified": True}])
         self.assert_refused("apifootball:406707", "p0031")
+
+    def test_confirm_refuses_same_name_as_existing_player(self):
+        with self.assertRaises(SystemExit) as e:
+            self.run_cli("--confirm", "apifootball:406707")
+        self.assertIn("--link apifootball:406707 p0031", str(e.exception))
+        self.assertEqual(len(registry.load()), 2)
+        self.assertIsNone(reconcile.load_review()[0]["decision"])
+
+    def test_confirm_adds_player_with_new_name(self):
+        registry.save([p for p in registry.load() if p["player_id"] != "p0031"])
+        self.run_cli("--confirm", "apifootball:406707")
+        self.assertEqual([p["name"] for p in registry.load()], ["Harrison Afful", "Hamady Diop"])
+        self.assertEqual(reconcile.load_review(), [])
+
+    def test_reject_still_works_for_same_name(self):
+        self.run_cli("--reject", "apifootball:406707")
+        self.assertEqual(reconcile.load_review()[0]["decision"], "reject")
 
 
 if __name__ == "__main__":
