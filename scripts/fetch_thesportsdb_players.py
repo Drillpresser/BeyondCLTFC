@@ -4,7 +4,7 @@ Finding a player: search every spelling our sources use for them, and accept a
 footballer with a matching name (matching.py) AND the same birth date. The free
 search returns one result per name, so namesakes can hide a player. A name match
 with a different birth date is queued in player_review.json only if the record
-is at Charlotte FC or carries an id we already have for the player.
+is at Charlotte FC or most of its ids for other sites are the player's.
 
 Found players are linked in player_source_ids straight away and refreshed by id
 from then on, saving after each one. TheSportsDB is not a Charlotte FC list in reconcile.py: the free
@@ -43,6 +43,13 @@ def lookup(sid: str) -> dict | None:
             if v not in (None, "") and not k.startswith("strDescription")} if rows else None
 
 
+def same_ids(rec: dict, ids: dict) -> bool:
+    """More of the record's ids agree with ours than not. (Records get one id
+    wrong now and then, so a single match proves little.)"""
+    agree = [rec[f] == v for f, v in ids.items() if rec.get(f) not in (None, "0")]
+    return sum(agree) * 2 > len(agree)
+
+
 def find(player: dict, rejected: set[str]) -> tuple[str | None, dict | None]:
     """("match" | "review" | None, record) for one of our players."""
     doubtful, seen = None, set()
@@ -57,7 +64,7 @@ def find(player: dict, rejected: set[str]) -> tuple[str | None, dict | None]:
             if h.get("dateBorn") == player["birth_date"]:
                 return "match", h
             full = doubtful or lookup(h["idPlayer"]) or {}
-            if full.get("strTeam") == config.CLUB_NAME or any(full.get(f) == v for f, v in player["ids"].items()):
+            if full.get("strTeam") == config.CLUB_NAME or same_ids(full, player["ids"]):
                 doubtful = full
     return ("review", doubtful) if doubtful else (None, None)
 

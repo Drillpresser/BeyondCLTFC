@@ -43,12 +43,15 @@ class FindTest(unittest.TestCase):
         h = hit(dateBorn="2001-10-03", idESPN="288060")
         self.assertEqual(self.find({"Ben Bender": [h]})[0], ("review", h))
         self.assertEqual(self.find({"Ben Bender": [h]}, rejected=["9"])[0], (None, None))
+        namesake = {**h, "idWikidata": "Q2"}  # one id is ours, one isn't
+        with mock.patch.dict(self.player["ids"], idWikidata="Q1"):
+            self.assertEqual(self.find({"Ben Bender": [namesake]})[0], (None, None))
 
 
 class TableTest(unittest.TestCase):
     def test_measurements(self):
         for text, cm in (("6 ft 2 in", 188), ("185 cm", 185), ("1.74 m (5 ft 7 in)", 174), ("5 ft 6 in (1.68 m)", 168),
-                         ("6'2\"", 188), ("6 ft", 183), ("", None), (None, None), ("tall", None)):
+                         ("6'2\"", 188), ("6 ft", 183), ("1.82", 182), ("", None), (None, None), ("tall", None)):
             self.assertEqual(table.height_cm(text), cm, text)
         for text, kg in (("157 lbs", 71.2), ("72 kg", 72.0), ("72 kg (159 lb)", 72.0), ("", None)):
             self.assertEqual(table.weight_kg(text), kg, text)

@@ -1,8 +1,34 @@
 {
+  "Abdoulaye Doucouré": {
+    "bio": {
+      "birth_date": "1993-01-01",
+      "current_team": "Charlotte FC",
+      "height": "1.84 m (6 ft 0 in)",
+      "nationality": "Mali",
+      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/vu81z71694011497.png",
+      "position": "Central Midfield",
+      "weight": "163 lbs"
+    },
+    "former_teams": [
+      {
+        "departed": "2016",
+        "joined": "2012",
+        "team": "Rennes"
+      },
+      {
+        "departed": "2020",
+        "joined": "2016",
+        "team": "Watford"
+      }
+    ],
+    "honours": [],
+    "id": "34152515"
+  },
   "Adam Armour": {
     "bio": {
       "birth_date": "2002-09-27",
       "current_team": "_Free Agent Soccer",
+      "height": "5 ft 10 in",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/pao46s1647079041.png",
       "position": "Defender"
@@ -31,9 +57,11 @@
     "bio": {
       "birth_date": "2001-10-29",
       "current_team": "Middlesbrough",
+      "height": "1.91 m (6 ft 3 in)",
       "nationality": "France",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/2qpd591788952161.png",
-      "position": "Defender"
+      "position": "Defender",
+      "weight": "163 lbs"
     },
     "former_teams": [
       {
@@ -54,9 +82,11 @@
     "bio": {
       "birth_date": "1998-08-21",
       "current_team": "Atlético Mineiro",
+      "height": "1.76 m (5 ft 9+1⁄2 in)",
       "nationality": "Ecuador",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/d4dtcf1763755226.png",
-      "position": "Central Midfield"
+      "position": "Central Midfield",
+      "weight": "148 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -66,9 +96,11 @@
     "bio": {
       "birth_date": "1997-03-12",
       "current_team": "Charlotte FC",
+      "height": "173 cm",
       "nationality": "France",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/s0ikbc1769179797.png",
-      "position": "Left Wing"
+      "position": "Left Wing",
+      "weight": "148 lbs"
     },
     "former_teams": [
       {
@@ -104,6 +136,7 @@
     "bio": {
       "birth_date": "1997-06-11",
       "current_team": "Neftçi PFK",
+      "height": "1.75 m (5 ft 9 in)",
       "nationality": "Brazil",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/z3guz41683124949.png",
       "position": "Forward"
@@ -122,9 +155,11 @@
     "bio": {
       "birth_date": "2000-08-02",
       "current_team": "Charlotte FC",
+      "height": "6' 1\"",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/l079dw1771753969.png",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "172 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -134,6 +169,7 @@
     "bio": {
       "birth_date": "1997-02-08",
       "current_team": "_Deceased Soccer",
+      "height": "1.87 m (6 ft 2 in)",
       "nationality": "United Kingdom",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/r6wxnz1647079193.png",
       "position": "Centre-Back"
@@ -188,7 +224,7 @@
   "Aron John": {
     "bio": {
       "birth_date": "2006-04-03",
-      "current_team": "Crown Legacy",
+      "current_team": "Charlotte FC",
       "nationality": "United States",
       "position": "Central Midfield"
     },
@@ -200,9 +236,11 @@
     "bio": {
       "birth_date": "1990-04-01",
       "current_team": "Charlotte FC",
+      "height": "1.75 m (5 ft 9 in)",
       "nationality": "England",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/h8n7i01771755041.png",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "174 lbs"
     },
     "former_teams": [
       {
@@ -228,6 +266,7 @@
     "bio": {
       "birth_date": "2006-01-08",
       "current_team": "Charlotte FC",
+      "height": "182 cm",
       "nationality": "Mali",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/p2k6hy1777662609.png",
       "position": "Defensive Midfield"
@@ -238,22 +277,25 @@
   },
   "Ben Bender": {
     "bio": {
-      "birth_date": "1981-01-30",
-      "current_team": "_Retired Basketball",
+      "birth_date": "2001-03-07",
+      "current_team": "_Retired-Soccer",
+      "height": "None",
       "nationality": "United States",
-      "position": "Power Forward"
+      "position": "Midfielder"
     },
     "former_teams": [],
     "honours": [],
-    "id": "34154157"
+    "id": "34287728"
   },
   "Bill Tuiloma": {
     "bio": {
       "birth_date": "1995-03-27",
       "current_team": "Wellington Phoenix",
+      "height": "1.82",
       "nationality": "New Zealand",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/jl6sfi1771582590.png",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "172 lbs"
     },
     "former_teams": [
       {
@@ -274,9 +316,11 @@
     "bio": {
       "birth_date": "2002-02-09",
       "current_team": "Orange County SC",
+      "height": "1.83 m",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/or3ow81785240163.png",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "172 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -286,9 +330,11 @@
     "bio": {
       "birth_date": "1995-06-20",
       "current_team": "Charlotte FC",
+      "height": "1.73 m",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/6uyhbo1766482252.png",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "152 lbs"
     },
     "former_teams": [
       {
@@ -314,9 +360,11 @@
     "bio": {
       "birth_date": "1991-05-29",
       "current_team": "Kortrijk",
+      "height": "1.74 m (5 ft 7 in)",
       "nationality": "Belgium",
-      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/wxyzxv1695728521.png",
-      "position": "Midfielder"
+      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/ie9knt1796247526.png",
+      "position": "Midfielder",
+      "weight": "157 lbs"
     },
     "former_teams": [
       {
@@ -351,10 +399,12 @@
   "Christian Fuchs": {
     "bio": {
       "birth_date": "1986-04-07",
-      "current_team": "Newport County",
+      "current_team": "_Free Agent Soccer",
+      "height": "1.85",
       "nationality": "Austria",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/wyeusb1647030243.png",
-      "position": "Manager"
+      "position": "Manager",
+      "weight": "80.27"
     },
     "former_teams": [
       {
@@ -398,10 +448,12 @@
   "Christian Makoun": {
     "bio": {
       "birth_date": "2000-03-05",
-      "current_team": "Anorthosis Famagusta",
+      "current_team": "Levski Sofia",
+      "height": "1.86 m (6 ft 1 in)",
       "nationality": "Venezuela",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/akh2ro1683193182.png",
-      "position": "Centre-Back"
+      "position": "Centre-Back",
+      "weight": "163 lbs"
     },
     "former_teams": [
       {
@@ -436,10 +488,12 @@
   "Christian Ortíz": {
     "bio": {
       "birth_date": "1992-08-20",
-      "current_team": "Sport Club do Recife",
+      "current_team": "Novorizontino",
+      "height": "1.69 m (5 ft 6+1⁄2 in)",
       "nationality": "Argentina",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/gqgfmc1647029000.png",
-      "position": "Winger"
+      "position": "Winger",
+      "weight": "152 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -449,9 +503,11 @@
     "bio": {
       "birth_date": "2002-01-06",
       "current_team": "Orange County SC",
+      "height": "175 cm",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/nqm0681785185960.png",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "141 lbs"
     },
     "former_teams": [
       {
@@ -467,9 +523,11 @@
     "bio": {
       "birth_date": "1995-02-22",
       "current_team": "CF Montréal",
+      "height": "1.85 m (6 ft 1 in)",
       "nationality": "Mexico",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/f3rs6k1777652115.png",
-      "position": "Forward"
+      "position": "Forward",
+      "weight": "183 lbs"
     },
     "former_teams": [
       {
@@ -514,9 +572,11 @@
     "bio": {
       "birth_date": "1989-10-19",
       "current_team": "Charlotte FC",
+      "height": "6 ft 2 in (1.88 m)",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/2j80jx1766482096.png",
-      "position": "Goalkeeper"
+      "position": "Goalkeeper",
+      "weight": "183 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -526,9 +586,11 @@
     "bio": {
       "birth_date": "1998-09-29",
       "current_team": "Charlotte FC",
+      "height": "185 cm",
       "nationality": "Austria",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/7bgh4z1771755440.png",
-      "position": "Left-Back"
+      "position": "Left-Back",
+      "weight": "161 lbs"
     },
     "former_teams": [
       {
@@ -560,30 +622,15 @@
     "honours": [],
     "id": "34175474"
   },
-  "Derrick Jones": {
-    "bio": {
-      "birth_date": "1997-02-15",
-      "current_team": "Los Angeles Clippers",
-      "nationality": "United States",
-      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/c2ziz91728203654.png",
-      "position": "Small Forward"
-    },
-    "former_teams": [],
-    "honours": [
-      {
-        "honour": "NBA Slam Dunk Contest",
-        "season": "2020"
-      }
-    ],
-    "id": "34165661"
-  },
   "Djibril Diani": {
     "bio": {
       "birth_date": "1998-02-11",
       "current_team": "Charlotte FC",
+      "height": "1.95 m (6 ft 5 in)",
       "nationality": "France",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/zcuvmf1766425564.png",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "163 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -593,9 +640,11 @@
     "bio": {
       "birth_date": "1996-01-16",
       "current_team": "Rosario Central",
+      "height": "1.80 m (5 ft 11 in)",
       "nationality": "Argentina",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/7rgdk61765296194.png",
-      "position": "Winger"
+      "position": "Winger",
+      "weight": "161 lbs"
     },
     "former_teams": [
       {
@@ -616,9 +665,11 @@
     "bio": {
       "birth_date": "1997-06-11",
       "current_team": "_Free Agent Soccer",
+      "height": "1.75 m (5 ft 7 in)",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/wirian1766432138.png",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "170 lbs"
     },
     "former_teams": [],
     "honours": [
@@ -633,9 +684,11 @@
     "bio": {
       "birth_date": "1999-11-10",
       "current_team": "Philadelphia Union",
+      "height": "6' 1\"",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/uw028x1778675665.png",
-      "position": "Goalkeeper"
+      "position": "Goalkeeper",
+      "weight": "163 lbs"
     },
     "former_teams": [
       {
@@ -671,6 +724,7 @@
     "bio": {
       "birth_date": "1996-08-02",
       "current_team": "San Lorenzo",
+      "height": "6 ft 2 in",
       "nationality": "Uruguay",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/ir3v2c1647029484.png",
       "position": "Defender"
@@ -685,36 +739,15 @@
     "honours": [],
     "id": "34195783"
   },
-  "Hamady Diop": {
-    "bio": {
-      "birth_date": "2001-12-26",
-      "current_team": "Rhode Island FC",
-      "nationality": "Senegal",
-      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/9yxkr01785405969.png",
-      "position": "Left-Back"
-    },
-    "former_teams": [
-      {
-        "departed": "2024",
-        "joined": "2023",
-        "team": "Charlotte FC"
-      },
-      {
-        "departed": "2024",
-        "joined": "2024",
-        "team": "Cukaricki"
-      }
-    ],
-    "honours": [],
-    "id": "34218411"
-  },
   "Harrison Afful": {
     "bio": {
       "birth_date": "1986-07-24",
       "current_team": "_Retired Soccer",
+      "height": "1.68 m",
       "nationality": "Ghana",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/8n12rz1647079162.png",
-      "position": "Defender"
+      "position": "Defender",
+      "weight": "148 lbs"
     },
     "former_teams": [
       {
@@ -740,9 +773,11 @@
     "bio": {
       "birth_date": "1995-08-19",
       "current_team": "Charlotte FC",
+      "height": "1.83 m (6 ft 0 in)",
       "nationality": "England",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/378rgf1771754736.png",
-      "position": "Left-Back"
+      "position": "Left-Back",
+      "weight": "157 lbs"
     },
     "former_teams": [
       {
@@ -783,9 +818,11 @@
     "bio": {
       "birth_date": "1998-06-25",
       "current_team": "Charlotte FC",
+      "height": "1.93 m (6 ft 3 in)",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/w29ca41778848431.png",
-      "position": "Defender"
+      "position": "Defender",
+      "weight": "183 lbs"
     },
     "former_teams": [],
     "honours": [
@@ -812,9 +849,11 @@
     "bio": {
       "birth_date": "2001-03-08",
       "current_team": "NK Varaždin",
+      "height": "6 ft 3 in (1.91 m)",
       "nationality": "Portugal",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/2jc9x31709719063.png",
-      "position": "Forward"
+      "position": "Forward",
+      "weight": "161 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -824,9 +863,11 @@
     "bio": {
       "birth_date": "2005-03-11",
       "current_team": "Charlotte FC",
+      "height": "185 cm",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/rymu2t1766482318.png",
-      "position": "Centre-Back"
+      "position": "Centre-Back",
+      "weight": "170 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -836,9 +877,11 @@
     "bio": {
       "birth_date": "2004-06-16",
       "current_team": "New York Red Bulls",
+      "height": "5 ft 7 in (1.70 m)",
       "nationality": "Canada",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/b4531b1778532107.png",
-      "position": "Forward"
+      "position": "Forward",
+      "weight": "152 lbs"
     },
     "former_teams": [
       {
@@ -873,10 +916,12 @@
   "Jamie Paterson": {
     "bio": {
       "birth_date": "1991-12-20",
-      "current_team": "Plymouth Argyle",
+      "current_team": "Rochdale",
+      "height": "5 ft 9 in (1.75 m)",
       "nationality": "England",
-      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/opx1bi1766146991.png",
-      "position": "Attacking Midfield"
+      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/l4oo021793438546.png",
+      "position": "Attacking Midfield",
+      "weight": "146 lbs"
     },
     "former_teams": [
       {
@@ -912,6 +957,7 @@
     "bio": {
       "birth_date": "1999-03-20",
       "current_team": "Giannina",
+      "height": "1.86 m (6 ft 1 in)",
       "nationality": "Poland",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/1l937d1683721807.png",
       "position": "Defender"
@@ -924,9 +970,11 @@
     "bio": {
       "birth_date": "2000-03-27",
       "current_team": "_Free Agent Soccer",
+      "height": "1.78 m (5 ft 8 in)",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/sjiomp1647030351.png",
-      "position": "Defender"
+      "position": "Defender",
+      "weight": "170 lbs"
     },
     "former_teams": [
       {
@@ -942,9 +990,11 @@
     "bio": {
       "birth_date": "1994-07-13",
       "current_team": "Atromitos",
+      "height": "1.77 m (5 ft 8 in)",
       "nationality": "Finland",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/zeoc1x1727967586.png",
-      "position": "Left-Back"
+      "position": "Left-Back",
+      "weight": "150 lbs"
     },
     "former_teams": [
       {
@@ -980,9 +1030,11 @@
     "bio": {
       "birth_date": "1999-08-05",
       "current_team": "Independiente del Valle",
+      "height": "175 cm",
       "nationality": "Ecuador",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/fsndo51647078998.png",
-      "position": "Defensive Midfield"
+      "position": "Defensive Midfield",
+      "weight": "168 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -992,9 +1044,11 @@
     "bio": {
       "birth_date": "1993-01-15",
       "current_team": "Deportivo Saprissa",
+      "height": "1.75 m (5 ft 9 in)",
       "nationality": "Costa Rica",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/pwwpx41647030293.png",
-      "position": "Defender"
+      "position": "Defender",
+      "weight": "130 lbs"
     },
     "former_teams": [
       {
@@ -1016,23 +1070,14 @@
     "honours": [],
     "id": "34164757"
   },
-  "João Pedro": {
-    "bio": {
-      "birth_date": "1987-12-29",
-      "current_team": "Penafiel",
-      "nationality": "Portugal",
-      "position": "Defender"
-    },
-    "former_teams": [],
-    "honours": [],
-    "id": "34146950"
-  },
   "Justin Meram": {
     "bio": {
       "birth_date": "1988-12-04",
       "current_team": "_Retired Soccer",
+      "height": "1.85 m (6 ft 1 in)",
       "nationality": "United States",
-      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/xadn131683126480.png"
+      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/xadn131683126480.png",
+      "weight": "163 lbs"
     },
     "former_teams": [
       {
@@ -1068,9 +1113,11 @@
     "bio": {
       "birth_date": "1989-03-10",
       "current_team": "_Free Agent Soccer",
+      "height": "1.81 m (5 ft 11 in)",
       "nationality": "Brazil",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/bxhq941727967248.png",
-      "position": "Defensive Midfield"
+      "position": "Defensive Midfield",
+      "weight": "159 lbs"
     },
     "former_teams": [
       {
@@ -1123,9 +1170,11 @@
     "bio": {
       "birth_date": "1998-04-22",
       "current_team": "Jagiellonia Białystok",
+      "height": "1.76 m (5 ft 9 in)",
       "nationality": "Poland",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/7f9ed61682692896.png",
-      "position": "Left Wing"
+      "position": "Left Wing",
+      "weight": "152 lbs"
     },
     "former_teams": [
       {
@@ -1155,10 +1204,12 @@
   "Karol Swiderski": {
     "bio": {
       "birth_date": "1997-01-23",
-      "current_team": "Panathinaikos",
+      "current_team": "Widzew Łódź",
+      "height": "1.84 m (6 ft 0 in)",
       "nationality": "Poland",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/49nz041727967369.png",
-      "position": "Centre-Forward"
+      "position": "Centre-Forward",
+      "weight": "170 lbs"
     },
     "former_teams": [
       {
@@ -1207,9 +1258,11 @@
     "bio": {
       "birth_date": "2002-01-02",
       "current_team": "Athletico Paranaense",
+      "height": "5' 11\"",
       "nationality": "Colombia",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/0weo6f1778870272.png",
-      "position": "Forward"
+      "position": "Forward",
+      "weight": "152 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -1219,8 +1272,10 @@
     "bio": {
       "birth_date": "1999-09-21",
       "current_team": "_Retired-Soccer",
-      "nationality": "USA",
-      "position": "Defender"
+      "height": "5' 10\"",
+      "nationality": "United States",
+      "position": "Defender",
+      "weight": "170 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -1230,6 +1285,7 @@
     "bio": {
       "birth_date": "1992-07-24",
       "current_team": "Charlotte FC",
+      "height": "6 ft 2 in",
       "nationality": "Croatia",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/73hiu31766425627.png",
       "position": "Goalkeeper"
@@ -1263,9 +1319,11 @@
     "bio": {
       "birth_date": "2001-10-03",
       "current_team": "Charlotte FC",
+      "height": "168 cm",
       "nationality": "Israel",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/6141w71771755150.png",
-      "position": "Right Winger"
+      "position": "Right Winger",
+      "weight": "150 lbs"
     },
     "former_teams": [
       {
@@ -1316,70 +1374,43 @@
   },
   "Luca De La Torre": {
     "bio": {
-      "birth_date": "1996-02-11",
-      "current_team": "Galatasaray",
-      "nationality": "Uruguay",
-      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/123f851769178178.png",
-      "position": "Defensive Midfield"
+      "birth_date": "1998-05-23",
+      "current_team": "Charlotte FC",
+      "height": "1.77 m (5 ft 8 in)",
+      "nationality": "United States",
+      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/p640mb1771754075.png",
+      "position": "Central Midfield",
+      "weight": "139 lbs"
     },
     "former_teams": [
       {
-        "departed": "2018",
-        "joined": "2015",
-        "team": "Sampdoria"
-      },
-      {
-        "departed": "2013",
+        "departed": "2017",
         "joined": "2013",
-        "team": "Wanderers"
+        "team": "Fulham U21"
       },
       {
-        "departed": "2014",
-        "joined": "2013",
-        "team": "Pescara"
+        "departed": "2020",
+        "joined": "2017",
+        "team": "Fulham"
       },
       {
-        "departed": "2016",
-        "joined": "2015",
-        "team": "Pescara"
-      },
-      {
-        "departed": "2021",
+        "departed": "2022",
         "joined": "2020",
-        "team": "Ath Madrid"
+        "team": "SC Heracles Almelo"
       }
     ],
-    "honours": [
-      {
-        "honour": "English FA Cup",
-        "season": "2019-2020"
-      },
-      {
-        "honour": "Spanish La Liga",
-        "season": "2020-2021"
-      },
-      {
-        "honour": "Turkish Super Lig",
-        "season": "2023-2024"
-      },
-      {
-        "honour": "Turkish Super Lig",
-        "season": "2024-2025"
-      },
-      {
-        "honour": "Turkish Super Lig",
-        "season": "2025-2026"
-      }
-    ],
-    "id": "34163579"
+    "honours": [],
+    "id": "34177526"
   },
   "McKinze Gaines": {
     "bio": {
       "birth_date": "1998-03-02",
       "current_team": "_Free Agent Soccer",
+      "height": "5 ft 11 in",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/t4fh261647079128.png",
-      "position": "Forward"
+      "position": "Forward",
+      "weight": "161 lbs"
     },
     "former_teams": [
       {
@@ -1427,9 +1458,11 @@
     "bio": {
       "birth_date": "1992-06-05",
       "current_team": "Charlotte FC",
+      "height": "5 ft 6 in (1.68 m)",
       "nationality": "England",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/sni4yv1771754643.png",
-      "position": "Defender"
+      "position": "Defender",
+      "weight": "183 lbs"
     },
     "former_teams": [
       {
@@ -1461,22 +1494,25 @@
     "honours": [],
     "id": "34159034"
   },
-  "Nathan Richmond": {
-    "bio": {},
-    "former_teams": [],
-    "honours": [],
-    "id": null
-  },
   "Nick Scardina": {
-    "bio": {},
+    "bio": {
+      "birth_date": "2001-06-22",
+      "current_team": "Rhode Island FC",
+      "height": "180 cm",
+      "nationality": "United States",
+      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/54se451785357895.png",
+      "position": "Defender",
+      "weight": "74 kg"
+    },
     "former_teams": [],
     "honours": [],
-    "id": null
+    "id": "34347175"
   },
   "Nikola Petkovic": {
     "bio": {
       "birth_date": "2003-02-23",
       "current_team": "Seattle Sounders",
+      "height": "1.81 m (5 ft 11 in)",
       "nationality": "Serbia",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/2xdryy1778764450.png",
       "position": "Midfielder"
@@ -1495,6 +1531,7 @@
     "bio": {
       "birth_date": "2008-02-22",
       "current_team": "Charlotte FC",
+      "height": "172 cm",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/fx6aqc1736782869.png"
     },
@@ -1502,55 +1539,15 @@
     "honours": [],
     "id": "34229120"
   },
-  "Nuno Santos": {
-    "bio": {
-      "birth_date": "1995-02-13",
-      "current_team": "Sporting CP",
-      "nationality": "Portugal",
-      "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/z2wua31527595157.jpg",
-      "position": "Winger"
-    },
-    "former_teams": [
-      {
-        "departed": "2015",
-        "joined": "2014",
-        "team": "Benfica B"
-      },
-      {
-        "departed": "2017",
-        "joined": "2015",
-        "team": "Benfica"
-      },
-      {
-        "departed": "2017",
-        "joined": "2016",
-        "team": "Vitoria Setubal"
-      },
-      {
-        "departed": "2020",
-        "joined": "2017",
-        "team": "Rio Ave"
-      }
-    ],
-    "honours": [
-      {
-        "honour": "Portuguese Primeira Liga",
-        "season": "2023-2024"
-      },
-      {
-        "honour": "Portuguese Taca de Portugal",
-        "season": "2024-2025"
-      }
-    ],
-    "id": "34163322"
-  },
   "Pablo Sisniega": {
     "bio": {
       "birth_date": "1995-07-07",
       "current_team": "San Diego FC",
+      "height": "1.90 m (6 ft 2 in)",
       "nationality": "Mexico",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/o6wqly1762901311.png",
-      "position": "Goalkeeper"
+      "position": "Goalkeeper",
+      "weight": "80 kg"
     },
     "former_teams": [
       {
@@ -1582,56 +1579,15 @@
     "honours": [],
     "id": "34180864"
   },
-  "Patrick Agyemang": {
-    "bio": {
-      "birth_date": "1980-09-29",
-      "current_team": "_Retired Soccer",
-      "nationality": "Ghana",
-      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/4000552.png",
-      "position": "Forward"
-    },
-    "former_teams": [
-      {
-        "departed": "2004",
-        "joined": "1998",
-        "team": "Wimbledon FC"
-      },
-      {
-        "departed": "2004",
-        "joined": "2004",
-        "team": "Gillingham"
-      },
-      {
-        "departed": "2008",
-        "joined": "2004",
-        "team": "Preston"
-      },
-      {
-        "departed": "2012",
-        "joined": "2008",
-        "team": "QPR"
-      },
-      {
-        "departed": "2013",
-        "joined": "2012",
-        "team": "Stevenage"
-      }
-    ],
-    "honours": [
-      {
-        "honour": "English Championship",
-        "season": "2010-2011"
-      }
-    ],
-    "id": "34157640"
-  },
   "Pep Biel": {
     "bio": {
       "birth_date": "1996-09-05",
       "current_team": "Charlotte FC",
+      "height": "1.67 m (5 ft 6 in)",
       "nationality": "Spain",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/axv2ha1771754185.png",
-      "position": "Attacking Midfield"
+      "position": "Attacking Midfield",
+      "weight": "64 kg (141 lb)"
     },
     "former_teams": [
       {
@@ -1662,9 +1618,11 @@
     "bio": {
       "birth_date": "1998-08-30",
       "current_team": "_Retired Soccer",
+      "height": "178 cm",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/thumb/9hxnah1663335011.jpg",
-      "position": "Midfielder"
+      "position": "Midfielder",
+      "weight": "68 kg"
     },
     "former_teams": [],
     "honours": [],
@@ -1686,9 +1644,11 @@
     "bio": {
       "birth_date": "1988-11-01",
       "current_team": "_Free Agent Soccer",
+      "height": "1.73 m (5 ft 8 in)",
       "nationality": "Canada",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/50r7ni1695728634.png",
-      "position": "Central Midfield"
+      "position": "Central Midfield",
+      "weight": "152 lbs"
     },
     "former_teams": [
       {
@@ -1733,9 +1693,11 @@
     "bio": {
       "birth_date": "1994-12-16",
       "current_team": "Las Palmas",
+      "height": "1.71 m (5 ft 6 in)",
       "nationality": "Spain",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/ein8jw1701179707.png",
-      "position": "Central Midfield"
+      "position": "Central Midfield",
+      "weight": "152 lbs"
     },
     "former_teams": [],
     "honours": [],
@@ -1745,9 +1707,11 @@
     "bio": {
       "birth_date": "1996-09-24",
       "current_team": "Charlotte FC",
+      "height": "1.75 m (5 ft 9 in)",
       "nationality": "Ivory Coast",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/0ptiqs1766482286.png",
-      "position": "Left-Back"
+      "position": "Left-Back",
+      "weight": "161 lbs"
     },
     "former_teams": [
       {
@@ -1783,9 +1747,11 @@
     "bio": {
       "birth_date": "1987-10-05",
       "current_team": "Charlotte FC",
+      "height": "1.85 m (6 ft 1 in)",
       "nationality": "United States",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/lbav9r1771754456.png",
-      "position": "Centre-Back"
+      "position": "Centre-Back",
+      "weight": "174 lbs"
     },
     "former_teams": [
       {
@@ -1816,6 +1782,7 @@
     "bio": {
       "birth_date": "2002-09-18",
       "current_team": "Charlotte FC",
+      "height": "6 ft 1 in (1.85 m)",
       "nationality": "England",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/4tolr61771755308.png",
       "position": "Attacker"
@@ -1828,6 +1795,7 @@
     "bio": {
       "birth_date": "2002-08-19",
       "current_team": "Al Jazira",
+      "height": "6 ft 0 in",
       "nationality": "Brazil",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/m13zwh1647079081.png",
       "position": "Forward"
@@ -1840,9 +1808,11 @@
     "bio": {
       "birth_date": "1992-11-10",
       "current_team": "Charlotte FC",
+      "height": "180 cm",
       "nationality": "Ivory Coast",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/ax55cj1771754901.png",
-      "position": "Left Wing"
+      "position": "Left Wing",
+      "weight": "146 lbs"
     },
     "former_teams": [
       {
@@ -1883,19 +1853,15 @@
     ],
     "id": "34145668"
   },
-  "Will Cleary": {
-    "bio": {},
-    "former_teams": [],
-    "honours": [],
-    "id": null
-  },
   "Yordy Reyna": {
     "bio": {
       "birth_date": "1993-09-17",
-      "current_team": "Torpedo Moscow",
+      "current_team": "Rodina Moscow",
+      "height": "1.69 m (5 ft 7 in)",
       "nationality": "Peru",
       "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/5ga80l1647029736.png",
-      "position": "Forward"
+      "position": "Forward",
+      "weight": "68 kg (150 lb)"
     },
     "former_teams": [
       {

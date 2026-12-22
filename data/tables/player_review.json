@@ -22,6 +22,15 @@
     "decision": null
   },
   {
+    "source": "thesportsdb",
+    "source_player_id": "34218411",
+    "name": "Hamady Diop",
+    "birth_date": "2001-12-26",
+    "seasons": [],
+    "first_seen": "2026-12-22",
+    "decision": null
+  },
+  {
     "source": "wikidata",
     "source_player_id": "Q110537408",
     "name": "Ben Bender",

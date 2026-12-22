@@ -26,7 +26,7 @@ def height_cm(text: str | None) -> int | None:
     text = text or ""
     if m := re.search(r"(\d{3})\s*cm", text):
         return int(m[1])
-    if m := re.search(r"(\d)[.,](\d\d?)\s*m\b", text):
+    if m := re.search(r"(\d)[.,](\d\d?)\s*(?:m\b|$)", text):
         return round(float(f"{m[1]}.{m[2]}") * 100)
     if m := re.search(r"(\d)\s*(?:ft|')\s*(\d+)?", text):
         return round((int(m[1]) * 12 + int(m[2] or 0)) * 2.54)
