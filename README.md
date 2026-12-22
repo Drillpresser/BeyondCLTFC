@@ -16,7 +16,7 @@ scheduled commit is a snapshot, so **git history is the time series** — no dat
 | --- | --- | --- |
 | [American Soccer Analysis (ASA)](https://app.americansocceranalysis.com) | MLS per-season stats (goals, shots, assists, minutes) during CLTFC tenure | Public API (`itscalledsoccer`) |
 | [Transfermarkt](https://www.transfermarkt.com) | **Primary** cross-league career stats (apps/goals/assists/minutes by competition & season) + bio | Self-hosted [`felipeall/transfermarkt-api`](https://github.com/felipeall/transfermarkt-api) over HTTP |
-| [Wikipedia](https://en.wikipedia.org) | Cross-league career season stats (before/after) | MediaWiki API + `pandas.read_html` |
+| [Wikipedia](https://en.wikipedia.org) | "List of Charlotte FC players" (name, position, country) + cross-league career season stats | raw wikitext (`?action=raw`) + `pandas.read_html` |
 | [Wikidata](https://www.wikidata.org) | Bio + club-membership timelines (with match/goal counts) for tenure cross-check | SPARQL (ToS-clean, any IP) |
 | [TheSportsDB](https://www.thesportsdb.com) | Bio, photos, former teams, honours | Free JSON API |
 | [API-FOOTBALL](https://www.api-football.com) | Sanctioned MLS/Liga MX/Europe per-season backstop | REST API (free key, 100 req/day) |
@@ -75,7 +75,7 @@ scripts/                 Python fetch + build pipeline
   config.py              CLTFC identity, tenure boundaries, phase logic, source config
   fetch_asa.py           ASA API        -> data/raw/asa_*.json
   fetch_transfermarkt.py Transfermarkt  -> data/raw/transfermarkt.json (self-hosted API)
-  fetch_wikipedia.py     Wikipedia      -> data/raw/wikipedia_careers.json
+  fetch_wikipedia.py     Wikipedia      -> data/raw/wikipedia_list.json, wikipedia_careers.json
   fetch_wikidata.py      Wikidata SPARQL-> data/raw/wikidata.json (bio + club timelines)
   fetch_thesportsdb.py   TheSportsDB    -> data/raw/thesportsdb.json (bio, former teams)
   fetch_apifootball.py   API-FOOTBALL   -> data/raw/apifootball.json (needs APIFOOTBALL_KEY; ids in data/tables/player_source_ids.json)

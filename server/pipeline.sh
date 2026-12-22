@@ -49,3 +49,4 @@ required build_players.py
 optional table_players_asa.py
 optional table_players_espn.py
 optional table_players_apifootball.py
+optional table_players_wikipedia.py
