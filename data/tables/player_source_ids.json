@@ -617,6 +617,13 @@
   },
   {
     "player_id": "p0031",
+    "source": "apifootball",
+    "source_player_id": "406707",
+    "match_method": "manual",
+    "verified": true
+  },
+  {
+    "player_id": "p0031",
     "source": "asa",
     "source_player_id": "vzqoOO2Zqa",
     "match_method": "asa",

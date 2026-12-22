@@ -17,6 +17,7 @@ Usage:
   python reconcile.py                          # run (the pipeline does this)
   python reconcile.py --confirm espn:123456    # confirm a single-list player
   python reconcile.py --reject  espn:123456    # never add this one
+  python reconcile.py --link espn:123456 p0031 # same person as an existing player
 """
 from __future__ import annotations
 
@@ -74,6 +75,28 @@ def set_decision(ref: str, decision: str) -> None:
             print(f"{ref}: {decision}")
             return
     sys.exit(f"{ref} is not in {REVIEW_PATH.name}")
+
+
+def link(ref: str, player_id: str) -> None:
+    """Link a review entry to an existing player by hand (e.g. the source has a
+    different birth date, so matching.py won't join them)."""
+    source, _, sid = ref.partition(":")
+    review = load_review()
+    rest = [r for r in review if (r["source"], r["source_player_id"]) != (source, sid)]
+    if len(rest) == len(review):
+        sys.exit(f"{ref} is not in {REVIEW_PATH.name}")
+    player = next((p for p in registry.load() if p["player_id"] == player_id), None)
+    if not player:
+        sys.exit(f"{player_id} is not in {registry.PATH.name}")
+    ids = source_ids.load()
+    current = source_ids.index(ids, source).get(player_id)
+    if current and current.get("verified"):
+        sys.exit(f"{player_id} already has a verified {source} id: {current['source_player_id']}")
+    source_ids.upsert(ids, player_id, source, sid, "manual")
+    source_ids.index(ids, source)[player_id]["verified"] = True
+    source_ids.save(ids)
+    save_review(rest)
+    print(f"{ref}: linked to {player_id} ({player['name']})")
 
 
 def reconcile() -> None:
@@ -178,6 +201,8 @@ def main() -> None:
     args = sys.argv[1:]
     if len(args) == 2 and args[0] in ("--confirm", "--reject"):
         set_decision(args[1], args[0][2:])
+    elif len(args) == 3 and args[0] == "--link":
+        link(args[1], args[2])
     elif args:
         sys.exit(__doc__)
     reconcile()

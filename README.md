@@ -149,6 +149,7 @@ Review single-list players with:
 ```bash
 python reconcile.py --confirm espn:219661   # add (status: confirmed)
 python reconcile.py --reject  espn:223042   # never add
+python reconcile.py --link apifootball:406707 p0031   # same person as an existing player
 ```
 
 ## Ad-hoc lookups via MCP (ESPN)

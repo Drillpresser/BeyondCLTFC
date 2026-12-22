@@ -1,18 +1,6 @@
 [
   {
     "source": "apifootball",
-    "source_player_id": "406707",
-    "name": "Hamady Diop",
-    "birth_date": "2001-12-26",
-    "seasons": [
-      2023,
-      2024
-    ],
-    "first_seen": "2026-12-21",
-    "decision": null
-  },
-  {
-    "source": "apifootball",
     "source_player_id": "351569",
     "name": "Kyle Holcomb",
     "birth_date": "2000-02-24",
