@@ -4,6 +4,7 @@ One row per player with a stored profile:
   apifootball_id, first_name, last_name, birth_date, nationality,
   height_cm, weight_kg, position, photo_url
 
+- position: GK / DF / MF / FW (positions.py).
 - height/weight: API-FOOTBALL sends text ("175 cm", "66 kg"); parsed to numbers.
 - nationality: full country name (shared COUNTRY_NAMES map).
 - Keyed by apifootball_id only; data/tables/player_source_ids.json links it to
@@ -17,6 +18,7 @@ import json
 import re
 
 import config
+from positions import position
 from table_players_asa import TABLES_DIR, full_country
 
 
@@ -42,7 +44,7 @@ def build() -> list[dict]:
                 "nationality": full_country(p.get("nationality")),
                 "height_cm": number(p.get("height"), round),
                 "weight_kg": number(p.get("weight"), lambda v: round(v, 1)),
-                "position": p.get("position"),
+                "position": position(p.get("position")),
                 "photo_url": p.get("photo"),
             }
         )

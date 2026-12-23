@@ -5,6 +5,7 @@ One row per player:
   thesportsdb_id, name, birth_date, nationality, position, height_cm, weight_kg,
   photo_url, espn_id, wikidata_id, apifootball_id, transfermarkt_id
 
+- position: GK / DF / MF / FW (positions.py).
 - height/weight: free text in mixed units ("6 ft 2 in", "1.74 m (5 ft 7 in)",
   "157 lbs"); a metric figure is used when there is one.
 - *_id: the player's id on that site, as recorded by TheSportsDB.
@@ -19,6 +20,7 @@ import json
 import re
 
 import config
+from positions import position
 from table_players_asa import TABLES_DIR, full_country
 
 
@@ -54,7 +56,7 @@ def build() -> list[dict]:
             "name": p.get("strPlayer"),
             "birth_date": p.get("dateBorn"),
             "nationality": full_country(p.get("strNationality")),
-            "position": p.get("strPosition"),
+            "position": position(p.get("strPosition")),
             "height_cm": height_cm(p.get("strHeight")),
             "weight_kg": weight_kg(p.get("strWeight")),
             "photo_url": p.get("strCutout") or p.get("strThumb"),

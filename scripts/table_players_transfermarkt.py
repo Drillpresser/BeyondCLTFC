@@ -5,6 +5,7 @@ One row per player on any Charlotte FC squad list:
   transfermarkt_id, name, birth_date, nationality, height_cm, position,
   photo_url
 
+- position: GK / DF / MF / FW (positions.py).
 - Each field comes from the newest squad list that has it.
 - nationality: a list (dual nationals have several), full country names.
 - Keyed by transfermarkt_id only; data/tables/player_source_ids.json links it to
@@ -17,6 +18,7 @@ from __future__ import annotations
 import json
 
 import config
+from positions import position
 from table_players_asa import TABLES_DIR, full_country
 
 # Transfermarkt spellings -> the names our other tables use.
@@ -39,7 +41,7 @@ def build() -> list[dict]:
             "birth_date": p.get("dateOfBirth"),
             "nationality": [COUNTRIES.get(c) or full_country(c) for c in p.get("nationality") or []],
             "height_cm": p.get("height"),
-            "position": p.get("position"),
+            "position": position(p.get("position")),
             "photo_url": p.get("imageUrl"),
         }
         for pid, p in merged.items()

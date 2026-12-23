@@ -7,7 +7,7 @@
     "nationality": "Canada",
     "height_cm": 178,
     "weight_kg": 70.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/1747.png"
   },
   {
@@ -18,7 +18,7 @@
     "nationality": "Finland",
     "height_cm": 177,
     "weight_kg": 69.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/1932.png"
   },
   {
@@ -29,7 +29,7 @@
     "nationality": "Côte d'Ivoire",
     "height_cm": 183,
     "weight_kg": 73.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/2198.png"
   },
   {
@@ -40,7 +40,7 @@
     "nationality": "Poland",
     "height_cm": 184,
     "weight_kg": 77.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/2385.png"
   },
   {
@@ -51,7 +51,7 @@
     "nationality": "Peru",
     "height_cm": 169,
     "weight_kg": 68.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/2432.png"
   },
   {
@@ -62,7 +62,7 @@
     "nationality": "Côte d'Ivoire",
     "height_cm": 180,
     "weight_kg": 66.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/3247.png"
   },
   {
@@ -73,7 +73,7 @@
     "nationality": "Ghana",
     "height_cm": 171,
     "weight_kg": 67.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/3414.png"
   },
   {
@@ -84,7 +84,7 @@
     "nationality": "Argentina",
     "height_cm": 180,
     "weight_kg": 88.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/5635.png"
   },
   {
@@ -95,7 +95,7 @@
     "nationality": "Austria",
     "height_cm": 185,
     "weight_kg": 74.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/7343.png"
   },
   {
@@ -106,7 +106,7 @@
     "nationality": "Belgium",
     "height_cm": 173,
     "weight_kg": 71.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/8482.png"
   },
   {
@@ -117,7 +117,7 @@
     "nationality": "Croatia",
     "height_cm": 188,
     "weight_kg": null,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://media.api-sports.io/football/players/14356.png"
   },
   {
@@ -128,7 +128,7 @@
     "nationality": "Ecuador",
     "height_cm": 176,
     "weight_kg": 67.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/16360.png"
   },
   {
@@ -139,7 +139,7 @@
     "nationality": "Ecuador",
     "height_cm": 176,
     "weight_kg": 76.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/16470.png"
   },
   {
@@ -150,7 +150,7 @@
     "nationality": "England",
     "height_cm": 183,
     "weight_kg": 71.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/17365.png"
   },
   {
@@ -161,7 +161,7 @@
     "nationality": "Austria",
     "height_cm": 187,
     "weight_kg": 89.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/18773.png"
   },
   {
@@ -172,7 +172,7 @@
     "nationality": "England",
     "height_cm": 175,
     "weight_kg": 80.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/18926.png"
   },
   {
@@ -183,7 +183,7 @@
     "nationality": "United States",
     "height_cm": 185,
     "weight_kg": 80.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/19023.png"
   },
   {
@@ -194,7 +194,7 @@
     "nationality": "United States",
     "height_cm": 178,
     "weight_kg": 63.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/19026.png"
   },
   {
@@ -205,7 +205,7 @@
     "nationality": "England",
     "height_cm": 175,
     "weight_kg": 66.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/19280.png"
   },
   {
@@ -216,7 +216,7 @@
     "nationality": "England",
     "height_cm": 180,
     "weight_kg": 84.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/19551.png"
   },
   {
@@ -227,7 +227,7 @@
     "nationality": "England",
     "height_cm": 187,
     "weight_kg": 82.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/19856.png"
   },
   {
@@ -238,7 +238,7 @@
     "nationality": "France",
     "height_cm": 173,
     "weight_kg": 67.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/22173.png"
   },
   {
@@ -249,7 +249,7 @@
     "nationality": "United States",
     "height_cm": 181,
     "weight_kg": 74.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/26434.png"
   },
   {
@@ -260,7 +260,7 @@
     "nationality": "Argentina",
     "height_cm": 169,
     "weight_kg": 70.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/39797.png"
   },
   {
@@ -271,7 +271,7 @@
     "nationality": "Poland",
     "height_cm": 176,
     "weight_kg": 70.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/40559.png"
   },
   {
@@ -282,7 +282,7 @@
     "nationality": "Poland",
     "height_cm": 186,
     "weight_kg": null,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/40637.png"
   },
   {
@@ -293,7 +293,7 @@
     "nationality": "Portugal",
     "height_cm": 179,
     "weight_kg": 73.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/41587.png"
   },
   {
@@ -304,7 +304,7 @@
     "nationality": "Spain",
     "height_cm": 167,
     "weight_kg": 62.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/47058.png"
   },
   {
@@ -315,7 +315,7 @@
     "nationality": "France",
     "height_cm": 195,
     "weight_kg": 75.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/48580.png"
   },
   {
@@ -326,7 +326,7 @@
     "nationality": "United States",
     "height_cm": 193,
     "weight_kg": 80.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/50743.png"
   },
   {
@@ -337,7 +337,7 @@
     "nationality": "Costa Rica",
     "height_cm": 170,
     "weight_kg": 60.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/50758.png"
   },
   {
@@ -348,7 +348,7 @@
     "nationality": "Iraq",
     "height_cm": 185,
     "weight_kg": 75.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/50840.png"
   },
   {
@@ -359,7 +359,7 @@
     "nationality": "United States",
     "height_cm": 176,
     "weight_kg": 70.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/50905.png"
   },
   {
@@ -370,7 +370,7 @@
     "nationality": "Mexico",
     "height_cm": 190,
     "weight_kg": 80.0,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://media.api-sports.io/football/players/51023.png"
   },
   {
@@ -381,7 +381,7 @@
     "nationality": "United States",
     "height_cm": 188,
     "weight_kg": 84.0,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://media.api-sports.io/football/players/51048.png"
   },
   {
@@ -392,7 +392,7 @@
     "nationality": "New Zealand",
     "height_cm": 178,
     "weight_kg": 79.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/51236.png"
   },
   {
@@ -403,7 +403,7 @@
     "nationality": "United States",
     "height_cm": 175,
     "weight_kg": 77.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/51238.png"
   },
   {
@@ -414,7 +414,7 @@
     "nationality": "United States",
     "height_cm": 178,
     "weight_kg": 77.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/51252.png"
   },
   {
@@ -425,7 +425,7 @@
     "nationality": "Brazil",
     "height_cm": 176,
     "weight_kg": 69.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/51324.png"
   },
   {
@@ -436,7 +436,7 @@
     "nationality": "Uruguay",
     "height_cm": 189,
     "weight_kg": 85.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/51566.png"
   },
   {
@@ -447,7 +447,7 @@
     "nationality": "Venezuela",
     "height_cm": 185,
     "weight_kg": 75.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/56290.png"
   },
   {
@@ -458,7 +458,7 @@
     "nationality": "United States",
     "height_cm": 180,
     "weight_kg": 74.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/71093.png"
   },
   {
@@ -469,7 +469,7 @@
     "nationality": "Mexico",
     "height_cm": 185,
     "weight_kg": 84.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/92590.png"
   },
   {
@@ -480,7 +480,7 @@
     "nationality": "Spain",
     "height_cm": 171,
     "weight_kg": 70.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/122756.png"
   },
   {
@@ -491,7 +491,7 @@
     "nationality": "United States",
     "height_cm": 178,
     "weight_kg": 75.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/127793.png"
   },
   {
@@ -502,7 +502,7 @@
     "nationality": "Israel",
     "height_cm": 172,
     "weight_kg": 68.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/136138.png"
   },
   {
@@ -513,7 +513,7 @@
     "nationality": "France",
     "height_cm": 185,
     "weight_kg": 75.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/175037.png"
   },
   {
@@ -524,7 +524,7 @@
     "nationality": "United States",
     "height_cm": 193,
     "weight_kg": 84.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/194846.png"
   },
   {
@@ -535,7 +535,7 @@
     "nationality": "Cape Verde",
     "height_cm": 191,
     "weight_kg": 74.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/197736.png"
   },
   {
@@ -546,7 +546,7 @@
     "nationality": "Canada",
     "height_cm": 171,
     "weight_kg": 70.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/201707.png"
   },
   {
@@ -557,7 +557,7 @@
     "nationality": "United States",
     "height_cm": null,
     "weight_kg": null,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/207033.png"
   },
   {
@@ -568,7 +568,7 @@
     "nationality": "Brazil",
     "height_cm": 178,
     "weight_kg": 84.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/279795.png"
   },
   {
@@ -579,7 +579,7 @@
     "nationality": "England",
     "height_cm": 185,
     "weight_kg": null,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/290894.png"
   },
   {
@@ -590,7 +590,7 @@
     "nationality": "Australia",
     "height_cm": null,
     "weight_kg": null,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/304119.png"
   },
   {
@@ -601,7 +601,7 @@
     "nationality": "Serbia",
     "height_cm": 181,
     "weight_kg": null,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/314420.png"
   },
   {
@@ -612,7 +612,7 @@
     "nationality": "Colombia",
     "height_cm": 180,
     "weight_kg": 70.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/323800.png"
   },
   {
@@ -623,7 +623,7 @@
     "nationality": "Israel",
     "height_cm": 183,
     "weight_kg": null,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/348231.png"
   },
   {
@@ -634,7 +634,7 @@
     "nationality": "United States",
     "height_cm": 185,
     "weight_kg": 75.0,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://media.api-sports.io/football/players/351567.png"
   },
   {
@@ -645,7 +645,7 @@
     "nationality": "United States",
     "height_cm": null,
     "weight_kg": null,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/351568.png"
   },
   {
@@ -656,7 +656,7 @@
     "nationality": "United States",
     "height_cm": 178,
     "weight_kg": 68.0,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/363200.png"
   },
   {
@@ -667,7 +667,7 @@
     "nationality": "United States",
     "height_cm": 172,
     "weight_kg": null,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/401644.png"
   },
   {
@@ -678,7 +678,7 @@
     "nationality": "Canada",
     "height_cm": 183,
     "weight_kg": 79.0,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/402684.png"
   },
   {
@@ -689,7 +689,7 @@
     "nationality": "United States",
     "height_cm": 185,
     "weight_kg": 79.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/407651.png"
   },
   {
@@ -700,7 +700,7 @@
     "nationality": "Ghana",
     "height_cm": 193,
     "weight_kg": null,
-    "position": "Attacker",
+    "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/407652.png"
   },
   {
@@ -711,7 +711,7 @@
     "nationality": "United States",
     "height_cm": 185,
     "weight_kg": 77.0,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/413212.png"
   },
   {
@@ -722,7 +722,7 @@
     "nationality": "Mali",
     "height_cm": 182,
     "weight_kg": null,
-    "position": "Midfielder",
+    "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/418193.png"
   },
   {
@@ -733,7 +733,7 @@
     "nationality": "Ghana",
     "height_cm": null,
     "weight_kg": null,
-    "position": "Defender",
+    "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/461237.png"
   }
 ]

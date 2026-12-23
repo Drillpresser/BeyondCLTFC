@@ -3,6 +3,7 @@
 One row per ASA player:
   asa_id, name, birth_date, nationality, broad_position, height_cm, weight_kg
 
+- broad_position: GK / DF / MF / FW (positions.py).
 - nationality: full country name (ASA abbreviates a few, e.g. "USA").
 - height/weight: converted from ASA's ft+in / lb to cm (whole) / kg (1 dp).
 
@@ -14,6 +15,7 @@ import json
 import re
 
 import config
+from positions import position
 
 # ASA short forms -> full country names. Anything else that looks like a code
 # (all caps, <= 3 letters) fails loudly so a new abbreviation never slips through.
@@ -57,7 +59,7 @@ def build() -> list[dict]:
             "name": r.get("player_name"),
             "birth_date": r.get("birth_date"),
             "nationality": full_country(r.get("nationality")),
-            "broad_position": r.get("primary_broad_position"),
+            "broad_position": position(r.get("primary_broad_position")),
             "height_cm": height_cm(r.get("height_ft"), r.get("height_in")),
             "weight_kg": weight_kg(r.get("weight_lb")),
         }

@@ -4,6 +4,7 @@ data/raw/fbref_rosters.json (saved pages; see import_fbref_rosters.py).
 One row per player on any Charlotte FC roster page:
   fbref_id, name, position, birth_year, nationality
 
+- position: GK / DF / MF / FW (positions.py).
 - Each field comes from the newest season that has it.
 - FBref gives a birth year only, and none for some players (null).
 - Keyed by fbref_id only; data/tables/player_source_ids.json links it to our
@@ -16,6 +17,7 @@ from __future__ import annotations
 import json
 
 import config
+from positions import position
 from table_players_asa import TABLES_DIR, full_country
 
 # FBref spellings -> the names our other tables use.
@@ -32,7 +34,7 @@ def build() -> list[dict]:
         {
             "fbref_id": pid,
             "name": p.get("name"),
-            "position": p.get("position"),
+            "position": position(p.get("position")),
             "birth_year": p.get("birth_year"),
             "nationality": COUNTRIES.get(p.get("nationality")) or full_country(p.get("nationality")),
         }

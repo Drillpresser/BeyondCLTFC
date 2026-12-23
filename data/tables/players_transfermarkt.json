@@ -7,7 +7,7 @@
       "Austria"
     ],
     "height_cm": 187,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/6636-1646522420.jpg"
   },
   {
@@ -19,7 +19,7 @@
       "Scotland"
     ],
     "height_cm": 178,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/55291-1709368059.jpg"
   },
   {
@@ -30,7 +30,7 @@
       "Ghana"
     ],
     "height_cm": 168,
-    "position": "Right-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/65830-1678036980.jpg"
   },
   {
@@ -41,7 +41,7 @@
       "England"
     ],
     "height_cm": 174,
-    "position": "Defensive Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/91317-1771612263.jpg"
   },
   {
@@ -52,7 +52,7 @@
       "England"
     ],
     "height_cm": 180,
-    "position": "Right-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/121276-1771611407.jpg"
   },
   {
@@ -63,7 +63,7 @@
       "Argentina"
     ],
     "height_cm": 170,
-    "position": "Attacking Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/126239-1646522984.jpg"
   },
   {
@@ -75,7 +75,7 @@
       "France"
     ],
     "height_cm": 183,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/127187-1793369019.jpg"
   },
   {
@@ -86,7 +86,7 @@
       "Costa Rica"
     ],
     "height_cm": 175,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/131255-1715904788.png"
   },
   {
@@ -97,7 +97,7 @@
       "Finland"
     ],
     "height_cm": 177,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/131827-1709368207.jpg"
   },
   {
@@ -108,7 +108,7 @@
       "Croatia"
     ],
     "height_cm": 188,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/133831-1740509673.jpg"
   },
   {
@@ -119,7 +119,7 @@
       "Brazil"
     ],
     "height_cm": 181,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/144789-1740864285.jpg"
   },
   {
@@ -130,7 +130,7 @@
       "United States"
     ],
     "height_cm": 186,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/145466-1771611843.jpg"
   },
   {
@@ -142,7 +142,7 @@
       "England"
     ],
     "height_cm": 180,
-    "position": "Left Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/145988-1771612319.jpg"
   },
   {
@@ -154,7 +154,7 @@
       "Scotland"
     ],
     "height_cm": 175,
-    "position": "Attacking Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/156886-1741272845.jpg"
   },
   {
@@ -165,7 +165,7 @@
       "Belgium"
     ],
     "height_cm": 173,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/159098-1709368362.jpg"
   },
   {
@@ -177,7 +177,7 @@
       "Samoa"
     ],
     "height_cm": 182,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/172333-1740594362.jpg"
   },
   {
@@ -189,7 +189,7 @@
       "United States"
     ],
     "height_cm": 185,
-    "position": "Left Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/175387-1678298731.jpg"
   },
   {
@@ -200,7 +200,7 @@
       "United States"
     ],
     "height_cm": 188,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/176157-1740509425.jpg"
   },
   {
@@ -212,7 +212,7 @@
       "Italy"
     ],
     "height_cm": 183,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/198516-1771612013.jpg"
   },
   {
@@ -223,7 +223,7 @@
       "Peru"
     ],
     "height_cm": 175,
-    "position": "Attacking Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/200779-1753107243.png"
   },
   {
@@ -234,7 +234,7 @@
       "Spain"
     ],
     "height_cm": 172,
-    "position": "Attacking Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/263804-1771611253.jpg"
   },
   {
@@ -245,7 +245,7 @@
       "United States"
     ],
     "height_cm": 173,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/271183-1771611367.jpg"
   },
   {
@@ -257,7 +257,7 @@
       "Guadeloupe"
     ],
     "height_cm": 173,
-    "position": "Left Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/272642-1789802189.jpg"
   },
   {
@@ -268,7 +268,7 @@
       "Poland"
     ],
     "height_cm": 176,
-    "position": "Left Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/289167-1760515689.JPG"
   },
   {
@@ -280,7 +280,7 @@
       "Jamaica"
     ],
     "height_cm": 187,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/307763-1674138654.jpg"
   },
   {
@@ -292,7 +292,7 @@
       "Spain"
     ],
     "height_cm": 177,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/315762-1771611557.jpg"
   },
   {
@@ -303,7 +303,7 @@
       "Poland"
     ],
     "height_cm": 186,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/320747-1765563468.png"
   },
   {
@@ -315,7 +315,7 @@
       "Spain"
     ],
     "height_cm": 185,
-    "position": "Centre-Forward",
+    "position": "FW",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/325603-1771707541.jpg"
   },
   {
@@ -326,7 +326,7 @@
       "Poland"
     ],
     "height_cm": 184,
-    "position": "Centre-Forward",
+    "position": "FW",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/330126-1796058090.jpg"
   },
   {
@@ -337,7 +337,7 @@
       "United States"
     ],
     "height_cm": 181,
-    "position": "Right Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/332708-1710180935.jpg"
   },
   {
@@ -348,7 +348,7 @@
       "United States"
     ],
     "height_cm": 175,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/349706-1740594526.jpg"
   },
   {
@@ -360,7 +360,7 @@
       "United States"
     ],
     "height_cm": 193,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/351477-1771754981.jpg"
   },
   {
@@ -371,7 +371,7 @@
       "United States"
     ],
     "height_cm": 193,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/353479-1774702251.jpg"
   },
   {
@@ -383,7 +383,7 @@
       "Mali"
     ],
     "height_cm": 195,
-    "position": "Defensive Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/354335-1771611597.jpg"
   },
   {
@@ -394,7 +394,7 @@
       "Portugal"
     ],
     "height_cm": 179,
-    "position": "Attacking Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/367468-1771236644.jpg"
   },
   {
@@ -405,7 +405,7 @@
       "United States"
     ],
     "height_cm": 173,
-    "position": "Right-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/370970-1709368336.jpg"
   },
   {
@@ -416,7 +416,7 @@
       "Austria"
     ],
     "height_cm": 185,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/378260-1771611887.jpg"
   },
   {
@@ -428,7 +428,7 @@
       "Mexico"
     ],
     "height_cm": 195,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/384129-1771862104.jpg"
   },
   {
@@ -439,7 +439,7 @@
       "Spain"
     ],
     "height_cm": 176,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/394694-1646522962.jpg"
   },
   {
@@ -450,7 +450,7 @@
       "Ecuador"
     ],
     "height_cm": 175,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/400960-1719230549.jpg"
   },
   {
@@ -462,7 +462,7 @@
       "Ghana"
     ],
     "height_cm": 190,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/411554-1740675789.jpg"
   },
   {
@@ -474,7 +474,7 @@
       "Belgium"
     ],
     "height_cm": 185,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/463667-1754077287.png"
   },
   {
@@ -485,7 +485,7 @@
       "Uruguay"
     ],
     "height_cm": 189,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/486210-1770562186.jpg"
   },
   {
@@ -496,7 +496,7 @@
       "United States"
     ],
     "height_cm": 185,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/497142-1771714037.jpg"
   },
   {
@@ -507,7 +507,7 @@
       "Argentina"
     ],
     "height_cm": 180,
-    "position": "Centre-Forward",
+    "position": "FW",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/504254-1742571191.png"
   },
   {
@@ -518,7 +518,7 @@
       "Israel"
     ],
     "height_cm": 172,
-    "position": "Right Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/519514-1771611156.jpg"
   },
   {
@@ -530,7 +530,7 @@
       "Portugal"
     ],
     "height_cm": 191,
-    "position": "Left Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/549016-1790404839.png"
   },
   {
@@ -541,7 +541,7 @@
       "Ecuador"
     ],
     "height_cm": 173,
-    "position": "Defensive Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/598145-1739214899.png"
   },
   {
@@ -552,7 +552,7 @@
       "Serbia"
     ],
     "height_cm": 181,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/619303-1771757363.jpg"
   },
   {
@@ -564,7 +564,7 @@
       "Canada"
     ],
     "height_cm": 200,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/627198-1740509804.jpg"
   },
   {
@@ -576,7 +576,7 @@
       "Jamaica"
     ],
     "height_cm": 178,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/627199-1678037074.jpg"
   },
   {
@@ -588,7 +588,7 @@
       "Italy"
     ],
     "height_cm": 175,
-    "position": "Left Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/636331-1754148552.png"
   },
   {
@@ -600,7 +600,7 @@
       "Ireland"
     ],
     "height_cm": 193,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/638732-1774702367.jpg"
   },
   {
@@ -612,7 +612,7 @@
       "Jamaica"
     ],
     "height_cm": 170,
-    "position": "Right-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/640852-1771716625.jpg"
   },
   {
@@ -623,7 +623,7 @@
       "United States"
     ],
     "height_cm": 183,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/654135-1740509634.jpg"
   },
   {
@@ -634,7 +634,7 @@
       "United States"
     ],
     "height_cm": 180,
-    "position": "Right-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/661662-1740510008.jpg"
   },
   {
@@ -645,7 +645,7 @@
       "United States"
     ],
     "height_cm": 175,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/693378-1678037540.jpg"
   },
   {
@@ -656,7 +656,7 @@
       "United States"
     ],
     "height_cm": 191,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/723561-1771697138.jpg"
   },
   {
@@ -667,7 +667,7 @@
       "United States"
     ],
     "height_cm": 185,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/790704-1684583612.jpg"
   },
   {
@@ -679,7 +679,7 @@
       "United Arab Emirates"
     ],
     "height_cm": 182,
-    "position": "Centre-Forward",
+    "position": "FW",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/815677-1678037955.jpg"
   },
   {
@@ -691,7 +691,7 @@
       "Congo"
     ],
     "height_cm": 194,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/847772-1740509726.jpg"
   },
   {
@@ -702,7 +702,7 @@
       "Australia"
     ],
     "height_cm": 179,
-    "position": "Centre-Forward",
+    "position": "FW",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/865590-1757580620.jpg"
   },
   {
@@ -713,7 +713,7 @@
       "Brazil"
     ],
     "height_cm": 186,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/876440-1765224782.jpg"
   },
   {
@@ -725,7 +725,7 @@
       "Cameroon"
     ],
     "height_cm": 178,
-    "position": "Centre-Forward",
+    "position": "FW",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/895650-1740819649.jpg"
   },
   {
@@ -736,7 +736,7 @@
       "Colombia"
     ],
     "height_cm": 180,
-    "position": "Right Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/907649-1771612214.jpg"
   },
   {
@@ -748,7 +748,7 @@
       "Benin"
     ],
     "height_cm": 183,
-    "position": "Centre-Forward",
+    "position": "FW",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/950443-1771612171.jpg"
   },
   {
@@ -759,7 +759,7 @@
       "United States"
     ],
     "height_cm": 183,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/972143-1771713637.jpg"
   },
   {
@@ -771,7 +771,7 @@
       "United States"
     ],
     "height_cm": 182,
-    "position": "Attacking Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/986794-1740682253.jpg"
   },
   {
@@ -782,7 +782,7 @@
       "United States"
     ],
     "height_cm": 178,
-    "position": "Right-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/987825-1713029319.jpg"
   },
   {
@@ -794,7 +794,7 @@
       "Burundi"
     ],
     "height_cm": 172,
-    "position": "Left Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1000273-1771611212.jpg"
   },
   {
@@ -806,7 +806,7 @@
       "Mexico"
     ],
     "height_cm": 174,
-    "position": "Right Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1000274-1784310762.jpg"
   },
   {
@@ -818,7 +818,7 @@
       "Ireland"
     ],
     "height_cm": 180,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1002272-1651511541.jpg"
   },
   {
@@ -829,7 +829,7 @@
       "Senegal"
     ],
     "height_cm": 183,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1089203-1741027052.jpg"
   },
   {
@@ -841,7 +841,7 @@
       "United States"
     ],
     "height_cm": 183,
-    "position": "Right Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1089531-1740509580.jpg"
   },
   {
@@ -853,7 +853,7 @@
       "Ghana"
     ],
     "height_cm": 193,
-    "position": "Centre-Forward",
+    "position": "FW",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1089574-1740509246.jpg"
   },
   {
@@ -864,7 +864,7 @@
       "Benin"
     ],
     "height_cm": 176,
-    "position": "Right Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1111922-1778845677.jpg"
   },
   {
@@ -875,7 +875,7 @@
       "United States"
     ],
     "height_cm": 185,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1112735-1771611789.jpg"
   },
   {
@@ -886,7 +886,7 @@
       "United States"
     ],
     "height_cm": 193,
-    "position": "Goalkeeper",
+    "position": "GK",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1115454-1774702320.jpg"
   },
   {
@@ -897,7 +897,7 @@
       "United States"
     ],
     "height_cm": 185,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1122714-1771611733.jpg"
   },
   {
@@ -908,7 +908,7 @@
       "Mali"
     ],
     "height_cm": 185,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1132631-1771611505.jpg"
   },
   {
@@ -919,7 +919,7 @@
       "United States"
     ],
     "height_cm": null,
-    "position": "Central Midfield",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1140229-1774702598.jpg"
   },
   {
@@ -930,7 +930,7 @@
       "England"
     ],
     "height_cm": 185,
-    "position": "Right Winger",
+    "position": "MF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1214953-1771611932.jpg"
   },
   {
@@ -941,7 +941,7 @@
       "Ghana"
     ],
     "height_cm": 192,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1246704-1774702458.jpg"
   },
   {
@@ -953,7 +953,7 @@
       "United States"
     ],
     "height_cm": 188,
-    "position": "Centre-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1305202-1774702495.jpg"
   },
   {
@@ -964,7 +964,7 @@
       "United States"
     ],
     "height_cm": 188,
-    "position": "Left-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1379255-1771611975.jpg"
   },
   {
@@ -975,7 +975,7 @@
       "United States"
     ],
     "height_cm": 188,
-    "position": "Right-Back",
+    "position": "DF",
     "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1516900-1778845652.jpg"
   },
   {
@@ -986,7 +986,7 @@
       "United States"
     ],
     "height_cm": 167,
-    "position": "Right Winger",
+    "position": "MF",
     "photo_url": null
   }
 ]

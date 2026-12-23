@@ -4,6 +4,7 @@ One row per matched player (ESPN profile fields, normalised):
   espn_id, first_name, last_name, birth_date, height_cm, weight_kg,
   nationality, headshot_url, position
 
+- position: GK / DF / MF / FW (positions.py).
 - birth_date: date part only (ESPN sends a UTC timestamp).
 - height/weight: ESPN's inches / lb converted to cm (whole) / kg (1 dp).
 - nationality: full country name (shared COUNTRY_NAMES map with ASA).
@@ -16,6 +17,7 @@ from __future__ import annotations
 import json
 
 import config
+from positions import position
 from table_players_asa import TABLES_DIR, full_country
 
 
@@ -45,7 +47,7 @@ def build() -> list[dict]:
                 "weight_kg": weight_kg(p.get("weight")),
                 "nationality": full_country(p.get("citizenship")),
                 "headshot_url": p.get("headshot"),
-                "position": pos.get("name"),
+                "position": position(pos.get("name")),
             }
         )
     return sorted(rows, key=lambda r: int(r["espn_id"]))

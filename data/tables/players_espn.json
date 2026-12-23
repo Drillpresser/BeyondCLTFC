@@ -8,7 +8,7 @@
     "weight_kg": 88.9,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/5289.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "6746",
@@ -19,7 +19,7 @@
     "weight_kg": 83.0,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/6746.png",
-    "position": "Goalkeeper"
+    "position": "GK"
   },
   {
     "espn_id": "7567",
@@ -30,7 +30,7 @@
     "weight_kg": 78.9,
     "nationality": "England",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/7567.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "8507",
@@ -41,7 +41,7 @@
     "weight_kg": 66.2,
     "nationality": "England",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "37323",
@@ -52,7 +52,7 @@
     "weight_kg": 88.0,
     "nationality": "Austria",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/37323.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "84036",
@@ -63,7 +63,7 @@
     "weight_kg": 68.9,
     "nationality": "Canada",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "95831",
@@ -74,7 +74,7 @@
     "weight_kg": 68.9,
     "nationality": "Argentina",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/95831.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "113752",
@@ -85,7 +85,7 @@
     "weight_kg": 67.1,
     "nationality": "Ghana",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/113752.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "146290",
@@ -96,7 +96,7 @@
     "weight_kg": 78.9,
     "nationality": "United States",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "146324",
@@ -107,7 +107,7 @@
     "weight_kg": 66.2,
     "nationality": "Ivory Coast",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "156215",
@@ -118,7 +118,7 @@
     "weight_kg": 73.9,
     "nationality": "Iraq",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/156215.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "156506",
@@ -129,7 +129,7 @@
     "weight_kg": 83.0,
     "nationality": "England",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/156506.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "159461",
@@ -140,7 +140,7 @@
     "weight_kg": 78.0,
     "nationality": "New Zealand",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/159461.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "163238",
@@ -151,7 +151,7 @@
     "weight_kg": 59.0,
     "nationality": "Costa Rica",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/163238.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "172833",
@@ -162,7 +162,7 @@
     "weight_kg": 71.2,
     "nationality": "England",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "172923",
@@ -173,7 +173,7 @@
     "weight_kg": 68.0,
     "nationality": "Finland",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "176562",
@@ -184,7 +184,7 @@
     "weight_kg": 73.9,
     "nationality": "Mali",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "184759",
@@ -195,7 +195,7 @@
     "weight_kg": 68.9,
     "nationality": "Spain",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/184759.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "184976",
@@ -206,7 +206,7 @@
     "weight_kg": 68.0,
     "nationality": "Peru",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/184976.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "193281",
@@ -217,7 +217,7 @@
     "weight_kg": 67.1,
     "nationality": "France",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "195532",
@@ -228,7 +228,7 @@
     "weight_kg": 71.2,
     "nationality": "Belgium",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "203304",
@@ -239,7 +239,7 @@
     "weight_kg": 72.1,
     "nationality": "Brazil",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/203304.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "220851",
@@ -250,7 +250,7 @@
     "weight_kg": 77.1,
     "nationality": "Poland",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/220851.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "221408",
@@ -261,7 +261,7 @@
     "weight_kg": null,
     "nationality": "Croatia",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/221408.png",
-    "position": "Goalkeeper"
+    "position": "GK"
   },
   {
     "espn_id": "222174",
@@ -272,7 +272,7 @@
     "weight_kg": 73.0,
     "nationality": "Ivory Coast",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "225606",
@@ -283,7 +283,7 @@
     "weight_kg": 72.1,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/225606.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "225609",
@@ -294,7 +294,7 @@
     "weight_kg": 63.0,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/225609.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "230239",
@@ -305,7 +305,7 @@
     "weight_kg": 68.0,
     "nationality": "Brazil",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/230239.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "231057",
@@ -316,7 +316,7 @@
     "weight_kg": 77.1,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/231057.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "235672",
@@ -327,7 +327,7 @@
     "weight_kg": 68.9,
     "nationality": "Poland",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/235672.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "240101",
@@ -338,7 +338,7 @@
     "weight_kg": 82.1,
     "nationality": "England",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/240101.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "240232",
@@ -349,7 +349,7 @@
     "weight_kg": 78.9,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/240232.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "241486",
@@ -360,7 +360,7 @@
     "weight_kg": 73.9,
     "nationality": "Venezuela",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/241486.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "241544",
@@ -371,7 +371,7 @@
     "weight_kg": 73.0,
     "nationality": "Argentina",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/241544.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "246371",
@@ -382,7 +382,7 @@
     "weight_kg": 68.9,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/246371.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "252825",
@@ -393,7 +393,7 @@
     "weight_kg": 77.1,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/252825.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "254142",
@@ -404,7 +404,7 @@
     "weight_kg": 83.9,
     "nationality": "Uruguay",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/254142.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "255097",
@@ -415,7 +415,7 @@
     "weight_kg": 73.9,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/255097.png",
-    "position": "Goalkeeper"
+    "position": "GK"
   },
   {
     "espn_id": "262111",
@@ -426,7 +426,7 @@
     "weight_kg": 76.2,
     "nationality": "Ecuador",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/262111.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "268604",
@@ -437,7 +437,7 @@
     "weight_kg": 62.1,
     "nationality": "Spain",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "270829",
@@ -448,7 +448,7 @@
     "weight_kg": 71.2,
     "nationality": "Ecuador",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/270829.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "271242",
@@ -459,7 +459,7 @@
     "weight_kg": 73.0,
     "nationality": "Austria",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "275984",
@@ -470,7 +470,7 @@
     "weight_kg": 73.0,
     "nationality": "Portugal",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/275984.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "282755",
@@ -481,7 +481,7 @@
     "weight_kg": 73.9,
     "nationality": "France",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "286424",
@@ -492,7 +492,7 @@
     "weight_kg": 78.9,
     "nationality": "Mexico",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/286424.png",
-    "position": "Goalkeeper"
+    "position": "GK"
   },
   {
     "espn_id": "286759",
@@ -503,7 +503,7 @@
     "weight_kg": 72.1,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/286759.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "287360",
@@ -514,7 +514,7 @@
     "weight_kg": 78.0,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/287360.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "288060",
@@ -525,7 +525,7 @@
     "weight_kg": null,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/288060.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "288478",
@@ -536,7 +536,7 @@
     "weight_kg": null,
     "nationality": "Poland",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/288478.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "291746",
@@ -547,7 +547,7 @@
     "weight_kg": 73.9,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/291746.png",
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "294187",
@@ -558,7 +558,7 @@
     "weight_kg": 73.0,
     "nationality": "United States",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "294222",
@@ -569,7 +569,7 @@
     "weight_kg": 83.0,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/294222.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "302060",
@@ -580,7 +580,7 @@
     "weight_kg": 68.9,
     "nationality": "Canada",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/302060.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "307924",
@@ -591,7 +591,7 @@
     "weight_kg": 83.0,
     "nationality": "Brazil",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/307924.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "312130",
@@ -602,7 +602,7 @@
     "weight_kg": 73.9,
     "nationality": "France",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/312130.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "312976",
@@ -613,7 +613,7 @@
     "weight_kg": 68.0,
     "nationality": "Israel",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "314343",
@@ -624,7 +624,7 @@
     "weight_kg": null,
     "nationality": "Australia",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "316138",
@@ -635,7 +635,7 @@
     "weight_kg": 82.1,
     "nationality": "Senegal",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/316138.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "318153",
@@ -646,7 +646,7 @@
     "weight_kg": 73.0,
     "nationality": "Brazil",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "319014",
@@ -657,7 +657,7 @@
     "weight_kg": 78.0,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/319014.png",
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "322064",
@@ -668,7 +668,7 @@
     "weight_kg": 78.0,
     "nationality": "Serbia",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "331314",
@@ -679,7 +679,7 @@
     "weight_kg": 73.0,
     "nationality": "Portugal",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "336523",
@@ -690,7 +690,7 @@
     "weight_kg": 77.1,
     "nationality": "United States",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "340596",
@@ -701,7 +701,7 @@
     "weight_kg": 68.9,
     "nationality": "Colombia",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/340596.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "340698",
@@ -712,7 +712,7 @@
     "weight_kg": null,
     "nationality": "Israel",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "348643",
@@ -723,7 +723,7 @@
     "weight_kg": null,
     "nationality": null,
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "351302",
@@ -734,7 +734,7 @@
     "weight_kg": 83.0,
     "nationality": "Mexico",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "355456",
@@ -745,7 +745,7 @@
     "weight_kg": null,
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/355456.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "356108",
@@ -756,7 +756,7 @@
     "weight_kg": 83.0,
     "nationality": "Canada",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/356108.png",
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "360934",
@@ -767,7 +767,7 @@
     "weight_kg": 82.1,
     "nationality": "United States",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "372070",
@@ -778,7 +778,7 @@
     "weight_kg": null,
     "nationality": "Mali",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "381698",
@@ -789,7 +789,7 @@
     "weight_kg": null,
     "nationality": "United States",
     "headshot_url": null,
-    "position": "Midfielder"
+    "position": "MF"
   },
   {
     "espn_id": "383890",
@@ -800,7 +800,7 @@
     "weight_kg": null,
     "nationality": "England",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "405394",
@@ -811,7 +811,7 @@
     "weight_kg": 63.0,
     "nationality": "Benin",
     "headshot_url": null,
-    "position": "Forward"
+    "position": "FW"
   },
   {
     "espn_id": "419194",
@@ -822,7 +822,7 @@
     "weight_kg": null,
     "nationality": "United States",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   },
   {
     "espn_id": "419242",
@@ -833,6 +833,6 @@
     "weight_kg": null,
     "nationality": "Ghana",
     "headshot_url": null,
-    "position": "Defender"
+    "position": "DF"
   }
 ]

@@ -2,7 +2,7 @@
   {
     "fbref_id": "02b29014",
     "name": "Abdoulaye Doucouré",
-    "position": "MF (AM-CM-DM)",
+    "position": "MF",
     "birth_year": 1993,
     "nationality": "Mali"
   },
@@ -30,21 +30,21 @@
   {
     "fbref_id": "1339039e",
     "name": "Liel Abada",
-    "position": "FW-MF (AM, right)",
+    "position": "MF",
     "birth_year": 2001,
     "nationality": "Israel"
   },
   {
     "fbref_id": "1c341b14",
     "name": "David Schnegg",
-    "position": "DF-MF (FB, left)",
+    "position": "DF",
     "birth_year": 1998,
     "nationality": "Austria"
   },
   {
     "fbref_id": "1c59240b",
     "name": "Pep Biel",
-    "position": "FW-MF (AM)",
+    "position": "MF",
     "birth_year": 1996,
     "nationality": "Spain"
   },
@@ -58,14 +58,14 @@
   {
     "fbref_id": "1f423a54",
     "name": "Sergio Ruiz",
-    "position": "MF (CM-DM)",
+    "position": "MF",
     "birth_year": 1994,
     "nationality": "Spain"
   },
   {
     "fbref_id": "23c75879",
     "name": "Henry Kessler",
-    "position": "DF (CB)",
+    "position": "DF",
     "birth_year": 1998,
     "nationality": "United States"
   },
@@ -79,7 +79,7 @@
   {
     "fbref_id": "28b40c9c",
     "name": "Tim Ream",
-    "position": "DF (CB)",
+    "position": "DF",
     "birth_year": 1987,
     "nationality": "United States"
   },
@@ -93,14 +93,14 @@
   {
     "fbref_id": "2af71023",
     "name": "Joseph Mora",
-    "position": "DF (FB, left)",
+    "position": "DF",
     "birth_year": 1993,
     "nationality": "Costa Rica"
   },
   {
     "fbref_id": "2b16cb1a",
     "name": "Allan Saint-Maximin",
-    "position": "FW-MF (AM-WM)",
+    "position": "MF",
     "birth_year": 1997,
     "nationality": "France"
   },
@@ -114,7 +114,7 @@
   {
     "fbref_id": "41723204",
     "name": "Karol Świderski",
-    "position": "FW-MF",
+    "position": "FW",
     "birth_year": 1997,
     "nationality": "Poland"
   },
@@ -128,7 +128,7 @@
   {
     "fbref_id": "495945ef",
     "name": "Ashley Westwood",
-    "position": "MF (CM-DM-WM)",
+    "position": "MF",
     "birth_year": 1990,
     "nationality": "England"
   },
@@ -149,21 +149,21 @@
   {
     "fbref_id": "4ca4f601",
     "name": "Brecht Dejaegere",
-    "position": "MF (AM-CM-DM)",
+    "position": "MF",
     "birth_year": 1991,
     "nationality": "Belgium"
   },
   {
     "fbref_id": "4d095331",
     "name": "Djibril Diani",
-    "position": "MF (CM-DM)",
+    "position": "MF",
     "birth_year": 1998,
     "nationality": "France"
   },
   {
     "fbref_id": "4fd77159",
     "name": "Andrew Privett",
-    "position": "DF (CB)",
+    "position": "DF",
     "birth_year": 2000,
     "nationality": "United States"
   },
@@ -205,7 +205,7 @@
   {
     "fbref_id": "5c6051ad",
     "name": "Guzmán Corujo",
-    "position": "DF (CB)",
+    "position": "DF",
     "birth_year": 1996,
     "nationality": "Uruguay"
   },
@@ -233,7 +233,7 @@
   {
     "fbref_id": "65bf5126",
     "name": "Morrison Agyemang",
-    "position": "DF (CB)",
+    "position": "DF",
     "birth_year": null,
     "nationality": "Ghana"
   },
@@ -247,7 +247,7 @@
   {
     "fbref_id": "6e98c19f",
     "name": "Jordy Alcivar",
-    "position": "MF (DM)",
+    "position": "MF",
     "birth_year": 1999,
     "nationality": "Ecuador"
   },
@@ -261,7 +261,7 @@
   {
     "fbref_id": "6fc57554",
     "name": "Nuno Santos",
-    "position": "MF (AM)",
+    "position": "MF",
     "birth_year": 1999,
     "nationality": "Portugal"
   },
@@ -275,7 +275,7 @@
   {
     "fbref_id": "758de7b4",
     "name": "Kerwin Vargas",
-    "position": "FW-MF (AM)",
+    "position": "MF",
     "birth_year": 2002,
     "nationality": "Colombia"
   },
@@ -289,14 +289,14 @@
   {
     "fbref_id": "7d8ede09",
     "name": "Harrison Afful",
-    "position": "DF-MF (FB-WM, right)",
+    "position": "DF",
     "birth_year": 1986,
     "nationality": "Ghana"
   },
   {
     "fbref_id": "7efffe65",
     "name": "Christian Makoun",
-    "position": "DF-MF",
+    "position": "DF",
     "birth_year": 2000,
     "nationality": "Venezuela"
   },
@@ -317,14 +317,14 @@
   {
     "fbref_id": "83cb6e59",
     "name": "Jaylin Lindsey",
-    "position": "DF (FB, right)",
+    "position": "DF",
     "birth_year": 2000,
     "nationality": "United States"
   },
   {
     "fbref_id": "8a062bba",
     "name": "Anton Walkes",
-    "position": "DF (CB-FB)",
+    "position": "DF",
     "birth_year": 1997,
     "nationality": "England"
   },
@@ -338,28 +338,28 @@
   {
     "fbref_id": "8b6bfc53",
     "name": "Jamie Paterson",
-    "position": "FW-MF (AM-WM)",
+    "position": "MF",
     "birth_year": 1991,
     "nationality": "England"
   },
   {
     "fbref_id": "8c395868",
     "name": "Andre Shinyashiki",
-    "position": "FW-MF",
+    "position": "FW",
     "birth_year": 1997,
     "nationality": "Brazil"
   },
   {
     "fbref_id": "8ef72983",
     "name": "McKinze Gaines",
-    "position": "FW-MF",
+    "position": "FW",
     "birth_year": 1998,
     "nationality": "United States"
   },
   {
     "fbref_id": "93c92d6c",
     "name": "Derrick Jones",
-    "position": "MF (DM)",
+    "position": "MF",
     "birth_year": 1997,
     "nationality": "United States"
   },
@@ -373,21 +373,21 @@
   {
     "fbref_id": "9d83969b",
     "name": "Adilson Malanda",
-    "position": "DF (CB)",
+    "position": "DF",
     "birth_year": 2001,
     "nationality": "France"
   },
   {
     "fbref_id": "9daeac61",
     "name": "Souleyman Doumbia",
-    "position": "DF-MF (FB, left)",
+    "position": "DF",
     "birth_year": 1996,
     "nationality": "Ivory Coast"
   },
   {
     "fbref_id": "a105d46a",
     "name": "Harry Toffolo",
-    "position": "DF-MF (FB, left)",
+    "position": "DF",
     "birth_year": 1995,
     "nationality": "England"
   },
@@ -401,14 +401,14 @@
   {
     "fbref_id": "a535dbc6",
     "name": "Enzo Copetti",
-    "position": "FW-MF",
+    "position": "FW",
     "birth_year": 1996,
     "nationality": "Argentina"
   },
   {
     "fbref_id": "a67a09fb",
     "name": "Christian Fuchs",
-    "position": "DF-MF (FB, left)",
+    "position": "DF",
     "birth_year": 1986,
     "nationality": "Austria"
   },
@@ -429,35 +429,35 @@
   {
     "fbref_id": "ae34c71d",
     "name": "Justin Meram",
-    "position": "FW-MF (AM-WM, left)",
+    "position": "MF",
     "birth_year": 1988,
     "nationality": "Iraq"
   },
   {
     "fbref_id": "b1313ec4",
     "name": "Scott Arfield",
-    "position": "MF (AM-CM-WM)",
+    "position": "MF",
     "birth_year": 1988,
     "nationality": "Canada"
   },
   {
     "fbref_id": "b2bc3b1f",
     "name": "Wilfried Zaha",
-    "position": "FW-MF (AM-WM)",
+    "position": "MF",
     "birth_year": 1992,
     "nationality": "Ivory Coast"
   },
   {
     "fbref_id": "b40424f1",
     "name": "Júnior Urso",
-    "position": "MF (AM-CM-DM)",
+    "position": "MF",
     "birth_year": 1989,
     "nationality": "Brazil"
   },
   {
     "fbref_id": "b9459f85",
     "name": "Jahkeele Marshall-Rutty",
-    "position": "DF-MF (FB)",
+    "position": "DF",
     "birth_year": 2004,
     "nationality": "Canada"
   },
@@ -471,21 +471,21 @@
   {
     "fbref_id": "bd4460b1",
     "name": "Brandt Bronico",
-    "position": "MF (CM-DM)",
+    "position": "MF",
     "birth_year": 1995,
     "nationality": "United States"
   },
   {
     "fbref_id": "bd4e3824",
     "name": "Kamil Jóźwiak",
-    "position": "FW-MF (AM)",
+    "position": "MF",
     "birth_year": 1998,
     "nationality": "Poland"
   },
   {
     "fbref_id": "bd8ddbd6",
     "name": "Christian Ortiz",
-    "position": "FW-MF (AM)",
+    "position": "MF",
     "birth_year": 1992,
     "nationality": "Argentina"
   },
@@ -499,28 +499,28 @@
   {
     "fbref_id": "bf547c54",
     "name": "Bill Tuiloma",
-    "position": "DF-MF (CB-DM-FB)",
+    "position": "DF",
     "birth_year": 1995,
     "nationality": "New Zealand"
   },
   {
     "fbref_id": "c09ddc5e",
     "name": "Koa Santos",
-    "position": "DF (FB, right)",
+    "position": "DF",
     "birth_year": 1999,
     "nationality": "United States"
   },
   {
     "fbref_id": "c4041fbc",
     "name": "Nathan Byrne",
-    "position": "DF-MF (FB-WM, right)",
+    "position": "DF",
     "birth_year": 1992,
     "nationality": "England"
   },
   {
     "fbref_id": "c76b161b",
     "name": "Alan Franco",
-    "position": "MF (CM-DM)",
+    "position": "MF",
     "birth_year": 1998,
     "nationality": "Ecuador"
   },
@@ -534,7 +534,7 @@
   {
     "fbref_id": "d75f3980",
     "name": "Jere Uronen",
-    "position": "DF-MF (CB-FB, left)",
+    "position": "DF",
     "birth_year": 1994,
     "nationality": "Finland"
   },
@@ -562,7 +562,7 @@
   {
     "fbref_id": "e0364352",
     "name": "Eryk Williamson",
-    "position": "MF (DM)",
+    "position": "MF",
     "birth_year": 1997,
     "nationality": "United States"
   },
@@ -576,14 +576,14 @@
   {
     "fbref_id": "e9241b40",
     "name": "Luca de la Torre",
-    "position": "MF (CM)",
+    "position": "MF",
     "birth_year": 1998,
     "nationality": "United States"
   },
   {
     "fbref_id": "eec316d9",
     "name": "Yordy Reyna",
-    "position": "FW-MF",
+    "position": "FW",
     "birth_year": 1993,
     "nationality": "Peru"
   },

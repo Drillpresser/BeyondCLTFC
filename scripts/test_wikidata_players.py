@@ -70,7 +70,7 @@ class RawTest(unittest.TestCase):
                               photo_url=["http://commons.wikimedia.org/x.jpg"], transfermarkt_id=["7"])})
         self.assertEqual(table.build(), [{
             "wikidata_id": "Q9", "name": "Ann Bo", "birth_date": "2000-01-01", "nationality": "United States",
-            "position": "Midfielder, Winger", "height_cm": 188, "photo_url": "https://commons.wikimedia.org/x.jpg",
+            "position": "MF", "height_cm": 188, "photo_url": "https://commons.wikimedia.org/x.jpg",
             "transfermarkt_id": "7", "fbref_id": None, "mls_id": None, "sofascore_id": None, "espn_id": None}])
 
     def test_several_values(self):

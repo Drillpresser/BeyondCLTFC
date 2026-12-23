@@ -5,7 +5,7 @@ One row per listed player:
   wiki_title, name, position, country
 
 - wiki_title: the player's article title (used to reach their page for stats).
-- position: GK / DF / MF / FW as the article gives it.
+- position: GK / DF / MF / FW (positions.py).
 - country: full country name (the article's flag; "USA" -> "United States").
 
 Writes data/tables/players_wikipedia.json (sorted by name, byte-stable).
@@ -15,6 +15,7 @@ from __future__ import annotations
 import json
 
 import config
+from positions import position
 from table_players_asa import TABLES_DIR, full_country
 
 
@@ -24,7 +25,7 @@ def build() -> list[dict]:
         r["wiki_title"]: {
             "wiki_title": r["wiki_title"],
             "name": r["name"],
-            "position": r.get("position"),
+            "position": position(r.get("position")),
             "country": full_country(r.get("country")),
         }
         for r in raw
