@@ -12,12 +12,13 @@ match_method values:
   asa               ASA id of a grandfathered player (verified)
   match:name        linked by reconcile.py, name rule (matching.py)
   match:dob         linked by reconcile.py, unique birth-date fallback
-  match:id          same id on the player's linked Wikidata record (fbref)
+  match:id          shares an id with the player's linked records, and the name
   confirmed         single-list player confirmed by hand
   roster:name       on the provider's CLTFC roster, exact normalised name
   roster:dob+name   on the roster, same birth date + a shared name token
   search:dob        provider search hit with an exact birth-date match
   search:dob+name   provider search hit, same birth date + matching name
+  search:id+name    provider search hit, shared ids + matching name
   manual            set by hand
 
 Fetchers never overwrite a verified row; if they find a different id for a

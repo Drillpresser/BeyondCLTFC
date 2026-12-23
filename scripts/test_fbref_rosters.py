@@ -95,9 +95,10 @@ class DataTest(unittest.TestCase):
         self.link_wikidata("aaaaaaaa")
         self.assertEqual(self.reconcile(rec(name="A. Different", year=None)), ({("p0001", "aaaaaaaa"): "match:id"}, []))
 
-    def test_id_match_with_wrong_year_goes_to_review(self):
+    def test_id_match_with_wrong_year_needs_the_name(self):
         self.link_wikidata("aaaaaaaa")
-        self.assertEqual(self.reconcile(rec(year=1980)), ({}, ["aaaaaaaa"]))
+        self.assertEqual(self.reconcile(rec(name="Cy Di", year=1980)), ({}, ["aaaaaaaa"]))
+        self.assertEqual(self.reconcile(rec(year=1980)), ({("p0001", "aaaaaaaa"): "match:id"}, []))
 
     def test_ids_table_falls_back_to_wikidata(self):
         self.link_wikidata("bbbbbbbb")

@@ -3,8 +3,9 @@
 Finding a player: search every spelling our sources use for them, and accept a
 footballer with a matching name (matching.py) AND the same birth date. The free
 search returns one result per name, so namesakes can hide a player. A name match
-with a different birth date is queued in player_review.json only if the record
-is at Charlotte FC or most of its ids for other sites are the player's.
+with a different birth date is accepted if most of the record's ids for other
+sites are the player's, and queued in player_review.json if the record is at
+Charlotte FC.
 
 Found players are linked in player_source_ids straight away and refreshed by id
 from then on, saving after each one. TheSportsDB is not a Charlotte FC list in reconcile.py: the free
@@ -64,7 +65,9 @@ def find(player: dict, rejected: set[str]) -> tuple[str | None, dict | None]:
             if h.get("dateBorn") == player["birth_date"]:
                 return "match", h
             full = doubtful or lookup(h["idPlayer"]) or {}
-            if full.get("strTeam") == config.CLUB_NAME or same_ids(full, player["ids"]):
+            if same_ids(full, player["ids"]):
+                return "match", full
+            if full.get("strTeam") == config.CLUB_NAME:
                 doubtful = full
     return ("review", doubtful) if doubtful else (None, None)
 
@@ -111,7 +114,8 @@ def main() -> None:
             rec = lookup(sid)
             if rec:
                 recs[sid] = rec
-                source_ids.upsert(ids, pid, SOURCE, sid, "search:dob+name")
+                source_ids.upsert(ids, pid, SOURCE, sid,
+                                  "search:dob+name" if rec.get("dateBorn") == p.get("birth_date") else "search:id+name")
                 save()
             failures = 0
         except Exception as exc:  # noqa: BLE001 - one bad reply shouldn't lose the rest

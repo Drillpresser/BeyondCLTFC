@@ -39,9 +39,11 @@ class FindTest(unittest.TestCase):
         self.assertEqual(self.find({"Ben Bender": [hit(strPlayer="Someone Else")]})[0], (None, None))
         self.assertEqual(self.find({"Ben Bender": [hit(dateBorn="1981-01-30")]})[0], (None, None))
 
-    def test_wrong_birth_date_but_known_id_goes_to_review(self):
+    def test_wrong_birth_date_needs_a_known_id(self):
         h = hit(dateBorn="2001-10-03", idESPN="288060")
-        self.assertEqual(self.find({"Ben Bender": [h]})[0], ("review", h))
+        self.assertEqual(self.find({"Ben Bender": [h]})[0], ("match", h))
+        ours = hit(dateBorn="2001-10-03", strTeam="Charlotte FC")
+        self.assertEqual(self.find({"Ben Bender": [ours]})[0], ("review", ours))
         self.assertEqual(self.find({"Ben Bender": [h]}, rejected=["9"])[0], (None, None))
         namesake = {**h, "idWikidata": "Q2"}  # one id is ours, one isn't
         with mock.patch.dict(self.player["ids"], idWikidata="Q1"):

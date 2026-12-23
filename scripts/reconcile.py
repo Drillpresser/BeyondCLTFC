@@ -13,8 +13,9 @@ Rule:
   - On exactly 1 list         -> logged + queued in data/tables/player_review.json
                                   for you to confirm or reject.
   - Already a player          -> any newly found source ids are linked (unverified).
-Matching uses matching.py (name rule, then unique birth date). FBref is matched
-first by the FBref id on a player's linked Wikidata record. Verified links
+Matching first looks for a shared id plus a matching name (Wikidata and TheSportsDB
+records list ids on other sites); the birth date may then differ, and is printed.
+The rest use matching.py (name rule, then unique birth date). Verified links
 and rejected review entries are never touched.
 
 Usage:
@@ -33,6 +34,7 @@ import config
 import registry
 import source_ids
 from matching import Grouper, dob_conflict, name_match, tokens
+from table_player_ids import THESPORTSDB_FIELDS
 
 REVIEW_PATH = config.DATA_DIR / "tables" / "player_review.json"
 # Which source's name/birth date wins for a brand-new player.
@@ -95,16 +97,41 @@ def other_names(ids: list[dict]) -> dict[str, list[str]]:
     return out
 
 
-def fbref_id_matches(cands: list[dict], players: list[dict], ids: list[dict]) -> list[tuple[str, dict]]:
-    """(player_id, candidate) where the player's linked Wikidata record has the
-    candidate's FBref id and the birth years agree."""
-    wikidata = load_json(config.RAW_DIR / "wikidata_players.json", {})
-    links, done = source_ids.index(ids, "wikidata"), source_ids.index(ids, "fbref")
-    owner = {f: p for p in players if p["player_id"] in links and p["player_id"] not in done
-             for f in wikidata.get(links[p["player_id"]]["source_player_id"], {}).get("fbref_id", [])}
-    taken = {r["source_player_id"] for r in done.values()}
-    return [(owner[i]["player_id"], c) for c in cands
-            if (i := c["source_player_id"]) in owner and i not in taken and not dob_conflict(c, owner[i])]
+def cross_ids() -> dict[tuple[str, str], set[tuple[str, str]]]:
+    """(source, id) -> the ids other sites' records tie it to, both ways round.
+    Wikidata and TheSportsDB records list the player's ids on other sites."""
+    pairs = [(("wikidata", qid), (s, i))
+             for qid, r in load_json(config.RAW_DIR / "wikidata_players.json", {}).items()
+             for s in ("espn", "transfermarkt", "fbref") for i in r.get(f"{s}_id", [])]
+    pairs += [(("thesportsdb", sid), (s, str(r[f])))
+              for sid, r in load_json(config.RAW_DIR / "thesportsdb_players.json", {}).items()
+              for s, f in THESPORTSDB_FIELDS.items() if r.get(f) and str(r[f]) != "0"]
+    out: dict[tuple[str, str], set[tuple[str, str]]] = {}
+    for a, b in pairs:
+        out.setdefault(a, set()).add(b)
+        out.setdefault(b, set()).add(a)
+    return out
+
+
+def shared_id_match(c: dict, ties: set[tuple[str, str]], players: list[dict], ids: list[dict],
+                    names: dict[str, list[str]]) -> str | None:
+    """The one player whose linked ids the candidate is tied to, if the name matches
+    too. Sites get an id wrong now and then, so more must agree than differ. The
+    birth date may differ, except that an FBref id without a name match needs it."""
+    links = {(r["player_id"], r["source"]): r["source_player_id"] for r in ids}
+    hits = []
+    for p in players:
+        pid = p["player_id"]
+        if (pid, c["source"]) in links:
+            continue
+        same = [links[pid, s] == i for s, i in ties if (pid, s) in links]
+        if sum(same) * 2 <= len(same):
+            continue
+        who = {"name": c["name"], "alt_names": c.get("alt_names")}
+        named = name_match(who, {"name": p["name"], "alt_names": names.get(pid)})
+        if named or (c["source"] == "fbref" and not dob_conflict(c, p)):
+            hits.append(pid)
+    return hits[0] if len(hits) == 1 else None
 
 
 def load_review() -> list[dict]:
@@ -176,10 +203,24 @@ def reconcile() -> None:
 
     print("Reconciling Charlotte FC lists: " + ", ".join(f"{s} {len(c)}" for s, c in lists.items()))
     linked_new, added, pending = [], [], []
-    for pid, c in fbref_id_matches(lists.get("fbref", []), players, ids):
-        if decided.get(("fbref", c["source_player_id"])) != "reject":
-            source_ids.upsert(ids, pid, "fbref", c["source_player_id"], "match:id")
-            linked_new.append((pid, c))
+    ties = cross_ids()
+    by_pid = {p["player_id"]: p for p in players}
+    taken = {(r["source"], r["source_player_id"]) for r in ids}
+    todo = [c for cands in lists.values() for c in cands
+            if (ref := (c["source"], c["source_player_id"])) in ties and ref not in taken and decided.get(ref) != "reject"]
+    found = True
+    while found:  # a new link can tie in further records
+        found, names = False, other_names(ids)
+        for c in list(todo):
+            pid = shared_id_match(c, ties[c["source"], c["source_player_id"]], players, ids, names)
+            if pid:
+                source_ids.upsert(ids, pid, c["source"], c["source_player_id"], "match:id")
+                linked_new.append((pid, c))
+                todo.remove(c)
+                found = True
+                if dob_conflict(c, by_pid[pid]):
+                    print(f"  birth date differs: {pid} {by_pid[pid]['name']} {by_pid[pid]['birth_date']}, "
+                          f"{c['source']} says {c.get('birth_date') or c.get('birth_year')}")
     by_ref = {(c["source"], c["source_player_id"]): c for cands in lists.values() for c in cands}
     linked = {(r["source"], r["source_player_id"]): r["player_id"] for r in ids}
 
