@@ -69,12 +69,12 @@
     "espn_id": "95831",
     "first_name": "Christian",
     "last_name": "Ortíz",
-    "birth_date": "1992-08-20",
+    "birth_date": "2008-01-05",
     "height_cm": 170,
-    "weight_kg": 68.9,
-    "nationality": "Argentina",
+    "weight_kg": 66.2,
+    "nationality": "Ecuador",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/95831.png",
-    "position": "FW"
+    "position": "MF"
   },
   {
     "espn_id": "113752",
@@ -242,6 +242,17 @@
     "position": "MF"
   },
   {
+    "espn_id": "219661",
+    "first_name": "Tyler",
+    "last_name": "Miller",
+    "birth_date": "1993-03-12",
+    "height_cm": 193,
+    "weight_kg": 87.1,
+    "nationality": "United States",
+    "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/219661.png",
+    "position": "GK"
+  },
+  {
     "espn_id": "220851",
     "first_name": "Karol",
     "last_name": "Swiderski",
@@ -273,6 +284,17 @@
     "nationality": "Ivory Coast",
     "headshot_url": null,
     "position": "DF"
+  },
+  {
+    "espn_id": "223042",
+    "first_name": "Adrián",
+    "last_name": "Zendejas",
+    "birth_date": "1995-08-30",
+    "height_cm": 196,
+    "weight_kg": 93.9,
+    "nationality": "United States",
+    "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/223042.png",
+    "position": "GK"
   },
   {
     "espn_id": "225606",
@@ -374,6 +396,17 @@
     "position": "FW"
   },
   {
+    "espn_id": "245083",
+    "first_name": "Drake",
+    "last_name": "Callender",
+    "birth_date": "1997-10-07",
+    "height_cm": 190,
+    "weight_kg": 87.1,
+    "nationality": "United States",
+    "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/245083.png",
+    "position": "GK"
+  },
+  {
     "espn_id": "246371",
     "first_name": "Brandt",
     "last_name": "Bronico",
@@ -460,6 +493,17 @@
     "nationality": "Austria",
     "headshot_url": null,
     "position": "DF"
+  },
+  {
+    "espn_id": "273248",
+    "first_name": "Russell",
+    "last_name": "Shealy",
+    "birth_date": "1999-09-26",
+    "height_cm": 185,
+    "weight_kg": 93.9,
+    "nationality": "United States",
+    "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/273248.png",
+    "position": "GK"
   },
   {
     "espn_id": "275984",
@@ -572,6 +616,17 @@
     "position": "DF"
   },
   {
+    "espn_id": "297374",
+    "first_name": "Chituru",
+    "last_name": "Odunze",
+    "birth_date": "2002-10-14",
+    "height_cm": 203,
+    "weight_kg": 106.1,
+    "nationality": "United States",
+    "headshot_url": null,
+    "position": "GK"
+  },
+  {
     "espn_id": "302060",
     "first_name": "Jahkeele",
     "last_name": "Marshall-Rutty",
@@ -583,6 +638,17 @@
     "position": "DF"
   },
   {
+    "espn_id": "304166",
+    "first_name": "Nicholas",
+    "last_name": "Holliday",
+    "birth_date": "2006-01-17",
+    "height_cm": 185,
+    "weight_kg": 77.1,
+    "nationality": "United States",
+    "headshot_url": null,
+    "position": "GK"
+  },
+  {
     "espn_id": "307924",
     "first_name": "Vinicius",
     "last_name": "Mello",
@@ -592,6 +658,17 @@
     "nationality": "Brazil",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/307924.png",
     "position": "FW"
+  },
+  {
+    "espn_id": "308773",
+    "first_name": "JahLane",
+    "last_name": "Forbes",
+    "birth_date": "2002-02-05",
+    "height_cm": 183,
+    "weight_kg": 76.2,
+    "nationality": "United States",
+    "headshot_url": null,
+    "position": "DF"
   },
   {
     "espn_id": "312130",
@@ -638,6 +715,17 @@
     "position": "DF"
   },
   {
+    "espn_id": "316838",
+    "first_name": "Isaac",
+    "last_name": "Walker",
+    "birth_date": "2000-07-03",
+    "height_cm": 193,
+    "weight_kg": null,
+    "nationality": "United States",
+    "headshot_url": null,
+    "position": "GK"
+  },
+  {
     "espn_id": "318153",
     "first_name": "Joao Pedro",
     "last_name": "Reginaldo",
@@ -658,6 +746,17 @@
     "nationality": "United States",
     "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/319014.png",
     "position": "DF"
+  },
+  {
+    "espn_id": "319427",
+    "first_name": "Hugo",
+    "last_name": "Mbongue",
+    "birth_date": "2004-07-27",
+    "height_cm": 180,
+    "weight_kg": 83.9,
+    "nationality": "Canada",
+    "headshot_url": "https://a.espncdn.com/i/headshots/soccer/players/full/319427.png",
+    "position": "FW"
   },
   {
     "espn_id": "322064",
@@ -715,6 +814,17 @@
     "position": "FW"
   },
   {
+    "espn_id": "345889",
+    "first_name": "Brian",
+    "last_name": "Carmona Romero",
+    "birth_date": "2006-05-11",
+    "height_cm": 180,
+    "weight_kg": null,
+    "nationality": "United States",
+    "headshot_url": null,
+    "position": "FW"
+  },
+  {
     "espn_id": "348643",
     "first_name": "Nathan",
     "last_name": "Richmond",
@@ -759,6 +869,17 @@
     "position": "FW"
   },
   {
+    "espn_id": "360850",
+    "first_name": "Mikah",
+    "last_name": "Thomas",
+    "birth_date": "2005-02-21",
+    "height_cm": 188,
+    "weight_kg": 82.1,
+    "nationality": "United States",
+    "headshot_url": null,
+    "position": "DF"
+  },
+  {
     "espn_id": "360934",
     "first_name": "Jack",
     "last_name": "Neeley",
@@ -768,6 +889,17 @@
     "nationality": "United States",
     "headshot_url": null,
     "position": "DF"
+  },
+  {
+    "espn_id": "362678",
+    "first_name": "David",
+    "last_name": "Poreba",
+    "birth_date": "2002-12-01",
+    "height_cm": 183,
+    "weight_kg": 77.1,
+    "nationality": "Poland",
+    "headshot_url": null,
+    "position": "MF"
   },
   {
     "espn_id": "372070",
@@ -801,6 +933,17 @@
     "nationality": "England",
     "headshot_url": null,
     "position": "FW"
+  },
+  {
+    "espn_id": "400471",
+    "first_name": "Andrew",
+    "last_name": "Johnson",
+    "birth_date": "2004-02-03",
+    "height_cm": 188,
+    "weight_kg": 77.1,
+    "nationality": "United States",
+    "headshot_url": null,
+    "position": "DF"
   },
   {
     "espn_id": "405394",

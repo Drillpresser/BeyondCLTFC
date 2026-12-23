@@ -110,6 +110,17 @@
     "photo_url": "https://media.api-sports.io/football/players/8482.png"
   },
   {
+    "apifootball_id": "10242",
+    "first_name": "Ocimar",
+    "last_name": "de Almeida Júnior",
+    "birth_date": "1989-03-10",
+    "nationality": "Brazil",
+    "height_cm": 180,
+    "weight_kg": 72.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/10242.png"
+  },
+  {
     "apifootball_id": "14356",
     "first_name": "Kristijan",
     "last_name": "Kahlina",
@@ -163,6 +174,17 @@
     "weight_kg": 89.0,
     "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/18773.png"
+  },
+  {
+    "apifootball_id": "18805",
+    "first_name": "Abdoulaye",
+    "last_name": "Doucouré",
+    "birth_date": "1993-01-01",
+    "nationality": "Mali",
+    "height_cm": 184,
+    "weight_kg": 75.0,
+    "position": "MF",
+    "photo_url": "https://media.api-sports.io/football/players/18805.png"
   },
   {
     "apifootball_id": "18926",
@@ -407,6 +429,17 @@
     "photo_url": "https://media.api-sports.io/football/players/51238.png"
   },
   {
+    "apifootball_id": "51248",
+    "first_name": "Adrían",
+    "last_name": "Zendejas Rodríguez",
+    "birth_date": "1995-08-30",
+    "nationality": "United States",
+    "height_cm": 196,
+    "weight_kg": 95.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/51248.png"
+  },
+  {
     "apifootball_id": "51252",
     "first_name": "Jaylin Chad",
     "last_name": "Lindsey",
@@ -471,6 +504,17 @@
     "weight_kg": 84.0,
     "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/92590.png"
+  },
+  {
+    "apifootball_id": "103026",
+    "first_name": "Russell",
+    "last_name": "Shealy",
+    "birth_date": "1999-09-26",
+    "nationality": "United States",
+    "height_cm": 185,
+    "weight_kg": 95.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/103026.png"
   },
   {
     "apifootball_id": "122756",
@@ -550,6 +594,17 @@
     "photo_url": "https://media.api-sports.io/football/players/201707.png"
   },
   {
+    "apifootball_id": "203432",
+    "first_name": "JahLane",
+    "last_name": "Forbes",
+    "birth_date": "2002-02-05",
+    "nationality": "United States",
+    "height_cm": 183,
+    "weight_kg": 76.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/203432.png"
+  },
+  {
     "apifootball_id": "207033",
     "first_name": "Adam Edouard",
     "last_name": "Armour",
@@ -559,6 +614,28 @@
     "weight_kg": null,
     "position": "DF",
     "photo_url": "https://media.api-sports.io/football/players/207033.png"
+  },
+  {
+    "apifootball_id": "237289",
+    "first_name": "Chituru Ethan",
+    "last_name": "Odunze",
+    "birth_date": "2002-10-14",
+    "nationality": "United States",
+    "height_cm": 203,
+    "weight_kg": 94.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/237289.png"
+  },
+  {
+    "apifootball_id": "265866",
+    "first_name": "Nicholas",
+    "last_name": "Holliday",
+    "birth_date": "2006-01-17",
+    "nationality": "United States",
+    "height_cm": 185,
+    "weight_kg": 77.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/265866.png"
   },
   {
     "apifootball_id": "279795",
@@ -594,6 +671,17 @@
     "photo_url": "https://media.api-sports.io/football/players/304119.png"
   },
   {
+    "apifootball_id": "311286",
+    "first_name": "João Pedro",
+    "last_name": "Reginaldo",
+    "birth_date": "2003-03-14",
+    "nationality": "Brazil",
+    "height_cm": 184,
+    "weight_kg": 73.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/311286.png"
+  },
+  {
     "apifootball_id": "314420",
     "first_name": "Nikola",
     "last_name": "Petković",
@@ -614,6 +702,17 @@
     "weight_kg": 70.0,
     "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/323800.png"
+  },
+  {
+    "apifootball_id": "345106",
+    "first_name": "David",
+    "last_name": "Poręba",
+    "birth_date": "2002-12-01",
+    "nationality": "United States",
+    "height_cm": 178,
+    "weight_kg": 77.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/345106.png"
   },
   {
     "apifootball_id": "348231",
@@ -649,6 +748,17 @@
     "photo_url": "https://media.api-sports.io/football/players/351568.png"
   },
   {
+    "apifootball_id": "356964",
+    "first_name": "Laukoa",
+    "last_name": "Santos",
+    "birth_date": "1999-09-21",
+    "nationality": "United States",
+    "height_cm": 178,
+    "weight_kg": 77.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/356964.png"
+  },
+  {
     "apifootball_id": "363200",
     "first_name": "Quinn",
     "last_name": "McNeill",
@@ -658,6 +768,17 @@
     "weight_kg": 68.0,
     "position": "MF",
     "photo_url": "https://media.api-sports.io/football/players/363200.png"
+  },
+  {
+    "apifootball_id": "375344",
+    "first_name": "Brian",
+    "last_name": "Carmona Romero",
+    "birth_date": "2006-05-11",
+    "nationality": "United States",
+    "height_cm": null,
+    "weight_kg": null,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/375344.png"
   },
   {
     "apifootball_id": "401644",
@@ -682,6 +803,17 @@
     "photo_url": "https://media.api-sports.io/football/players/402684.png"
   },
   {
+    "apifootball_id": "406707",
+    "first_name": "Hamady",
+    "last_name": "Diop",
+    "birth_date": "2001-12-26",
+    "nationality": "Senegal",
+    "height_cm": 183,
+    "weight_kg": 82.0,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/406707.png"
+  },
+  {
     "apifootball_id": "407651",
     "first_name": "Andrew",
     "last_name": "Privett",
@@ -702,6 +834,17 @@
     "weight_kg": null,
     "position": "FW",
     "photo_url": "https://media.api-sports.io/football/players/407652.png"
+  },
+  {
+    "apifootball_id": "410105",
+    "first_name": "Isaac",
+    "last_name": "Walker",
+    "birth_date": "2000-07-03",
+    "nationality": "United States",
+    "height_cm": 193,
+    "weight_kg": null,
+    "position": null,
+    "photo_url": "https://media.api-sports.io/football/players/410105.png"
   },
   {
     "apifootball_id": "413212",

@@ -5620,7 +5620,17 @@
       "league_apps": 28,
       "league_goals": 5,
       "total_apps": 33,
-      "total_goals": 6
+      "total_goals": 7
+    },
+    {
+      "season": "2026",
+      "year": 2026,
+      "club": "Charlotte FC",
+      "division": "Major League Soccer",
+      "league_apps": 31,
+      "league_goals": 11,
+      "total_apps": 36,
+      "total_goals": 12
     }
   ],
   "Luca De La Torre": [

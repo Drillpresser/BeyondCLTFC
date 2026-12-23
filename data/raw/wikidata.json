@@ -380,7 +380,7 @@
       "height_m": "187",
       "nationality": "United Kingdom",
       "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Walkes%20-%202017-09-10.jpg",
-      "position": "full-back"
+      "position": "defender"
     },
     "memberships": [
       {
@@ -520,6 +520,32 @@
       }
     ],
     "qid": "Q136440124"
+  },
+  "Ben Bender": {
+    "bio": {
+      "birth_date": "2001-10-03",
+      "height_m": "182",
+      "nationality": "United States",
+      "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Bender%20Philadelphia%20Union%20New%20York%20City%20FC%20Nov%2023%202025-023%20%28cropped%29.jpg",
+      "position": "midfielder"
+    },
+    "memberships": [
+      {
+        "club": "Charlotte FC",
+        "end": 2025,
+        "goals": null,
+        "matches": null,
+        "start": 2022
+      },
+      {
+        "club": "Philadelphia Union",
+        "end": null,
+        "goals": null,
+        "matches": null,
+        "start": 2025
+      }
+    ],
+    "qid": "Q110537408"
   },
   "Bill Tuiloma": {
     "bio": {
@@ -1518,7 +1544,7 @@
     "bio": {
       "birth_date": "2004-08-09",
       "height_m": "1.83",
-      "nationality": "Benin",
+      "nationality": "Israel",
       "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NCFC%20vs%20Charlotte%20%282025%20US%20Open%20Cup%29%20044%20%28cropped%29.jpg",
       "position": "forward"
     },

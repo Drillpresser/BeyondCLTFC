@@ -739,6 +739,31 @@
     "honours": [],
     "id": "34195783"
   },
+  "Hamady Diop": {
+    "bio": {
+      "birth_date": "2001-12-26",
+      "current_team": "Rhode Island FC",
+      "height": "183 cm",
+      "nationality": "Senegal",
+      "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/9yxkr01785405969.png",
+      "position": "Left-Back",
+      "weight": "84 kg"
+    },
+    "former_teams": [
+      {
+        "departed": "2024",
+        "joined": "2023",
+        "team": "Charlotte FC"
+      },
+      {
+        "departed": "2024",
+        "joined": "2024",
+        "team": "Cukaricki"
+      }
+    ],
+    "honours": [],
+    "id": "34218411"
+  },
   "Harrison Afful": {
     "bio": {
       "birth_date": "1986-07-24",
