@@ -80,13 +80,13 @@ class FetchTest(Base):
 
 class TableTest(Base):
     def test_newest_list_wins_and_blanks_fall_back(self):
-        self.write({"2022": [player(height=180, foot="left", joinedOn="2022-01-01")],
-                    "2023": [player(height=181, foot=None, joinedOn=None, nationality=["Cote d'Ivoire", "France"])]})
+        self.write({"2022": [player(height=180, imageUrl="p.jpg")],
+                    "2023": [player(height=181, imageUrl=None, nationality=["Cote d'Ivoire", "France"])]})
         (row,) = table.build()
         self.assertEqual(row, {
             "transfermarkt_id": "1", "name": "A Player", "birth_date": "2000-01-01",
-            "nationality": ["Ivory Coast", "France"], "height_cm": 181, "foot": "left", "position": None,
-            "photo_url": None, "joined_on": "2022-01-01", "signed_from": None})
+            "nationality": ["Ivory Coast", "France"], "height_cm": 181, "position": None,
+            "photo_url": "p.jpg"})
 
 
 class ReconcileListTest(Base):

@@ -1,9 +1,8 @@
 """Build ESPN's rows for the players staging table from data/raw/espn.json.
 
 One row per matched player (ESPN profile fields, normalised):
-  espn_id, first_name, last_name, birth_date, age, height_cm, weight_kg,
-  nationality, headshot_url, position, default_team, default_team_id,
-  default_league, default_league_slug
+  espn_id, first_name, last_name, birth_date, height_cm, weight_kg,
+  nationality, headshot_url, position
 
 - birth_date: date part only (ESPN sends a UTC timestamp).
 - height/weight: ESPN's inches / lb converted to cm (whole) / kg (1 dp).
@@ -36,24 +35,17 @@ def build() -> list[dict]:
         if not p:
             continue
         pos = p.get("position") or {}
-        team = p.get("defaultTeam") or {}
-        league = p.get("defaultLeague") or {}
         rows.append(
             {
                 "espn_id": p.get("id"),
                 "first_name": p.get("firstName"),
                 "last_name": p.get("lastName"),
                 "birth_date": (p.get("dateOfBirth") or "")[:10] or None,
-                "age": p.get("age"),
                 "height_cm": height_cm(p.get("height")),
                 "weight_kg": weight_kg(p.get("weight")),
                 "nationality": full_country(p.get("citizenship")),
                 "headshot_url": p.get("headshot"),
                 "position": pos.get("name"),
-                "default_team": team.get("displayName"),
-                "default_team_id": team.get("id"),
-                "default_league": league.get("name"),
-                "default_league_slug": league.get("slug"),
             }
         )
     return sorted(rows, key=lambda r: int(r["espn_id"]))

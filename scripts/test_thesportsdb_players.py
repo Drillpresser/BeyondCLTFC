@@ -64,7 +64,7 @@ class TableTest(unittest.TestCase):
             self.assertEqual(table.build(), [{
                 "thesportsdb_id": "9", "name": "Benjamin Bender", "birth_date": "2001-03-07",
                 "nationality": "United States", "position": "Midfielder", "height_cm": 185, "weight_kg": None,
-                "photo_url": "t.jpg", "status": "Active", "espn_id": "5", "wikidata_id": None,
+                "photo_url": "t.jpg", "espn_id": "5", "wikidata_id": None,
                 "apifootball_id": None, "transfermarkt_id": None}])
 
 

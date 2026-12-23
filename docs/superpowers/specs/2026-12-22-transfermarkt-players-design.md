@@ -22,3 +22,5 @@ reading errors.
 - Newest squad list wins per field; blanks fall back to older lists.
 - Counts as a source list in `reconcile.py`, so the 2+ lists rule applies.
 - Seeded from the six lists sampled 2026-12-22.
+- 2026-12-23: foot, joined_on and signed_from dropped from the table (no other source has them).
+  They stay in the raw file.

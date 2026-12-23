@@ -3,7 +3,7 @@ data/raw/thesportsdb_players.json.
 
 One row per player:
   thesportsdb_id, name, birth_date, nationality, position, height_cm, weight_kg,
-  photo_url, status, espn_id, wikidata_id, apifootball_id, transfermarkt_id
+  photo_url, espn_id, wikidata_id, apifootball_id, transfermarkt_id
 
 - height/weight: free text in mixed units ("6 ft 2 in", "1.74 m (5 ft 7 in)",
   "157 lbs"); a metric figure is used when there is one.
@@ -58,7 +58,6 @@ def build() -> list[dict]:
             "height_cm": height_cm(p.get("strHeight")),
             "weight_kg": weight_kg(p.get("strWeight")),
             "photo_url": p.get("strCutout") or p.get("strThumb"),
-            "status": p.get("strStatus"),
             "espn_id": outside_id(p.get("idESPN")),
             "wikidata_id": outside_id(p.get("idWikidata")),
             "apifootball_id": outside_id(p.get("idAPIfootball")),

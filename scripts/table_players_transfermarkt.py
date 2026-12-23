@@ -2,12 +2,11 @@
 data/raw/transfermarkt_squads.json.
 
 One row per player on any Charlotte FC squad list:
-  transfermarkt_id, name, birth_date, nationality, height_cm, foot, position,
-  photo_url, joined_on, signed_from
+  transfermarkt_id, name, birth_date, nationality, height_cm, position,
+  photo_url
 
 - Each field comes from the newest squad list that has it.
 - nationality: a list (dual nationals have several), full country names.
-- joined_on / signed_from: the player's move to Charlotte FC.
 - Keyed by transfermarkt_id only; data/tables/player_source_ids.json links it to
   our player_id.
 
@@ -40,11 +39,8 @@ def build() -> list[dict]:
             "birth_date": p.get("dateOfBirth"),
             "nationality": [COUNTRIES.get(c) or full_country(c) for c in p.get("nationality") or []],
             "height_cm": p.get("height"),
-            "foot": p.get("foot"),
             "position": p.get("position"),
             "photo_url": p.get("imageUrl"),
-            "joined_on": p.get("joinedOn"),
-            "signed_from": p.get("signedFrom"),
         }
         for pid, p in merged.items()
     ]

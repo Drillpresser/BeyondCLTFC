@@ -1,11 +1,11 @@
 """Build API-FOOTBALL's rows for the players staging table from data/raw/apifootball.json.
 
 One row per player with a stored profile:
-  apifootball_id, first_name, last_name, birth_date, birth_country, nationality,
+  apifootball_id, first_name, last_name, birth_date, nationality,
   height_cm, weight_kg, position, photo_url
 
 - height/weight: API-FOOTBALL sends text ("175 cm", "66 kg"); parsed to numbers.
-- birth_country / nationality: full country names (shared COUNTRY_NAMES map).
+- nationality: full country name (shared COUNTRY_NAMES map).
 - Keyed by apifootball_id only; data/tables/player_source_ids.json links it to
   our player_id.
 
@@ -39,7 +39,6 @@ def build() -> list[dict]:
                 "first_name": p.get("firstname"),
                 "last_name": p.get("lastname"),
                 "birth_date": birth.get("date"),
-                "birth_country": full_country(birth.get("country")),
                 "nationality": full_country(p.get("nationality")),
                 "height_cm": number(p.get("height"), round),
                 "weight_kg": number(p.get("weight"), lambda v: round(v, 1)),
