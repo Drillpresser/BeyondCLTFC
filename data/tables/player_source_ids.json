@@ -22,6 +22,13 @@
   },
   {
     "player_id": "p0001",
+    "source": "fbref",
+    "source_player_id": "02b29014",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0001",
     "source": "thesportsdb",
     "source_player_id": "34152515",
     "match_method": "search:dob+name",
@@ -61,6 +68,13 @@
     "source_player_id": "287360",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0002",
+    "source": "fbref",
+    "source_player_id": "546c2c25",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0002",
@@ -106,6 +120,13 @@
   },
   {
     "player_id": "p0003",
+    "source": "fbref",
+    "source_player_id": "9d83969b",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0003",
     "source": "thesportsdb",
     "source_player_id": "34216551",
     "match_method": "search:dob+name",
@@ -145,6 +166,13 @@
     "source_player_id": "262111",
     "match_method": "search:dob",
     "verified": true
+  },
+  {
+    "player_id": "p0004",
+    "source": "fbref",
+    "source_player_id": "c76b161b",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0004",
@@ -190,6 +218,13 @@
   },
   {
     "player_id": "p0005",
+    "source": "fbref",
+    "source_player_id": "2b16cb1a",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0005",
     "source": "thesportsdb",
     "source_player_id": "34152487",
     "match_method": "search:dob+name",
@@ -229,6 +264,13 @@
     "source_player_id": "230239",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0006",
+    "source": "fbref",
+    "source_player_id": "8c395868",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0006",
@@ -274,6 +316,13 @@
   },
   {
     "player_id": "p0007",
+    "source": "fbref",
+    "source_player_id": "4fd77159",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0007",
     "source": "thesportsdb",
     "source_player_id": "34221335",
     "match_method": "search:dob+name",
@@ -313,6 +362,13 @@
     "source_player_id": "240101",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0008",
+    "source": "fbref",
+    "source_player_id": "8a062bba",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0008",
@@ -358,6 +414,13 @@
   },
   {
     "player_id": "p0009",
+    "source": "fbref",
+    "source_player_id": "569362ab",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0009",
     "source": "thesportsdb",
     "source_player_id": "34182321",
     "match_method": "search:dob+name",
@@ -390,6 +453,13 @@
     "source_player_id": "381698",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0010",
+    "source": "fbref",
+    "source_player_id": "604300bc",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0010",
@@ -435,6 +505,13 @@
   },
   {
     "player_id": "p0011",
+    "source": "fbref",
+    "source_player_id": "495945ef",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0011",
     "source": "thesportsdb",
     "source_player_id": "34145460",
     "match_method": "search:dob+name",
@@ -474,6 +551,13 @@
     "source_player_id": "372070",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0012",
+    "source": "fbref",
+    "source_player_id": "2569bc7b",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0012",
@@ -519,6 +603,13 @@
   },
   {
     "player_id": "p0013",
+    "source": "fbref",
+    "source_player_id": "bc307884",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0013",
     "source": "thesportsdb",
     "source_player_id": "34287728",
     "match_method": "search:dob+name",
@@ -551,6 +642,13 @@
     "source_player_id": "159461",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0014",
+    "source": "fbref",
+    "source_player_id": "bf547c54",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0014",
@@ -596,6 +694,13 @@
   },
   {
     "player_id": "p0015",
+    "source": "fbref",
+    "source_player_id": "a31a5f0c",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0015",
     "source": "thesportsdb",
     "source_player_id": "34218461",
     "match_method": "search:dob+name",
@@ -635,6 +740,13 @@
     "source_player_id": "246371",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0016",
+    "source": "fbref",
+    "source_player_id": "bd4460b1",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0016",
@@ -680,6 +792,13 @@
   },
   {
     "player_id": "p0017",
+    "source": "fbref",
+    "source_player_id": "4ca4f601",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0017",
     "source": "thesportsdb",
     "source_player_id": "34174991",
     "match_method": "search:dob+name",
@@ -719,6 +838,13 @@
     "source_player_id": "37323",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0018",
+    "source": "fbref",
+    "source_player_id": "a67a09fb",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0018",
@@ -764,6 +890,13 @@
   },
   {
     "player_id": "p0019",
+    "source": "fbref",
+    "source_player_id": "7efffe65",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0019",
     "source": "thesportsdb",
     "source_player_id": "34169843",
     "match_method": "search:dob+name",
@@ -803,6 +936,13 @@
     "source_player_id": "95831",
     "match_method": "search:dob",
     "verified": true
+  },
+  {
+    "player_id": "p0020",
+    "source": "fbref",
+    "source_player_id": "bd8ddbd6",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0020",
@@ -848,6 +988,13 @@
   },
   {
     "player_id": "p0021",
+    "source": "fbref",
+    "source_player_id": "99a6142d",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0021",
     "source": "thesportsdb",
     "source_player_id": "34218462",
     "match_method": "search:dob+name",
@@ -887,6 +1034,13 @@
     "source_player_id": "351302",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0022",
+    "source": "fbref",
+    "source_player_id": "078b2c07",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0022",
@@ -932,6 +1086,13 @@
   },
   {
     "player_id": "p0023",
+    "source": "fbref",
+    "source_player_id": "7fd42a85",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0023",
     "source": "thesportsdb",
     "source_player_id": "34163837",
     "match_method": "search:dob+name",
@@ -971,6 +1132,13 @@
     "source_player_id": "271242",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0024",
+    "source": "fbref",
+    "source_player_id": "1c341b14",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0024",
@@ -1016,6 +1184,13 @@
   },
   {
     "player_id": "p0025",
+    "source": "fbref",
+    "source_player_id": "93c92d6c",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0025",
     "source": "transfermarkt",
     "source_player_id": "411554",
     "match_method": "match:name",
@@ -1048,6 +1223,13 @@
     "source_player_id": "282755",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0026",
+    "source": "fbref",
+    "source_player_id": "4d095331",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0026",
@@ -1093,6 +1275,13 @@
   },
   {
     "player_id": "p0027",
+    "source": "fbref",
+    "source_player_id": "a535dbc6",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0027",
     "source": "thesportsdb",
     "source_player_id": "34216552",
     "match_method": "search:dob+name",
@@ -1132,6 +1321,13 @@
     "source_player_id": "231057",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0028",
+    "source": "fbref",
+    "source_player_id": "e0364352",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0028",
@@ -1177,6 +1373,13 @@
   },
   {
     "player_id": "p0029",
+    "source": "fbref",
+    "source_player_id": "e75f9dba",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0029",
     "source": "thesportsdb",
     "source_player_id": "34216762",
     "match_method": "search:dob+name",
@@ -1216,6 +1419,13 @@
     "source_player_id": "254142",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0030",
+    "source": "fbref",
+    "source_player_id": "5c6051ad",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0030",
@@ -1261,6 +1471,13 @@
   },
   {
     "player_id": "p0031",
+    "source": "fbref",
+    "source_player_id": "8a6f47ca",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0031",
     "source": "transfermarkt",
     "source_player_id": "1089203",
     "match_method": "match:name",
@@ -1293,6 +1510,13 @@
     "source_player_id": "113752",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0032",
+    "source": "fbref",
+    "source_player_id": "7d8ede09",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0032",
@@ -1338,6 +1562,13 @@
   },
   {
     "player_id": "p0033",
+    "source": "fbref",
+    "source_player_id": "a105d46a",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0033",
     "source": "thesportsdb",
     "source_player_id": "34147833",
     "match_method": "search:dob+name",
@@ -1377,6 +1608,13 @@
     "source_player_id": "294222",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0034",
+    "source": "fbref",
+    "source_player_id": "23c75879",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0034",
@@ -1422,6 +1660,13 @@
   },
   {
     "player_id": "p0035",
+    "source": "fbref",
+    "source_player_id": "dd97f441",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0035",
     "source": "thesportsdb",
     "source_player_id": "34228700",
     "match_method": "search:dob+name",
@@ -1461,6 +1706,13 @@
     "source_player_id": "331314",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0036",
+    "source": "fbref",
+    "source_player_id": "7505f7f1",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0036",
@@ -1506,6 +1758,13 @@
   },
   {
     "player_id": "p0037",
+    "source": "fbref",
+    "source_player_id": "6a2dfa5e",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0037",
     "source": "thesportsdb",
     "source_player_id": "34295508",
     "match_method": "search:dob+name",
@@ -1545,6 +1804,13 @@
     "source_player_id": "302060",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0038",
+    "source": "fbref",
+    "source_player_id": "b9459f85",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0038",
@@ -1590,6 +1856,13 @@
   },
   {
     "player_id": "p0039",
+    "source": "fbref",
+    "source_player_id": "8b6bfc53",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0039",
     "source": "thesportsdb",
     "source_player_id": "34148793",
     "match_method": "search:dob+name",
@@ -1629,6 +1902,13 @@
     "source_player_id": "288478",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0040",
+    "source": "fbref",
+    "source_player_id": "5358009d",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0040",
@@ -1674,6 +1954,13 @@
   },
   {
     "player_id": "p0041",
+    "source": "fbref",
+    "source_player_id": "83cb6e59",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0041",
     "source": "thesportsdb",
     "source_player_id": "34180857",
     "match_method": "search:dob+name",
@@ -1713,6 +2000,13 @@
     "source_player_id": "172923",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0042",
+    "source": "fbref",
+    "source_player_id": "d75f3980",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0042",
@@ -1758,6 +2052,13 @@
   },
   {
     "player_id": "p0043",
+    "source": "fbref",
+    "source_player_id": "6e98c19f",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0043",
     "source": "thesportsdb",
     "source_player_id": "34195781",
     "match_method": "search:dob+name",
@@ -1797,6 +2098,13 @@
     "source_player_id": "163238",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0044",
+    "source": "fbref",
+    "source_player_id": "2af71023",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0044",
@@ -1842,6 +2150,13 @@
   },
   {
     "player_id": "p0045",
+    "source": "fbref",
+    "source_player_id": "63d989ca",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0045",
     "source": "transfermarkt",
     "source_player_id": "876440",
     "match_method": "match:name",
@@ -1874,6 +2189,13 @@
     "source_player_id": "156215",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0046",
+    "source": "fbref",
+    "source_player_id": "ae34c71d",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0046",
@@ -1919,6 +2241,13 @@
   },
   {
     "player_id": "p0047",
+    "source": "fbref",
+    "source_player_id": "b40424f1",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0047",
     "source": "thesportsdb",
     "source_player_id": "34180829",
     "match_method": "search:dob+name",
@@ -1958,6 +2287,13 @@
     "source_player_id": "235672",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0048",
+    "source": "fbref",
+    "source_player_id": "bd4e3824",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0048",
@@ -2003,6 +2339,13 @@
   },
   {
     "player_id": "p0049",
+    "source": "fbref",
+    "source_player_id": "41723204",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0049",
     "source": "thesportsdb",
     "source_player_id": "34178560",
     "match_method": "search:dob+name",
@@ -2042,6 +2385,13 @@
     "source_player_id": "340596",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0050",
+    "source": "fbref",
+    "source_player_id": "758de7b4",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0050",
@@ -2087,6 +2437,13 @@
   },
   {
     "player_id": "p0051",
+    "source": "fbref",
+    "source_player_id": "c09ddc5e",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0051",
     "source": "thesportsdb",
     "source_player_id": "34292625",
     "match_method": "search:dob+name",
@@ -2126,6 +2483,13 @@
     "source_player_id": "221408",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0052",
+    "source": "fbref",
+    "source_player_id": "53e360bb",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0052",
@@ -2171,6 +2535,13 @@
   },
   {
     "player_id": "p0053",
+    "source": "fbref",
+    "source_player_id": "1339039e",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0053",
     "source": "thesportsdb",
     "source_player_id": "34192370",
     "match_method": "search:dob+name",
@@ -2210,6 +2581,13 @@
     "source_player_id": "225609",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0054",
+    "source": "fbref",
+    "source_player_id": "e9241b40",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0054",
@@ -2255,6 +2633,13 @@
   },
   {
     "player_id": "p0055",
+    "source": "fbref",
+    "source_player_id": "8ef72983",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0055",
     "source": "thesportsdb",
     "source_player_id": "34195784",
     "match_method": "search:dob+name",
@@ -2294,6 +2679,13 @@
     "source_player_id": "419242",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0056",
+    "source": "fbref",
+    "source_player_id": "65bf5126",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0056",
@@ -2339,6 +2731,13 @@
   },
   {
     "player_id": "p0057",
+    "source": "fbref",
+    "source_player_id": "c4041fbc",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0057",
     "source": "thesportsdb",
     "source_player_id": "34159034",
     "match_method": "search:dob+name",
@@ -2374,6 +2773,13 @@
   },
   {
     "player_id": "p0058",
+    "source": "fbref",
+    "source_player_id": "8084b4ec",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0058",
     "source": "transfermarkt",
     "source_player_id": "1520098",
     "match_method": "match:name",
@@ -2406,6 +2812,13 @@
     "source_player_id": "286759",
     "match_method": "roster:dob+name",
     "verified": true
+  },
+  {
+    "player_id": "p0059",
+    "source": "fbref",
+    "source_player_id": "39523553",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0059",
@@ -2451,6 +2864,13 @@
   },
   {
     "player_id": "p0060",
+    "source": "fbref",
+    "source_player_id": "6f546721",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0060",
     "source": "thesportsdb",
     "source_player_id": "34231029",
     "match_method": "search:dob+name",
@@ -2490,6 +2910,13 @@
     "source_player_id": "355456",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0061",
+    "source": "fbref",
+    "source_player_id": "5ea43134",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0061",
@@ -2535,6 +2962,13 @@
   },
   {
     "player_id": "p0062",
+    "source": "fbref",
+    "source_player_id": "6fc57554",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0062",
     "source": "transfermarkt",
     "source_player_id": "367468",
     "match_method": "match:name",
@@ -2567,6 +3001,13 @@
     "source_player_id": "286424",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0063",
+    "source": "fbref",
+    "source_player_id": "550557e1",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0063",
@@ -2612,6 +3053,13 @@
   },
   {
     "player_id": "p0064",
+    "source": "fbref",
+    "source_player_id": "d987142b",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0064",
     "source": "transfermarkt",
     "source_player_id": "1089574",
     "match_method": "match:name",
@@ -2644,6 +3092,13 @@
     "source_player_id": "268604",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0065",
+    "source": "fbref",
+    "source_player_id": "1c59240b",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0065",
@@ -2689,6 +3144,13 @@
   },
   {
     "player_id": "p0066",
+    "source": "fbref",
+    "source_player_id": "2a9b1a97",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0066",
     "source": "thesportsdb",
     "source_player_id": "34200562",
     "match_method": "search:dob+name",
@@ -2721,6 +3183,13 @@
     "source_player_id": "405394",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0067",
+    "source": "fbref",
+    "source_player_id": "033672ed",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0067",
@@ -2766,6 +3235,13 @@
   },
   {
     "player_id": "p0068",
+    "source": "fbref",
+    "source_player_id": "b1313ec4",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0068",
     "source": "thesportsdb",
     "source_player_id": "34146047",
     "match_method": "search:dob+name",
@@ -2805,6 +3281,13 @@
     "source_player_id": "184759",
     "match_method": "search:dob",
     "verified": true
+  },
+  {
+    "player_id": "p0069",
+    "source": "fbref",
+    "source_player_id": "1f423a54",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0069",
@@ -2850,6 +3333,13 @@
   },
   {
     "player_id": "p0070",
+    "source": "fbref",
+    "source_player_id": "9daeac61",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0070",
     "source": "thesportsdb",
     "source_player_id": "34170715",
     "match_method": "search:dob+name",
@@ -2882,6 +3372,13 @@
     "source_player_id": "146290",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0071",
+    "source": "fbref",
+    "source_player_id": "28b40c9c",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0071",
@@ -2927,6 +3424,13 @@
   },
   {
     "player_id": "p0072",
+    "source": "fbref",
+    "source_player_id": "1e78e7c5",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0072",
     "source": "thesportsdb",
     "source_player_id": "34244051",
     "match_method": "search:dob+name",
@@ -2966,6 +3470,13 @@
     "source_player_id": "307924",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0073",
+    "source": "fbref",
+    "source_player_id": "4c6409cf",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0073",
@@ -3011,6 +3522,13 @@
   },
   {
     "player_id": "p0074",
+    "source": "fbref",
+    "source_player_id": "b2bc3b1f",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0074",
     "source": "thesportsdb",
     "source_player_id": "34145668",
     "match_method": "search:dob+name",
@@ -3043,6 +3561,13 @@
     "source_player_id": "419194",
     "match_method": "roster:name",
     "verified": true
+  },
+  {
+    "player_id": "p0075",
+    "source": "fbref",
+    "source_player_id": "488c230c",
+    "match_method": "match:id",
+    "verified": false
   },
   {
     "player_id": "p0075",
@@ -3081,6 +3606,13 @@
   },
   {
     "player_id": "p0076",
+    "source": "fbref",
+    "source_player_id": "eec316d9",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0076",
     "source": "thesportsdb",
     "source_player_id": "34164612",
     "match_method": "search:dob+name",
@@ -3112,6 +3644,13 @@
     "source": "espn",
     "source_player_id": "223042",
     "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0077",
+    "source": "fbref",
+    "source_player_id": "d52cd2a0",
+    "match_method": "match:id",
     "verified": false
   },
   {
@@ -3179,6 +3718,13 @@
   },
   {
     "player_id": "p0079",
+    "source": "fbref",
+    "source_player_id": "aabac768",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0079",
     "source": "thesportsdb",
     "source_player_id": "34277769",
     "match_method": "search:dob+name",
@@ -3209,6 +3755,13 @@
     "player_id": "p0080",
     "source": "espn",
     "source_player_id": "304166",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0080",
+    "source": "fbref",
+    "source_player_id": "f5605252",
     "match_method": "match:name",
     "verified": false
   },
@@ -3249,6 +3802,13 @@
   },
   {
     "player_id": "p0081",
+    "source": "fbref",
+    "source_player_id": "105d36b6",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0081",
     "source": "thesportsdb",
     "source_player_id": "34289556",
     "match_method": "search:dob+name",
@@ -3279,6 +3839,13 @@
     "player_id": "p0082",
     "source": "espn",
     "source_player_id": "316838",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0082",
+    "source": "fbref",
+    "source_player_id": "4b27bb13",
     "match_method": "match:name",
     "verified": false
   },
@@ -3340,6 +3907,13 @@
   },
   {
     "player_id": "p0084",
+    "source": "fbref",
+    "source_player_id": "befd4784",
+    "match_method": "match:id",
+    "verified": false
+  },
+  {
+    "player_id": "p0084",
     "source": "thesportsdb",
     "source_player_id": "34295835",
     "match_method": "search:dob+name",
@@ -3364,6 +3938,13 @@
     "source": "espn",
     "source_player_id": "219661",
     "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0085",
+    "source": "fbref",
+    "source_player_id": "7827a6b3",
+    "match_method": "match:id",
     "verified": false
   },
   {
@@ -3424,6 +4005,13 @@
   },
   {
     "player_id": "p0087",
+    "source": "fbref",
+    "source_player_id": "df4fe2b7",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0087",
     "source": "thesportsdb",
     "source_player_id": "34218452",
     "match_method": "search:dob+name",
@@ -3468,6 +4056,13 @@
     "player_id": "p0089",
     "source": "espn",
     "source_player_id": "400471",
+    "match_method": "match:name",
+    "verified": false
+  },
+  {
+    "player_id": "p0089",
+    "source": "fbref",
+    "source_player_id": "a6cfe54e",
     "match_method": "match:name",
     "verified": false
   },

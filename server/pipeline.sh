@@ -34,8 +34,8 @@ if [ "${ENABLE_TRANSFERMARKT:-0}" = 1 ]; then
 else
   echo "=== fetch_transfermarkt.py skipped (ENABLE_TRANSFERMARKT!=1)"
 fi
-# fetch_fbref.py is off: Cloudflare 403'd every request, here and on GitHub.
-# worldfootballR still reads FBref via its own URL dictionary.
+# FBref blocks automated reads, so its roster pages are saved by hand and imported
+# with import_fbref_rosters.py; nothing here requests them.
 optional fetch_wikidata_players.py
 optional fetch_thesportsdb_players.py
 optional fetch_thesportsdb.py
@@ -60,4 +60,5 @@ optional table_players_wikipedia.py
 optional table_players_transfermarkt.py
 optional table_players_wikidata.py
 optional table_players_thesportsdb.py
+optional table_players_fbref.py
 optional table_player_ids.py

@@ -5,7 +5,7 @@ The image uses `rocker/r-ver`, so worldfootballR installs from prebuilt binaries
 (on the GitHub runner it failed to compile).
 
 Findings from the first test run (2026-09-28), with the same blocks seen from the home IP:
-- **FBref** returns Cloudflare 403s here too, so `fetch_fbref.py` is turned off. worldfootballR now takes its roster from ASA and finds FBref/Transfermarkt URLs through its own player dictionary (`worldfootball_ids.json`). Its FBref reads get 403s as well, so they are opt-in too: `ENABLE_FBREF=1`.
+- **FBref** returns Cloudflare 403s here too, so its roster pages are saved by hand and imported with `import_fbref_rosters.py`. worldfootballR now takes its roster from ASA and finds FBref/Transfermarkt URLs through its own player dictionary (`worldfootball_ids.json`). Its FBref reads get 403s as well, so they are opt-in too: `ENABLE_FBREF=1`.
 - **Transfermarkt**: the API has to be built from source (it isn't on Docker Hub). Its
   stats endpoint returned no rows, and Transfermarkt 403'd the house IP after about 12
   players. Career stats are now **opt-in**, including worldfootballR bios: add `ENABLE_TRANSFERMARKT=1` to the env file below.

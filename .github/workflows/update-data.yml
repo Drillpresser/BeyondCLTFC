@@ -67,8 +67,8 @@ jobs:
         run: python fetch_transfermarkt.py
 
       # --- Best-effort cross-checks --------------------------------------------
-      # fetch_fbref.py is off: Cloudflare 403'd every request from CI and from the
-      # home server. worldfootballR still reads FBref via its own URL dictionary.
+      # FBref blocks automated reads; its roster pages are saved by hand and
+      # imported with import_fbref_rosters.py.
 
       - name: Fetch Wikidata players
         working-directory: scripts
@@ -136,6 +136,7 @@ jobs:
           python table_players_transfermarkt.py
           python table_players_wikidata.py
           python table_players_thesportsdb.py
+          python table_players_fbref.py
           python table_player_ids.py
 
       - name: Stop Transfermarkt API sidecar

@@ -2,7 +2,8 @@
 
 One row per (player_id, source):
   player_id         our id ("p0001", ...; see registry.py)
-  source            "asa", "espn", "apifootball", "transfermarkt", "wikidata", "thesportsdb", ...
+  source            "asa", "espn", "apifootball", "transfermarkt", "wikidata", "thesportsdb",
+                    "fbref", ...
   source_player_id  that provider's id for the player
   match_method      how the link was made (see below)
   verified          True once a person has confirmed the match
@@ -11,6 +12,7 @@ match_method values:
   asa               ASA id of a grandfathered player (verified)
   match:name        linked by reconcile.py, name rule (matching.py)
   match:dob         linked by reconcile.py, unique birth-date fallback
+  match:id          same id on the player's linked Wikidata record (fbref)
   confirmed         single-list player confirmed by hand
   roster:name       on the provider's CLTFC roster, exact normalised name
   roster:dob+name   on the roster, same birth date + a shared name token

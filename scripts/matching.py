@@ -2,13 +2,15 @@
 
 A *candidate* is one source's record of a player on its Charlotte FC list:
   {"source", "source_player_id", "name", "birth_date", "alt_names": [...]}
-(plus optional "alt_birth_dates", for a source that records more than one)
+(plus optional "alt_birth_dates", for a source that records more than one, and
+"birth_year", for a source that only has the year)
 
 Two candidates from different sources are the same person when:
   1. name: every word of the shorter name appears in the longer one
      (accents/case ignored: "Alan Franco" ~ "Alan Steven Franco Palma"),
      and their birth dates don't conflict (both present and different = no).
      A one-word name ("Kerwin") also needs matching birth dates.
+     A year-only source needs the year: without it, a name is not enough.
   2. birth date (fallback): same birth date, and each is the only player with
      that date on its own source's list.
 
@@ -37,11 +39,14 @@ def birth_dates(c: dict) -> set[str]:
 
 def dob_conflict(a: dict, b: dict) -> bool:
     x, y = birth_dates(a), birth_dates(b)
+    for c, dates in ((a, y), (b, x)):
+        if c.get("birth_year") and dates and str(c["birth_year"]) not in {d[:4] for d in dates}:
+            return True
     return bool(x and y and not x & y)
 
 
 def name_match(a: dict, b: dict) -> bool:
-    if dob_conflict(a, b):
+    if dob_conflict(a, b) or any("birth_year" in c and not c["birth_year"] for c in (a, b)):
         return False
     for x in name_sets(a):
         for y in name_sets(b):
@@ -63,12 +68,18 @@ class Grouper:
         self.groups.append({"key": key, "members": list(members), "methods": {}})
 
     def _fits(self, g: dict, c: dict) -> bool:
-        return all(m["source"] != c["source"] for m in g["members"])
+        """No record from this source yet, and c's birth date isn't at odds with
+        every date the group has (a member without a date can't vouch for it)."""
+        dates = {"alt_birth_dates": [d for m in g["members"] for d in birth_dates(m)]}
+        return all(m["source"] != c["source"] for m in g["members"]) and not dob_conflict(c, dates)
 
     def add_by_name(self, c: dict) -> str:
         """Join the single group whose members name-match c; else start a new
         group. Returns "joined", "new" or "ambiguous"."""
         hits = [g for g in self.groups if self._fits(g, c) and any(name_match(c, m) for m in g["members"])]
+        if len(hits) > 1 and (birth_dates(c) or c.get("birth_year")):
+            # An existing player it agrees with beats records still in review.
+            hits = [g for g in hits if g["key"]] or hits
         if len(hits) == 1:
             hits[0]["members"].append(c)
             hits[0]["methods"][(c["source"], c["source_player_id"])] = "match:name"

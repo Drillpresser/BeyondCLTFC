@@ -1,0 +1,1188 @@
+{
+  "2022": [
+    {
+      "id": "53e360bb",
+      "name": "Kristijan Kahlina",
+      "position": "GK",
+      "birth_year": 1992,
+      "nationality": "Croatia"
+    },
+    {
+      "id": "e75f9dba",
+      "name": "George Marks",
+      "position": "GK",
+      "birth_year": 1999,
+      "nationality": "United States"
+    },
+    {
+      "id": "550557e1",
+      "name": "Pablo Sisniega",
+      "position": "GK",
+      "birth_year": 1995,
+      "nationality": "Mexico"
+    },
+    {
+      "id": "d52cd2a0",
+      "name": "Adrian Zendejas",
+      "position": "GK",
+      "birth_year": 1995,
+      "nationality": "Mexico"
+    },
+    {
+      "id": "5c6051ad",
+      "name": "Guzmán Corujo",
+      "position": "DF (CB)",
+      "birth_year": 1996,
+      "nationality": "Uruguay"
+    },
+    {
+      "id": "a67a09fb",
+      "name": "Christian Fuchs",
+      "position": "DF-MF (FB, left)",
+      "birth_year": 1986,
+      "nationality": "Austria"
+    },
+    {
+      "id": "8a062bba",
+      "name": "Anton Walkes",
+      "position": "DF (CB-FB)",
+      "birth_year": 1997,
+      "nationality": "England"
+    },
+    {
+      "id": "2af71023",
+      "name": "Joseph Mora",
+      "position": "DF (FB, left)",
+      "birth_year": 1993,
+      "nationality": "Costa Rica"
+    },
+    {
+      "id": "83cb6e59",
+      "name": "Jaylin Lindsey",
+      "position": "DF (FB, right)",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "7d8ede09",
+      "name": "Harrison Afful",
+      "position": "DF-MF (FB-WM, right)",
+      "birth_year": 1986,
+      "nationality": "Ghana"
+    },
+    {
+      "id": "7efffe65",
+      "name": "Christian Makoun",
+      "position": "DF-MF",
+      "birth_year": 2000,
+      "nationality": "Venezuela"
+    },
+    {
+      "id": "5358009d",
+      "name": "Jan Sobociński",
+      "position": "DF",
+      "birth_year": 1999,
+      "nationality": "Poland"
+    },
+    {
+      "id": "9d83969b",
+      "name": "Adilson Malanda",
+      "position": "DF (CB)",
+      "birth_year": 2001,
+      "nationality": "France"
+    },
+    {
+      "id": "c4041fbc",
+      "name": "Nathan Byrne",
+      "position": "DF-MF (FB-WM, right)",
+      "birth_year": 1992,
+      "nationality": "England"
+    },
+    {
+      "id": "546c2c25",
+      "name": "Adam Armour",
+      "position": "DF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "c09ddc5e",
+      "name": "Koa Santos",
+      "position": "DF (FB, right)",
+      "birth_year": 1999,
+      "nationality": "United States"
+    },
+    {
+      "id": "bd4460b1",
+      "name": "Brandt Bronico",
+      "position": "MF (CM-DM)",
+      "birth_year": 1995,
+      "nationality": "United States"
+    },
+    {
+      "id": "bc307884",
+      "name": "Ben Bender",
+      "position": "MF",
+      "birth_year": 2001,
+      "nationality": "United States"
+    },
+    {
+      "id": "6e98c19f",
+      "name": "Jordy Alcivar",
+      "position": "MF (DM)",
+      "birth_year": 1999,
+      "nationality": "Ecuador"
+    },
+    {
+      "id": "93c92d6c",
+      "name": "Derrick Jones",
+      "position": "MF (DM)",
+      "birth_year": 1997,
+      "nationality": "United States"
+    },
+    {
+      "id": "1f423a54",
+      "name": "Sergio Ruiz",
+      "position": "MF (CM-DM)",
+      "birth_year": 1994,
+      "nationality": "Spain"
+    },
+    {
+      "id": "c76b161b",
+      "name": "Alan Franco",
+      "position": "MF (CM-DM)",
+      "birth_year": 1998,
+      "nationality": "Ecuador"
+    },
+    {
+      "id": "2a9b1a97",
+      "name": "Quinn McNeill",
+      "position": "MF",
+      "birth_year": 1998,
+      "nationality": "United States"
+    },
+    {
+      "id": "6fc57554",
+      "name": "Nuno Santos",
+      "position": "MF (AM)",
+      "birth_year": 1999,
+      "nationality": "Portugal"
+    },
+    {
+      "id": "99a6142d",
+      "name": "Chris Hegardt",
+      "position": "MF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "41723204",
+      "name": "Karol Świderski",
+      "position": "FW-MF",
+      "birth_year": 1997,
+      "nationality": "Poland"
+    },
+    {
+      "id": "078b2c07",
+      "name": "Daniel Armando Ríos",
+      "position": "FW",
+      "birth_year": 1995,
+      "nationality": "Mexico"
+    },
+    {
+      "id": "bd4e3824",
+      "name": "Kamil Jóźwiak",
+      "position": "FW-MF (AM)",
+      "birth_year": 1998,
+      "nationality": "Poland"
+    },
+    {
+      "id": "8ef72983",
+      "name": "McKinze Gaines",
+      "position": "FW-MF",
+      "birth_year": 1998,
+      "nationality": "United States"
+    },
+    {
+      "id": "eec316d9",
+      "name": "Yordy Reyna",
+      "position": "FW-MF",
+      "birth_year": 1993,
+      "nationality": "Peru"
+    },
+    {
+      "id": "8c395868",
+      "name": "Andre Shinyashiki",
+      "position": "FW-MF",
+      "birth_year": 1997,
+      "nationality": "Brazil"
+    },
+    {
+      "id": "bd8ddbd6",
+      "name": "Christian Ortiz",
+      "position": "FW-MF (AM)",
+      "birth_year": 1992,
+      "nationality": "Argentina"
+    },
+    {
+      "id": "758de7b4",
+      "name": "Kerwin Vargas",
+      "position": "FW-MF (AM)",
+      "birth_year": 2002,
+      "nationality": "Colombia"
+    }
+  ],
+  "2023": [
+    {
+      "id": "53e360bb",
+      "name": "Kristijan Kahlina",
+      "position": "GK",
+      "birth_year": 1992,
+      "nationality": "Croatia"
+    },
+    {
+      "id": "e75f9dba",
+      "name": "George Marks",
+      "position": "GK",
+      "birth_year": 1999,
+      "nationality": "United States"
+    },
+    {
+      "id": "550557e1",
+      "name": "Pablo Sisniega",
+      "position": "GK",
+      "birth_year": 1995,
+      "nationality": "Mexico"
+    },
+    {
+      "id": "c4041fbc",
+      "name": "Nathan Byrne",
+      "position": "DF-MF (FB-WM, right)",
+      "birth_year": 1992,
+      "nationality": "England"
+    },
+    {
+      "id": "9d83969b",
+      "name": "Adilson Malanda",
+      "position": "DF (CB)",
+      "birth_year": 2001,
+      "nationality": "France"
+    },
+    {
+      "id": "83cb6e59",
+      "name": "Jaylin Lindsey",
+      "position": "DF (FB, right)",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "4fd77159",
+      "name": "Andrew Privett",
+      "position": "DF (CB)",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "bf547c54",
+      "name": "Bill Tuiloma",
+      "position": "DF-MF (CB-DM-FB)",
+      "birth_year": 1995,
+      "nationality": "New Zealand"
+    },
+    {
+      "id": "7d8ede09",
+      "name": "Harrison Afful",
+      "position": "DF-MF (FB-WM, right)",
+      "birth_year": 1986,
+      "nationality": "Ghana"
+    },
+    {
+      "id": "5358009d",
+      "name": "Jan Sobociński",
+      "position": "DF",
+      "birth_year": 1999,
+      "nationality": "Poland"
+    },
+    {
+      "id": "d75f3980",
+      "name": "Jere Uronen",
+      "position": "DF-MF (CB-FB, left)",
+      "birth_year": 1994,
+      "nationality": "Finland"
+    },
+    {
+      "id": "5c6051ad",
+      "name": "Guzmán Corujo",
+      "position": "DF (CB)",
+      "birth_year": 1996,
+      "nationality": "Uruguay"
+    },
+    {
+      "id": "2af71023",
+      "name": "Joseph Mora",
+      "position": "DF (FB, left)",
+      "birth_year": 1993,
+      "nationality": "Costa Rica"
+    },
+    {
+      "id": "8a6f47ca",
+      "name": "Hamady Diop",
+      "position": "DF",
+      "birth_year": 2002,
+      "nationality": "Senegal"
+    },
+    {
+      "id": "6a2dfa5e",
+      "name": "Jack Neeley",
+      "position": "DF",
+      "birth_year": 2005,
+      "nationality": "United States"
+    },
+    {
+      "id": "39523553",
+      "name": "Nick Scardina",
+      "position": "DF",
+      "birth_year": 2001,
+      "nationality": "United States"
+    },
+    {
+      "id": "bd4460b1",
+      "name": "Brandt Bronico",
+      "position": "MF (CM-DM)",
+      "birth_year": 1995,
+      "nationality": "United States"
+    },
+    {
+      "id": "495945ef",
+      "name": "Ashley Westwood",
+      "position": "MF (CM-DM-WM)",
+      "birth_year": 1990,
+      "nationality": "England"
+    },
+    {
+      "id": "93c92d6c",
+      "name": "Derrick Jones",
+      "position": "MF (DM)",
+      "birth_year": 1997,
+      "nationality": "United States"
+    },
+    {
+      "id": "bc307884",
+      "name": "Ben Bender",
+      "position": "MF",
+      "birth_year": 2001,
+      "nationality": "United States"
+    },
+    {
+      "id": "b1313ec4",
+      "name": "Scott Arfield",
+      "position": "MF (AM-CM-WM)",
+      "birth_year": 1988,
+      "nationality": "Canada"
+    },
+    {
+      "id": "4ca4f601",
+      "name": "Brecht Dejaegere",
+      "position": "MF (AM-CM-DM)",
+      "birth_year": 1991,
+      "nationality": "Belgium"
+    },
+    {
+      "id": "a31a5f0c",
+      "name": "Brandon Cambridge",
+      "position": "MF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "99a6142d",
+      "name": "Chris Hegardt",
+      "position": "MF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "6fc57554",
+      "name": "Nuno Santos",
+      "position": "MF (AM)",
+      "birth_year": 1999,
+      "nationality": "Portugal"
+    },
+    {
+      "id": "befd4784",
+      "name": "David Poręba",
+      "position": "MF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "41723204",
+      "name": "Karol Świderski",
+      "position": "FW-MF",
+      "birth_year": 1997,
+      "nationality": "Poland"
+    },
+    {
+      "id": "a535dbc6",
+      "name": "Enzo Copetti",
+      "position": "FW-MF",
+      "birth_year": 1996,
+      "nationality": "Argentina"
+    },
+    {
+      "id": "bd4e3824",
+      "name": "Kamil Jóźwiak",
+      "position": "FW-MF (AM)",
+      "birth_year": 1998,
+      "nationality": "Poland"
+    },
+    {
+      "id": "758de7b4",
+      "name": "Kerwin Vargas",
+      "position": "FW-MF (AM)",
+      "birth_year": 2002,
+      "nationality": "Colombia"
+    },
+    {
+      "id": "ae34c71d",
+      "name": "Justin Meram",
+      "position": "FW-MF (AM-WM, left)",
+      "birth_year": 1988,
+      "nationality": "Iraq"
+    },
+    {
+      "id": "8ef72983",
+      "name": "McKinze Gaines",
+      "position": "FW-MF",
+      "birth_year": 1998,
+      "nationality": "United States"
+    },
+    {
+      "id": "d987142b",
+      "name": "Patrick Agyemang",
+      "position": "FW",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "8c395868",
+      "name": "Andre Shinyashiki",
+      "position": "FW-MF",
+      "birth_year": 1997,
+      "nationality": "Brazil"
+    },
+    {
+      "id": "4c6409cf",
+      "name": "Vinicius Mello",
+      "position": "FW",
+      "birth_year": 2002,
+      "nationality": "Brazil"
+    }
+  ],
+  "2024": [
+    {
+      "id": "53e360bb",
+      "name": "Kristijan Kahlina",
+      "position": "GK",
+      "birth_year": 1992,
+      "nationality": "Croatia"
+    },
+    {
+      "id": "7fd42a85",
+      "name": "David Bingham",
+      "position": "GK",
+      "birth_year": 1989,
+      "nationality": "United States"
+    },
+    {
+      "id": "f5605252",
+      "name": "Nicholas Holliday",
+      "position": "GK",
+      "birth_year": 2006,
+      "nationality": "United States"
+    },
+    {
+      "id": "e75f9dba",
+      "name": "George Marks",
+      "position": "GK",
+      "birth_year": 1999,
+      "nationality": "United States"
+    },
+    {
+      "id": "aabac768",
+      "name": "Chituru Odunze",
+      "position": "GK",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "9d83969b",
+      "name": "Adilson Malanda",
+      "position": "DF (CB)",
+      "birth_year": 2001,
+      "nationality": "France"
+    },
+    {
+      "id": "c4041fbc",
+      "name": "Nathan Byrne",
+      "position": "DF-MF (FB-WM, right)",
+      "birth_year": 1992,
+      "nationality": "England"
+    },
+    {
+      "id": "4fd77159",
+      "name": "Andrew Privett",
+      "position": "DF (CB)",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "d75f3980",
+      "name": "Jere Uronen",
+      "position": "DF-MF (CB-FB, left)",
+      "birth_year": 1994,
+      "nationality": "Finland"
+    },
+    {
+      "id": "28b40c9c",
+      "name": "Tim Ream",
+      "position": "DF (CB)",
+      "birth_year": 1987,
+      "nationality": "United States"
+    },
+    {
+      "id": "63d989ca",
+      "name": "João Pedro",
+      "position": "DF",
+      "birth_year": 2003,
+      "nationality": "Brazil"
+    },
+    {
+      "id": "83cb6e59",
+      "name": "Jaylin Lindsey",
+      "position": "DF (FB, right)",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "bf547c54",
+      "name": "Bill Tuiloma",
+      "position": "DF-MF (CB-DM-FB)",
+      "birth_year": 1995,
+      "nationality": "New Zealand"
+    },
+    {
+      "id": "39523553",
+      "name": "Nick Scardina",
+      "position": "DF",
+      "birth_year": 2001,
+      "nationality": "United States"
+    },
+    {
+      "id": "8a6f47ca",
+      "name": "Hamady Diop",
+      "position": "DF",
+      "birth_year": 2002,
+      "nationality": "Senegal"
+    },
+    {
+      "id": "105d36b6",
+      "name": "Jahlane Forbes",
+      "position": "DF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "495945ef",
+      "name": "Ashley Westwood",
+      "position": "MF (CM-DM-WM)",
+      "birth_year": 1990,
+      "nationality": "England"
+    },
+    {
+      "id": "bd4460b1",
+      "name": "Brandt Bronico",
+      "position": "MF (CM-DM)",
+      "birth_year": 1995,
+      "nationality": "United States"
+    },
+    {
+      "id": "4d095331",
+      "name": "Djibril Diani",
+      "position": "MF (CM-DM)",
+      "birth_year": 1998,
+      "nationality": "France"
+    },
+    {
+      "id": "7505f7f1",
+      "name": "Iuri Tavares",
+      "position": "MF",
+      "birth_year": 2001,
+      "nationality": "Cape Verde"
+    },
+    {
+      "id": "b40424f1",
+      "name": "Júnior Urso",
+      "position": "MF (AM-CM-DM)",
+      "birth_year": 1989,
+      "nationality": "Brazil"
+    },
+    {
+      "id": "4ca4f601",
+      "name": "Brecht Dejaegere",
+      "position": "MF (AM-CM-DM)",
+      "birth_year": 1991,
+      "nationality": "Belgium"
+    },
+    {
+      "id": "6f546721",
+      "name": "Nikola Petković",
+      "position": "MF",
+      "birth_year": 2003,
+      "nationality": "Serbia"
+    },
+    {
+      "id": "b1313ec4",
+      "name": "Scott Arfield",
+      "position": "MF (AM-CM-WM)",
+      "birth_year": 1988,
+      "nationality": "Canada"
+    },
+    {
+      "id": "bc307884",
+      "name": "Ben Bender",
+      "position": "MF",
+      "birth_year": 2001,
+      "nationality": "United States"
+    },
+    {
+      "id": "a31a5f0c",
+      "name": "Brandon Cambridge",
+      "position": "MF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "758de7b4",
+      "name": "Kerwin Vargas",
+      "position": "FW-MF (AM)",
+      "birth_year": 2002,
+      "nationality": "Colombia"
+    },
+    {
+      "id": "d987142b",
+      "name": "Patrick Agyemang",
+      "position": "FW",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "1339039e",
+      "name": "Liel Abada",
+      "position": "FW-MF (AM, right)",
+      "birth_year": 2001,
+      "nationality": "Israel"
+    },
+    {
+      "id": "41723204",
+      "name": "Karol Świderski",
+      "position": "FW-MF",
+      "birth_year": 1997,
+      "nationality": "Poland"
+    },
+    {
+      "id": "1c59240b",
+      "name": "Pep Biel",
+      "position": "FW-MF (AM)",
+      "birth_year": 1996,
+      "nationality": "Spain"
+    },
+    {
+      "id": "a535dbc6",
+      "name": "Enzo Copetti",
+      "position": "FW-MF",
+      "birth_year": 1996,
+      "nationality": "Argentina"
+    },
+    {
+      "id": "1e78e7c5",
+      "name": "Tyger Smalls",
+      "position": "FW",
+      "birth_year": 2002,
+      "nationality": "England"
+    },
+    {
+      "id": "8b6bfc53",
+      "name": "Jamie Paterson",
+      "position": "FW-MF (AM-WM)",
+      "birth_year": 1991,
+      "nationality": "England"
+    },
+    {
+      "id": "5ea43134",
+      "name": "Nimfasha Berchimas",
+      "position": "FW",
+      "birth_year": 2008,
+      "nationality": "United States"
+    },
+    {
+      "id": "dd97f441",
+      "name": "Idan Markovich",
+      "position": "FW",
+      "birth_year": 2004,
+      "nationality": "Israel"
+    }
+  ],
+  "2025": [
+    {
+      "id": "53e360bb",
+      "name": "Kristijan Kahlina",
+      "position": "GK",
+      "birth_year": 1992,
+      "nationality": "Croatia"
+    },
+    {
+      "id": "7fd42a85",
+      "name": "David Bingham",
+      "position": "GK",
+      "birth_year": 1989,
+      "nationality": "United States"
+    },
+    {
+      "id": "e75f9dba",
+      "name": "George Marks",
+      "position": "GK",
+      "birth_year": 1999,
+      "nationality": "United States"
+    },
+    {
+      "id": "9d83969b",
+      "name": "Adilson Malanda",
+      "position": "DF (CB)",
+      "birth_year": 2001,
+      "nationality": "France"
+    },
+    {
+      "id": "28b40c9c",
+      "name": "Tim Ream",
+      "position": "DF (CB)",
+      "birth_year": 1987,
+      "nationality": "United States"
+    },
+    {
+      "id": "b9459f85",
+      "name": "Jahkeele Marshall-Rutty",
+      "position": "DF-MF (FB)",
+      "birth_year": 2004,
+      "nationality": "Canada"
+    },
+    {
+      "id": "4fd77159",
+      "name": "Andrew Privett",
+      "position": "DF (CB)",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "c4041fbc",
+      "name": "Nathan Byrne",
+      "position": "DF-MF (FB-WM, right)",
+      "birth_year": 1992,
+      "nationality": "England"
+    },
+    {
+      "id": "39523553",
+      "name": "Nick Scardina",
+      "position": "DF",
+      "birth_year": 2001,
+      "nationality": "United States"
+    },
+    {
+      "id": "bf547c54",
+      "name": "Bill Tuiloma",
+      "position": "DF-MF (CB-DM-FB)",
+      "birth_year": 1995,
+      "nationality": "New Zealand"
+    },
+    {
+      "id": "9daeac61",
+      "name": "Souleyman Doumbia",
+      "position": "DF-MF (FB, left)",
+      "birth_year": 1996,
+      "nationality": "Côte d'Ivoire"
+    },
+    {
+      "id": "a105d46a",
+      "name": "Harry Toffolo",
+      "position": "DF-MF (FB, left)",
+      "birth_year": 1995,
+      "nationality": "England"
+    },
+    {
+      "id": "6a2dfa5e",
+      "name": "Jack Neeley",
+      "position": "DF",
+      "birth_year": 2005,
+      "nationality": "United States"
+    },
+    {
+      "id": "105d36b6",
+      "name": "Jahlane Forbes",
+      "position": "DF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "495945ef",
+      "name": "Ashley Westwood",
+      "position": "MF (CM-DM-WM)",
+      "birth_year": 1990,
+      "nationality": "England"
+    },
+    {
+      "id": "bd4460b1",
+      "name": "Brandt Bronico",
+      "position": "MF (CM-DM)",
+      "birth_year": 1995,
+      "nationality": "United States"
+    },
+    {
+      "id": "4d095331",
+      "name": "Djibril Diani",
+      "position": "MF (CM-DM)",
+      "birth_year": 1998,
+      "nationality": "France"
+    },
+    {
+      "id": "e0364352",
+      "name": "Eryk Williamson",
+      "position": "MF (DM)",
+      "birth_year": 1997,
+      "nationality": "United States"
+    },
+    {
+      "id": "6f546721",
+      "name": "Nikola Petković",
+      "position": "MF",
+      "birth_year": 2003,
+      "nationality": "Serbia"
+    },
+    {
+      "id": "7505f7f1",
+      "name": "Iuri Tavares",
+      "position": "MF",
+      "birth_year": 2001,
+      "nationality": "Cape Verde"
+    },
+    {
+      "id": "a31a5f0c",
+      "name": "Brandon Cambridge",
+      "position": "MF",
+      "birth_year": 2002,
+      "nationality": "United States"
+    },
+    {
+      "id": "2569bc7b",
+      "name": "Baye Coulibaly",
+      "position": "MF",
+      "birth_year": 2006,
+      "nationality": "Mali"
+    },
+    {
+      "id": "bc307884",
+      "name": "Ben Bender",
+      "position": "MF",
+      "birth_year": 2001,
+      "nationality": "United States"
+    },
+    {
+      "id": "b2bc3b1f",
+      "name": "Wilfried Zaha",
+      "position": "FW-MF (AM-WM)",
+      "birth_year": 1992,
+      "nationality": "Côte d'Ivoire"
+    },
+    {
+      "id": "1c59240b",
+      "name": "Pep Biel",
+      "position": "FW-MF (AM)",
+      "birth_year": 1996,
+      "nationality": "Spain"
+    },
+    {
+      "id": "758de7b4",
+      "name": "Kerwin Vargas",
+      "position": "FW-MF (AM)",
+      "birth_year": 2002,
+      "nationality": "Colombia"
+    },
+    {
+      "id": "dd97f441",
+      "name": "Idan Markovich",
+      "position": "FW",
+      "birth_year": 2004,
+      "nationality": "Israel"
+    },
+    {
+      "id": "1339039e",
+      "name": "Liel Abada",
+      "position": "FW-MF (AM, right)",
+      "birth_year": 2001,
+      "nationality": "Israel"
+    },
+    {
+      "id": "d987142b",
+      "name": "Patrick Agyemang",
+      "position": "FW",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "1e78e7c5",
+      "name": "Tyger Smalls",
+      "position": "FW",
+      "birth_year": 2002,
+      "nationality": "England"
+    },
+    {
+      "id": "569362ab",
+      "name": "Archie Goodwin",
+      "position": "FW",
+      "birth_year": 2004,
+      "nationality": "Australia"
+    },
+    {
+      "id": "5ea43134",
+      "name": "Nimfasha Berchimas",
+      "position": "FW",
+      "birth_year": 2008,
+      "nationality": "United States"
+    }
+  ],
+  "2026": [
+    {
+      "id": "53e360bb",
+      "name": "Kristijan Kahlina",
+      "position": "GK",
+      "birth_year": 1992,
+      "nationality": "Croatia"
+    },
+    {
+      "id": "7827a6b3",
+      "name": "Tyler Miller",
+      "position": "GK",
+      "birth_year": 1993,
+      "nationality": "United States"
+    },
+    {
+      "id": "4b27bb13",
+      "name": "Isaac Walker",
+      "position": "GK",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "c4041fbc",
+      "name": "Nathan Byrne",
+      "position": "DF-MF (FB-WM, right)",
+      "birth_year": 1992,
+      "nationality": "England"
+    },
+    {
+      "id": "65bf5126",
+      "name": "Morrison Agyemang",
+      "position": "DF (CB)",
+      "birth_year": null,
+      "nationality": "Ghana"
+    },
+    {
+      "id": "28b40c9c",
+      "name": "Tim Ream",
+      "position": "DF (CB)",
+      "birth_year": 1987,
+      "nationality": "United States"
+    },
+    {
+      "id": "23c75879",
+      "name": "Henry Kessler",
+      "position": "DF (CB)",
+      "birth_year": 1998,
+      "nationality": "United States"
+    },
+    {
+      "id": "1c341b14",
+      "name": "David Schnegg",
+      "position": "DF-MF (FB, left)",
+      "birth_year": 1998,
+      "nationality": "Austria"
+    },
+    {
+      "id": "a105d46a",
+      "name": "Harry Toffolo",
+      "position": "DF-MF (FB, left)",
+      "birth_year": 1995,
+      "nationality": "England"
+    },
+    {
+      "id": "488c230c",
+      "name": "Will Cleary",
+      "position": "DF",
+      "birth_year": 2003,
+      "nationality": "United States"
+    },
+    {
+      "id": "4fd77159",
+      "name": "Andrew Privett",
+      "position": "DF (CB)",
+      "birth_year": 2000,
+      "nationality": "United States"
+    },
+    {
+      "id": "6a2dfa5e",
+      "name": "Jack Neeley",
+      "position": "DF",
+      "birth_year": 2005,
+      "nationality": "United States"
+    },
+    {
+      "id": "a6cfe54e",
+      "name": "Andrew Johnson",
+      "position": "DF",
+      "birth_year": 2004,
+      "nationality": "Saint Vincent and the Grenadines"
+    },
+    {
+      "id": "495945ef",
+      "name": "Ashley Westwood",
+      "position": "MF (CM-DM-WM)",
+      "birth_year": 1990,
+      "nationality": "England"
+    },
+    {
+      "id": "4d095331",
+      "name": "Djibril Diani",
+      "position": "MF (CM-DM)",
+      "birth_year": 1998,
+      "nationality": "France"
+    },
+    {
+      "id": "e9241b40",
+      "name": "Luca de la Torre",
+      "position": "MF (CM)",
+      "birth_year": 1998,
+      "nationality": "United States"
+    },
+    {
+      "id": "bd4460b1",
+      "name": "Brandt Bronico",
+      "position": "MF (CM-DM)",
+      "birth_year": 1995,
+      "nationality": "United States"
+    },
+    {
+      "id": "033672ed",
+      "name": "Rodolfo Aloko",
+      "position": "MF",
+      "birth_year": 2006,
+      "nationality": "Benin"
+    },
+    {
+      "id": "604300bc",
+      "name": "Aron John",
+      "position": "MF",
+      "birth_year": 2006,
+      "nationality": "United States"
+    },
+    {
+      "id": "02b29014",
+      "name": "Abdoulaye Doucouré",
+      "position": "MF (AM-CM-DM)",
+      "birth_year": 1993,
+      "nationality": "Mali"
+    },
+    {
+      "id": "2569bc7b",
+      "name": "Baye Coulibaly",
+      "position": "MF",
+      "birth_year": 2006,
+      "nationality": "Mali"
+    },
+    {
+      "id": "1c59240b",
+      "name": "Pep Biel",
+      "position": "FW-MF (AM)",
+      "birth_year": 1996,
+      "nationality": "Spain"
+    },
+    {
+      "id": "dd97f441",
+      "name": "Idan Markovich",
+      "position": "FW",
+      "birth_year": 2004,
+      "nationality": "Israel"
+    },
+    {
+      "id": "1339039e",
+      "name": "Liel Abada",
+      "position": "FW-MF (AM, right)",
+      "birth_year": 2001,
+      "nationality": "Israel"
+    },
+    {
+      "id": "b2bc3b1f",
+      "name": "Wilfried Zaha",
+      "position": "FW-MF (AM-WM)",
+      "birth_year": 1992,
+      "nationality": "Côte d'Ivoire"
+    },
+    {
+      "id": "2b16cb1a",
+      "name": "Allan Saint-Maximin",
+      "position": "FW-MF (AM-WM)",
+      "birth_year": 1997,
+      "nationality": "France"
+    },
+    {
+      "id": "758de7b4",
+      "name": "Kerwin Vargas",
+      "position": "FW-MF (AM)",
+      "birth_year": 2002,
+      "nationality": "Colombia"
+    },
+    {
+      "id": "569362ab",
+      "name": "Archie Goodwin",
+      "position": "FW",
+      "birth_year": 2004,
+      "nationality": "Australia"
+    },
+    {
+      "id": "1e78e7c5",
+      "name": "Tyger Smalls",
+      "position": "FW",
+      "birth_year": 2002,
+      "nationality": "England"
+    },
+    {
+      "id": "5ea43134",
+      "name": "Nimfasha Berchimas",
+      "position": "FW",
+      "birth_year": 2008,
+      "nationality": "United States"
+    },
+    {
+      "id": "8084b4ec",
+      "name": "Nathan Richmond",
+      "position": "FW",
+      "birth_year": 2004,
+      "nationality": "United States"
+    },
+    {
+      "id": "df4fe2b7",
+      "name": "Hugo Mbongue",
+      "position": "FW",
+      "birth_year": 2004,
+      "nationality": "Canada"
+    }
+  ]
+}

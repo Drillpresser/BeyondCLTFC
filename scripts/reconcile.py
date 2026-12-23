@@ -6,13 +6,15 @@ Each source contributes one list (data/raw/*):
   apifootball  apifootball_pool.json    CLTFC team-season squads
   transfermarkt  transfermarkt_squads.json  CLTFC season squad lists
   wikidata     wikidata_players.json    players with CLTFC among their teams
+  fbref        fbref_rosters.json       CLTFC roster pages (saved by hand)
 
 Rule:
   - On 2+ sources' lists      -> added to the registry (status "auto").
   - On exactly 1 list         -> logged + queued in data/tables/player_review.json
                                   for you to confirm or reject.
   - Already a player          -> any newly found source ids are linked (unverified).
-Matching uses matching.py (name rule, then unique birth date). Verified links
+Matching uses matching.py (name rule, then unique birth date). FBref is matched
+first by the FBref id on a player's linked Wikidata record. Verified links
 and rejected review entries are never touched.
 
 Usage:
@@ -30,11 +32,11 @@ from datetime import date
 import config
 import registry
 import source_ids
-from matching import Grouper, name_match, tokens
+from matching import Grouper, dob_conflict, name_match, tokens
 
 REVIEW_PATH = config.DATA_DIR / "tables" / "player_review.json"
 # Which source's name/birth date wins for a brand-new player.
-NAME_PRECEDENCE = ("asa", "espn", "apifootball", "transfermarkt", "wikidata")
+NAME_PRECEDENCE = ("asa", "espn", "apifootball", "transfermarkt", "wikidata", "fbref")
 
 
 def load_json(path, default):
@@ -71,6 +73,15 @@ def source_lists() -> dict[str, list[dict]]:
     ]
     if wikidata:
         lists["wikidata"] = wikidata
+    rosters: dict[str, dict] = {}
+    for season, squad in sorted(load_json(config.RAW_DIR / "fbref_rosters.json", {}).items()):
+        for p in squad:
+            c = rosters.setdefault(p["id"], {
+                "source": "fbref", "source_player_id": p["id"], "name": p["name"], "birth_date": None,
+                "birth_year": p["birth_year"], "alt_names": [], "seasons": []})
+            c["seasons"].append(int(season))
+    if rosters:
+        lists["fbref"] = list(rosters.values())
     return lists
 
 
@@ -82,6 +93,18 @@ def other_names(ids: list[dict]) -> dict[str, list[str]]:
     for r in ids:
         out.setdefault(r["player_id"], []).extend(n for n in names.get((r["source"], r["source_player_id"]), []) if n)
     return out
+
+
+def fbref_id_matches(cands: list[dict], players: list[dict], ids: list[dict]) -> list[tuple[str, dict]]:
+    """(player_id, candidate) where the player's linked Wikidata record has the
+    candidate's FBref id and the birth years agree."""
+    wikidata = load_json(config.RAW_DIR / "wikidata_players.json", {})
+    links, done = source_ids.index(ids, "wikidata"), source_ids.index(ids, "fbref")
+    owner = {f: p for p in players if p["player_id"] in links and p["player_id"] not in done
+             for f in wikidata.get(links[p["player_id"]]["source_player_id"], {}).get("fbref_id", [])}
+    taken = {r["source_player_id"] for r in done.values()}
+    return [(owner[i]["player_id"], c) for c in cands
+            if (i := c["source_player_id"]) in owner and i not in taken and not dob_conflict(c, owner[i])]
 
 
 def load_review() -> list[dict]:
@@ -152,6 +175,11 @@ def reconcile() -> None:
     decided = {(r["source"], r["source_player_id"]): r.get("decision") for r in review}
 
     print("Reconciling Charlotte FC lists: " + ", ".join(f"{s} {len(c)}" for s, c in lists.items()))
+    linked_new, added, pending = [], [], []
+    for pid, c in fbref_id_matches(lists.get("fbref", []), players, ids):
+        if decided.get(("fbref", c["source_player_id"])) != "reject":
+            source_ids.upsert(ids, pid, "fbref", c["source_player_id"], "match:id")
+            linked_new.append((pid, c))
     by_ref = {(c["source"], c["source_player_id"]): c for cands in lists.values() for c in cands}
     linked = {(r["source"], r["source_player_id"]): r["player_id"] for r in ids}
 
@@ -176,7 +204,6 @@ def reconcile() -> None:
             grouper.add_by_name(c)
     grouper.merge_by_dob(lists)
 
-    linked_new, added, pending = [], [], []
     review_index = {(r["source"], r["source_player_id"]): r for r in review}
     for g in grouper.groups:
         members = [m for m in g["members"] if m["source"] != "registry"]
@@ -217,6 +244,8 @@ def reconcile() -> None:
             "birth_date": m.get("birth_date"), "seasons": m.get("seasons") or [],
             "first_seen": today, "decision": None,
         })
+        if m.get("birth_year"):
+            entry["birth_year"] = m["birth_year"]
         entry["seasons"] = sorted(set(entry.get("seasons") or []) | set(m.get("seasons") or []))
         entry["ambiguous"] = bool(g.get("ambiguous")) or None
         if entry["ambiguous"] is None:
@@ -225,7 +254,8 @@ def reconcile() -> None:
 
     registry.save(players)
     source_ids.save(ids)
-    save_review(list(review_index.values()))
+    done = {(r["source"], r["source_player_id"]) for r in ids}
+    save_review([r for ref, r in review_index.items() if ref not in done])
 
     for pid, m in linked_new:
         print(f"  linked  {pid} <- {m['source']}:{m['source_player_id']} ({m['name']})")
@@ -235,7 +265,7 @@ def reconcile() -> None:
     for e in pending:
         flag = " (ambiguous)" if e.get("ambiguous") else ""
         print(f"  ONE LIST {e['source']}:{e['source_player_id']} {e['name']} "
-              f"b.{e.get('birth_date')} seasons {e['seasons']}{flag}"
+              f"b.{e.get('birth_date') or e.get('birth_year')} seasons {e['seasons']}{flag}"
               f"{' — pending review' if not e.get('decision') else ''}")
     print(f"Reconcile: {len(players)} players, {len(added)} added, {len(linked_new)} links, "
           f"{len(pending)} on one list only.")

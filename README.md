@@ -22,7 +22,7 @@ scheduled commit is a snapshot, so **git history is the time series** — no dat
 | [API-FOOTBALL](https://www.api-football.com) | Sanctioned MLS/Liga MX/Europe per-season backstop | REST API (free key, 100 req/day) |
 | [worldfootballR](https://github.com/JaseZiv/worldfootballR) | Independent FBref + Transfermarkt cross-read (R) | R package via `Rscript` |
 | [ESPN](https://www.espn.com/soccer/) | Per-competition season stats (apps, starts, minutes, goals, assists, cards, GK) + bio/headshot | Unofficial public JSON API (no key) |
-| [FBref](https://fbref.com) | Extra career context (apps, goals, minutes), best-effort | Scraped player pages (`curl_cffi`) |
+| [FBref](https://fbref.com) | Charlotte FC rosters: name, position, birth year, nationality | Roster pages saved by hand from a browser |
 
 > **Aggregation, on purpose.** This project deliberately pulls the *same* facts
 > (per-season apps/goals/minutes, bio, club tenure) from several independent
@@ -64,8 +64,8 @@ fill gaps for academy/fringe players. Every source except ASA/Wikipedia/build is
 >   on an exact birth-date match). Coverage is strong for MLS/USL/major European leagues and
 >   cups, shallow for academy years. ESPN sometimes **merges namesakes under one id** (e.g.
 >   two Ashley Westwoods) — rows before age 15 are dropped; any other overlap stays visible.
-> - **FBref** sits behind Cloudflare and is frequently **403-blocked** from datacenter IPs
->   even with `curl_cffi`. With xG removed it's demoted to a best-effort cross-check.
+> - **FBref** blocks automated reads, so nothing here requests it. When the roster changes,
+>   save the season's roster page from a browser and run `import_fbref_rosters.py` on it.
 
 ## Layout
 
@@ -84,7 +84,7 @@ scripts/                 Python fetch + build pipeline
   fetch_apifootball.py   API-FOOTBALL   -> data/raw/apifootball.json (needs APIFOOTBALL_KEY; ids in data/tables/player_source_ids.json)
   fetch_espn.py          ESPN           -> data/raw/espn.json (unofficial API, no key)
   fetch_worldfootball.py → fetch_worldfootball.R -> data/raw/worldfootball.json (needs R)
-  fetch_fbref.py         FBref          -> data/raw/fbref_careers.json (best-effort)
+  import_fbref_rosters.py  saved FBref roster pages -> data/raw/fbref_rosters.json (by hand)
   build_players.py       merge raw      -> data/players.json (site consumes this)
 data/                    committed JSON output (the "database")
   raw/                   per-source raw pulls
@@ -117,7 +117,7 @@ python fetch_transfermarkt.py            # uses TRANSFERMARKT_API (default local
 APIFOOTBALL_KEY=xxx python fetch_apifootball.py   # sanctioned API; free key, 100 req/day
 python fetch_espn.py                     # unofficial ESPN API; no key
 python fetch_worldfootball.py            # needs R + install.packages(c("worldfootballR","jsonlite"))
-python fetch_fbref.py                    # best-effort; may be Cloudflare-blocked
+python import_fbref_rosters.py page.html # FBref roster pages saved from a browser
 
 python build_players.py       # merges whatever raw files are present
 
@@ -141,7 +141,7 @@ Players have our own ids (`p0001`, …) in `data/tables/players.json`; each sour
 for them is in `data/tables/player_source_ids.json`, with a one-row-per-player view of all
 ids in `data/tables/player_ids.json` (generated; updated whenever a match is saved). Every refresh, each source saves
 its **Charlotte FC list** (ASA: players with CLTFC minutes; ESPN: season rosters;
-API-FOOTBALL: team-season squads; Transfermarkt: season squad lists; Wikidata: players with CLTFC among their teams) and `scripts/reconcile.py` matches them with
+API-FOOTBALL: team-season squads; Transfermarkt: season squad lists; Wikidata: players with CLTFC among their teams; FBref: saved roster pages) and `scripts/reconcile.py` matches them with
 `scripts/matching.py` (name, then unique birth date):
 
 - on **2+ lists** → added automatically (`status: auto`);

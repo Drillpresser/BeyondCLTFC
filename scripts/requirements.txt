@@ -1,7 +1,7 @@
 # Pinned loosely; the GitHub Action runs on Python 3.12 for wheel availability.
 itscalledsoccer>=0.3.0,<2.2  # official ASA API client; 2.3 returns polars DataFrames, fetch_asa.py expects pandas
 soccerdata>=1.8.0          # FBref / Understat / etc. scraper with caching + throttling
-curl_cffi>=0.7.0           # browser TLS impersonation to get past FBref's Cloudflare
+curl_cffi>=0.7.0           # browser TLS impersonation (fetch_wikipedia.py)
 requests>=2.31.0           # Wikidata / TheSportsDB / Transfermarkt-API / API-FOOTBALL clients
 beautifulsoup4>=4.12.0     # FBref search-result parsing
 lxml>=5.0.0                # fast parser backend for bs4 / pandas.read_html
