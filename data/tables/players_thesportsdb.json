@@ -825,6 +825,21 @@
     "transfermarkt_id": "320747"
   },
   {
+    "thesportsdb_id": "34218411",
+    "name": "Hamady Diop",
+    "birth_date": "2001-12-26",
+    "nationality": "Senegal",
+    "position": "Left-Back",
+    "height_cm": 183,
+    "weight_kg": 84.0,
+    "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/9yxkr01785405969.png",
+    "status": "Active",
+    "espn_id": "316138",
+    "wikidata_id": "Q115791843",
+    "apifootball_id": "406707",
+    "transfermarkt_id": null
+  },
+  {
     "thesportsdb_id": "34218452",
     "name": "Hugo-Hilaire Mbongue Mbongue",
     "birth_date": "2004-07-27",

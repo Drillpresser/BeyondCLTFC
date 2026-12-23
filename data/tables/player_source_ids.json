@@ -623,6 +623,13 @@
     "verified": false
   },
   {
+    "player_id": "p0013",
+    "source": "wikidata",
+    "source_player_id": "Q110537408",
+    "match_method": "manual",
+    "verified": true
+  },
+  {
     "player_id": "p0014",
     "source": "apifootball",
     "source_player_id": "51236",
@@ -1475,6 +1482,13 @@
     "source_player_id": "8a6f47ca",
     "match_method": "match:id",
     "verified": false
+  },
+  {
+    "player_id": "p0031",
+    "source": "thesportsdb",
+    "source_player_id": "34218411",
+    "match_method": "manual",
+    "verified": true
   },
   {
     "player_id": "p0031",
@@ -4023,6 +4037,13 @@
     "source_player_id": "895650",
     "match_method": "match:name",
     "verified": false
+  },
+  {
+    "player_id": "p0087",
+    "source": "wikidata",
+    "source_player_id": "Q106950320",
+    "match_method": "manual",
+    "verified": true
   },
   {
     "player_id": "p0088",

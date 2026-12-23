@@ -174,12 +174,12 @@
     "espn_id": "288060",
     "apifootball_id": "351568",
     "transfermarkt_id": "972143",
-    "wikidata_id": null,
+    "wikidata_id": "Q110537408",
     "thesportsdb_id": "34287728",
     "fbref_id": "bc307884",
-    "wikipedia_title": null,
-    "mls_id": null,
-    "sofascore_id": null
+    "wikipedia_title": "Ben Bender",
+    "mls_id": "benjamin-bender",
+    "sofascore_id": "982691"
   },
   {
     "player_id": "p0014",
@@ -427,7 +427,7 @@
     "apifootball_id": "406707",
     "transfermarkt_id": "1089203",
     "wikidata_id": "Q115791843",
-    "thesportsdb_id": null,
+    "thesportsdb_id": "34218411",
     "fbref_id": "8a6f47ca",
     "wikipedia_title": "Hamady Diop",
     "mls_id": "hamady-diop",
@@ -1210,11 +1210,11 @@
     "espn_id": "319427",
     "apifootball_id": null,
     "transfermarkt_id": "895650",
-    "wikidata_id": null,
+    "wikidata_id": "Q106950320",
     "thesportsdb_id": "34218452",
     "fbref_id": "df4fe2b7",
-    "wikipedia_title": null,
-    "mls_id": null,
+    "wikipedia_title": "Hugo Mbongue",
+    "mls_id": "hugo-mbongue",
     "sofascore_id": null
   },
   {
