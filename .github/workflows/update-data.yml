@@ -136,6 +136,7 @@ jobs:
           python table_players_transfermarkt.py
           python table_players_wikidata.py
           python table_players_thesportsdb.py
+          python table_player_ids.py
 
       - name: Stop Transfermarkt API sidecar
         if: always()

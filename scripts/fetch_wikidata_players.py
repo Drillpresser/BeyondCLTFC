@@ -72,6 +72,8 @@ def details(qids: list[str]) -> dict[str, dict]:
              '{ ?p skos:altLabel ?v. FILTER(LANG(?v) IN ("en", "mul")) BIND("aliases" AS ?f) }',
              f'{{ {BIRTH_DATE} BIND("birth_date" AS ?f) }}',
              f'{{ {HEIGHT} BIND("height_m" AS ?f) }}']
+    parts.append('{ ?a schema:about ?p; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?v. '
+                 'BIND("wikipedia_title" AS ?f) }')
     parts += [f'{{ ?p wdt:{prop} ?i. ?i rdfs:label ?v. FILTER(LANG(?v)="en") BIND("{f}" AS ?f) }}'
               for f, prop in ITEMS.items()]
     parts += [f'{{ ?p wdt:{prop} ?v. BIND("{f}" AS ?f) }}' for f, prop in VALUES.items()]

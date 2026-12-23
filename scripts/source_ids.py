@@ -22,6 +22,7 @@ Fetchers never overwrite a verified row; if they find a different id for a
 verified player they print a warning and keep the verified one.
 
 File: data/tables/player_source_ids.json (sorted, byte-stable).
+Saving also rebuilds player_ids.json, the one-row-per-player view.
 """
 from __future__ import annotations
 
@@ -40,6 +41,8 @@ def save(rows: list[dict]) -> None:
     PATH.parent.mkdir(parents=True, exist_ok=True)
     rows = sorted(rows, key=lambda r: (r["player_id"], r["source"]))
     PATH.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    import table_player_ids  # it reads this module
+    table_player_ids.write()
 
 
 def index(rows: list[dict], source: str) -> dict[str, dict]:

@@ -60,3 +60,4 @@ optional table_players_wikipedia.py
 optional table_players_transfermarkt.py
 optional table_players_wikidata.py
 optional table_players_thesportsdb.py
+optional table_player_ids.py

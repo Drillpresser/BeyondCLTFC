@@ -138,7 +138,8 @@ site fetches `./data/players.json` in both dev and prod.
 ## Who counts as a player (registry + reconcile)
 
 Players have our own ids (`p0001`, …) in `data/tables/players.json`; each source's id
-for them is in `data/tables/player_source_ids.json`. Every refresh, each source saves
+for them is in `data/tables/player_source_ids.json`, with a one-row-per-player view of all
+ids in `data/tables/player_ids.json` (generated; updated whenever a match is saved). Every refresh, each source saves
 its **Charlotte FC list** (ASA: players with CLTFC minutes; ESPN: season rosters;
 API-FOOTBALL: team-season squads; Transfermarkt: season squad lists; Wikidata: players with CLTFC among their teams) and `scripts/reconcile.py` matches them with
 `scripts/matching.py` (name, then unique birth date):
