@@ -62,3 +62,5 @@ optional table_players_wikidata.py
 optional table_players_thesportsdb.py
 optional table_players_fbref.py
 optional table_player_ids.py
+# Fill-only: adds new players and fills blanks, never changes a set value.
+optional table_players_combined.py

@@ -139,7 +139,8 @@ site fetches `./data/players.json` in both dev and prod.
 
 Players have our own ids (`p0001`, …) in `data/tables/players.json`; each source's id
 for them is in `data/tables/player_source_ids.json`, with a one-row-per-player view of all
-ids in `data/tables/player_ids.json` (generated; updated whenever a match is saved). Every refresh, each source saves
+ids in `data/tables/player_ids.json` (generated; updated whenever a match is saved). The best value for each
+field is in `data/tables/players_combined.json`; set values are never overwritten, so correct one by editing it. Every refresh, each source saves
 its **Charlotte FC list** (ASA: players with CLTFC minutes; ESPN: season rosters;
 API-FOOTBALL: team-season squads; Transfermarkt: season squad lists; Wikidata: players with CLTFC among their teams; FBref: saved roster pages) and `scripts/reconcile.py` matches them with
 `scripts/matching.py` (name, then unique birth date):

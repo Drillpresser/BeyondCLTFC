@@ -1,0 +1,892 @@
+[
+  {
+    "player_id": "p0001",
+    "name": "Abdoulaye Doucouré",
+    "birth_date": "1993-01-01",
+    "nationality": "Mali",
+    "position": "MF",
+    "height_cm": 183,
+    "weight_kg": 73.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/127187-1793369019.jpg"
+  },
+  {
+    "player_id": "p0002",
+    "name": "Adam Armour",
+    "birth_date": "2002-09-27",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 178,
+    "weight_kg": 72.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/627199-1678037074.jpg"
+  },
+  {
+    "player_id": "p0003",
+    "name": "Adilson Malanda",
+    "birth_date": "2001-10-29",
+    "nationality": "France",
+    "position": "DF",
+    "height_cm": 185,
+    "weight_kg": 73.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/847772-1740509726.jpg"
+  },
+  {
+    "player_id": "p0004",
+    "name": "Alan Steven Franco",
+    "birth_date": "1998-08-21",
+    "nationality": "Ecuador",
+    "position": "MF",
+    "height_cm": 175,
+    "weight_kg": 70.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/400960-1719230549.jpg"
+  },
+  {
+    "player_id": "p0005",
+    "name": "Allan Saint-Maximin",
+    "birth_date": "1997-03-12",
+    "nationality": "France",
+    "position": "MF",
+    "height_cm": 173,
+    "weight_kg": 67.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/272642-1789802189.jpg"
+  },
+  {
+    "player_id": "p0006",
+    "name": "Andre Shinyashiki",
+    "birth_date": "1997-06-11",
+    "nationality": "Brazil",
+    "position": "FW",
+    "height_cm": 175,
+    "weight_kg": 68.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/636331-1754148552.png"
+  },
+  {
+    "player_id": "p0007",
+    "name": "Andrew Privett",
+    "birth_date": "2000-08-02",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 185,
+    "weight_kg": 78.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1112735-1771611789.jpg"
+  },
+  {
+    "player_id": "p0008",
+    "name": "Anton Walkes",
+    "birth_date": "1997-02-08",
+    "nationality": "England",
+    "position": "DF",
+    "height_cm": 187,
+    "weight_kg": 82.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/307763-1674138654.jpg"
+  },
+  {
+    "player_id": "p0009",
+    "name": "Archie Goodwin",
+    "birth_date": "2004-11-07",
+    "nationality": "Australia",
+    "position": "FW",
+    "height_cm": 181,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/865590-1757580620.jpg"
+  },
+  {
+    "player_id": "p0010",
+    "name": "Aron John",
+    "birth_date": "2006-04-03",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": null,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1140229-1774702598.jpg"
+  },
+  {
+    "player_id": "p0011",
+    "name": "Ashley Westwood",
+    "birth_date": "1990-04-01",
+    "nationality": "England",
+    "position": "MF",
+    "height_cm": 175,
+    "weight_kg": 79.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/91317-1771612263.jpg"
+  },
+  {
+    "player_id": "p0012",
+    "name": "Baye Coulibaly",
+    "birth_date": "2006-01-08",
+    "nationality": "Mali",
+    "position": "MF",
+    "height_cm": 183,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1132631-1771611505.jpg"
+  },
+  {
+    "player_id": "p0013",
+    "name": "Ben Bender",
+    "birth_date": "2001-03-07",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 183,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/972143-1771713637.jpg"
+  },
+  {
+    "player_id": "p0014",
+    "name": "Bill Tuiloma",
+    "birth_date": "1995-03-27",
+    "nationality": "New Zealand",
+    "position": "DF",
+    "height_cm": 182,
+    "weight_kg": 78.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/172333-1740594362.jpg"
+  },
+  {
+    "player_id": "p0015",
+    "name": "Brandon Cambridge",
+    "birth_date": "2002-02-09",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 183,
+    "weight_kg": 79.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1089531-1740509580.jpg"
+  },
+  {
+    "player_id": "p0016",
+    "name": "Brandt Bronico",
+    "birth_date": "1995-06-20",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 174,
+    "weight_kg": 69.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/271183-1771611367.jpg"
+  },
+  {
+    "player_id": "p0017",
+    "name": "Brecht Dejaegere",
+    "birth_date": "1991-05-29",
+    "nationality": "Belgium",
+    "position": "MF",
+    "height_cm": 173,
+    "weight_kg": 71.2,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/159098-1709368362.jpg"
+  },
+  {
+    "player_id": "p0018",
+    "name": "Christian Fuchs",
+    "birth_date": "1986-04-07",
+    "nationality": "Austria",
+    "position": "DF",
+    "height_cm": 187,
+    "weight_kg": 88.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/6636-1646522420.jpg"
+  },
+  {
+    "player_id": "p0019",
+    "name": "Christian Makoun",
+    "birth_date": "2000-03-05",
+    "nationality": "Venezuela",
+    "position": "DF",
+    "height_cm": 185,
+    "weight_kg": 73.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/463667-1754077287.png"
+  },
+  {
+    "player_id": "p0020",
+    "name": "Christian Ortíz",
+    "birth_date": "1992-08-20",
+    "nationality": "Argentina",
+    "position": "MF",
+    "height_cm": 170,
+    "weight_kg": 69.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/126239-1646522984.jpg"
+  },
+  {
+    "player_id": "p0021",
+    "name": "Christopher Hegardt",
+    "birth_date": "2002-01-06",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 175,
+    "weight_kg": 69.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/693378-1678037540.jpg"
+  },
+  {
+    "player_id": "p0022",
+    "name": "Daniel Ríos",
+    "birth_date": "1995-02-22",
+    "nationality": "Mexico",
+    "position": "FW",
+    "height_cm": 185,
+    "weight_kg": 83.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/325603-1771707541.jpg"
+  },
+  {
+    "player_id": "p0023",
+    "name": "David Bingham",
+    "birth_date": "1989-10-19",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 188,
+    "weight_kg": 83.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/176157-1740509425.jpg"
+  },
+  {
+    "player_id": "p0024",
+    "name": "David Schnegg",
+    "birth_date": "1998-09-29",
+    "nationality": "Austria",
+    "position": "DF",
+    "height_cm": 185,
+    "weight_kg": 73.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/378260-1771611887.jpg"
+  },
+  {
+    "player_id": "p0025",
+    "name": "Derrick Jones",
+    "birth_date": "1997-03-03",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 193,
+    "weight_kg": 79.8,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/411554-1740675789.jpg"
+  },
+  {
+    "player_id": "p0026",
+    "name": "Djibril Diani",
+    "birth_date": "1998-02-11",
+    "nationality": "France",
+    "position": "MF",
+    "height_cm": 195,
+    "weight_kg": 74.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/354335-1771611597.jpg"
+  },
+  {
+    "player_id": "p0027",
+    "name": "Enzo Copetti",
+    "birth_date": "1996-01-16",
+    "nationality": "Argentina",
+    "position": "FW",
+    "height_cm": 180,
+    "weight_kg": 73.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/504254-1742571191.png"
+  },
+  {
+    "player_id": "p0028",
+    "name": "Eryk Williamson",
+    "birth_date": "1997-06-11",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 175,
+    "weight_kg": 77.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/349706-1740594526.jpg"
+  },
+  {
+    "player_id": "p0029",
+    "name": "George Marks",
+    "birth_date": "1999-11-10",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 185,
+    "weight_kg": 74.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/497142-1771714037.jpg"
+  },
+  {
+    "player_id": "p0030",
+    "name": "Guzmán Corujo",
+    "birth_date": "1996-08-02",
+    "nationality": "Uruguay",
+    "position": "DF",
+    "height_cm": 189,
+    "weight_kg": 84.8,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/486210-1770562186.jpg"
+  },
+  {
+    "player_id": "p0031",
+    "name": "Hamady Diop",
+    "birth_date": "2002-06-06",
+    "nationality": "Senegal",
+    "position": "DF",
+    "height_cm": 183,
+    "weight_kg": 83.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1089203-1741027052.jpg"
+  },
+  {
+    "player_id": "p0032",
+    "name": "Harrison Afful",
+    "birth_date": "1986-07-24",
+    "nationality": "Ghana",
+    "position": "DF",
+    "height_cm": 169,
+    "weight_kg": 67.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/65830-1678036980.jpg"
+  },
+  {
+    "player_id": "p0033",
+    "name": "Harry Toffolo",
+    "birth_date": "1995-08-19",
+    "nationality": "England",
+    "position": "DF",
+    "height_cm": 183,
+    "weight_kg": 71.2,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/198516-1771612013.jpg"
+  },
+  {
+    "player_id": "p0034",
+    "name": "Henry Kessler",
+    "birth_date": "1998-06-25",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 193,
+    "weight_kg": 83.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/638732-1774702367.jpg"
+  },
+  {
+    "player_id": "p0035",
+    "name": "Idan Toklomati",
+    "birth_date": "2004-08-09",
+    "nationality": "Israel",
+    "position": "FW",
+    "height_cm": 183,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/950443-1771612171.jpg"
+  },
+  {
+    "player_id": "p0036",
+    "name": "Iuri Tavares",
+    "birth_date": "2001-03-08",
+    "nationality": "Cape Verde",
+    "position": "FW",
+    "height_cm": 191,
+    "weight_kg": 73.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/549016-1790404839.png"
+  },
+  {
+    "player_id": "p0037",
+    "name": "Jack Neeley",
+    "birth_date": "2005-03-11",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 185,
+    "weight_kg": 77.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1122714-1771611733.jpg"
+  },
+  {
+    "player_id": "p0038",
+    "name": "Jahkeele Marshall-Rutty",
+    "birth_date": "2004-06-16",
+    "nationality": "Canada",
+    "position": "DF",
+    "height_cm": 170,
+    "weight_kg": 68.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/640852-1771716625.jpg"
+  },
+  {
+    "player_id": "p0039",
+    "name": "Jamie Paterson",
+    "birth_date": "1991-12-20",
+    "nationality": "England",
+    "position": "MF",
+    "height_cm": 175,
+    "weight_kg": 66.2,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/156886-1741272845.jpg"
+  },
+  {
+    "player_id": "p0040",
+    "name": "Jan Sobociński",
+    "birth_date": "1999-03-20",
+    "nationality": "Poland",
+    "position": "DF",
+    "height_cm": 186,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/320747-1765563468.png"
+  },
+  {
+    "player_id": "p0041",
+    "name": "Jaylin Lindsey",
+    "birth_date": "2000-03-27",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 177,
+    "weight_kg": 77.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/370970-1709368336.jpg"
+  },
+  {
+    "player_id": "p0042",
+    "name": "Jere Uronen",
+    "birth_date": "1994-07-13",
+    "nationality": "Finland",
+    "position": "DF",
+    "height_cm": 177,
+    "weight_kg": 68.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/131827-1709368207.jpg"
+  },
+  {
+    "player_id": "p0043",
+    "name": "Jordy Alcívar",
+    "birth_date": "1999-08-05",
+    "nationality": "Ecuador",
+    "position": "MF",
+    "height_cm": 173,
+    "weight_kg": 73.6,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/598145-1739214899.png"
+  },
+  {
+    "player_id": "p0044",
+    "name": "Joseph Mora",
+    "birth_date": "1993-01-15",
+    "nationality": "Costa Rica",
+    "position": "DF",
+    "height_cm": 173,
+    "weight_kg": 59.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/131255-1715904788.png"
+  },
+  {
+    "player_id": "p0045",
+    "name": "João Pedro",
+    "birth_date": "2003-03-14",
+    "nationality": "Brazil",
+    "position": "DF",
+    "height_cm": 184,
+    "weight_kg": 73.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/876440-1765224782.jpg"
+  },
+  {
+    "player_id": "p0046",
+    "name": "Justin Meram",
+    "birth_date": "1988-12-04",
+    "nationality": "Iraq",
+    "position": "MF",
+    "height_cm": 185,
+    "weight_kg": 74.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/175387-1678298731.jpg"
+  },
+  {
+    "player_id": "p0047",
+    "name": "Júnior Urso",
+    "birth_date": "1989-03-10",
+    "nationality": "Brazil",
+    "position": "MF",
+    "height_cm": 181,
+    "weight_kg": 72.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/144789-1740864285.jpg"
+  },
+  {
+    "player_id": "p0048",
+    "name": "Kamil Jozwiak",
+    "birth_date": "1998-04-22",
+    "nationality": "Poland",
+    "position": "MF",
+    "height_cm": 176,
+    "weight_kg": 69.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/289167-1760515689.JPG"
+  },
+  {
+    "player_id": "p0049",
+    "name": "Karol Swiderski",
+    "birth_date": "1997-01-23",
+    "nationality": "Poland",
+    "position": "FW",
+    "height_cm": 184,
+    "weight_kg": 77.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/330126-1796058090.jpg"
+  },
+  {
+    "player_id": "p0050",
+    "name": "Kerwin Vargas",
+    "birth_date": "2002-01-02",
+    "nationality": "Colombia",
+    "position": "FW",
+    "height_cm": 180,
+    "weight_kg": 69.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/907649-1771612214.jpg"
+  },
+  {
+    "player_id": "p0051",
+    "name": "Koa Santos",
+    "birth_date": "1999-09-21",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 178,
+    "weight_kg": 77.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/987825-1713029319.jpg"
+  },
+  {
+    "player_id": "p0052",
+    "name": "Kristijan Kahlina",
+    "birth_date": "1992-07-24",
+    "nationality": "Croatia",
+    "position": "GK",
+    "height_cm": 188,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/133831-1740509673.jpg"
+  },
+  {
+    "player_id": "p0053",
+    "name": "Liel Abada",
+    "birth_date": "2001-10-03",
+    "nationality": "Israel",
+    "position": "MF",
+    "height_cm": 170,
+    "weight_kg": 68.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/519514-1771611156.jpg"
+  },
+  {
+    "player_id": "p0054",
+    "name": "Luca De La Torre",
+    "birth_date": "1998-05-23",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 178,
+    "weight_kg": 63.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/315762-1771611557.jpg"
+  },
+  {
+    "player_id": "p0055",
+    "name": "McKinze Gaines",
+    "birth_date": "1998-03-02",
+    "nationality": "United States",
+    "position": "FW",
+    "height_cm": 181,
+    "weight_kg": 73.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/332708-1710180935.jpg"
+  },
+  {
+    "player_id": "p0056",
+    "name": "Morrison Agyemang",
+    "birth_date": "2004-12-21",
+    "nationality": "Ghana",
+    "position": "DF",
+    "height_cm": 192,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1246704-1774702458.jpg"
+  },
+  {
+    "player_id": "p0057",
+    "name": "Nathan Byrne",
+    "birth_date": "1992-06-05",
+    "nationality": "England",
+    "position": "DF",
+    "height_cm": 180,
+    "weight_kg": 83.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/121276-1771611407.jpg"
+  },
+  {
+    "player_id": "p0058",
+    "name": "Nathan Richmond",
+    "birth_date": "2004-01-26",
+    "nationality": "United States",
+    "position": "FW",
+    "height_cm": 167,
+    "weight_kg": null,
+    "photo_url": null
+  },
+  {
+    "player_id": "p0059",
+    "name": "Nick Scardina",
+    "birth_date": "2001-06-22",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 180,
+    "weight_kg": 74.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/661662-1740510008.jpg"
+  },
+  {
+    "player_id": "p0060",
+    "name": "Nikola Petkovic",
+    "birth_date": "2003-02-23",
+    "nationality": "Serbia",
+    "position": "MF",
+    "height_cm": 181,
+    "weight_kg": 78.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/619303-1771757363.jpg"
+  },
+  {
+    "player_id": "p0061",
+    "name": "Nimfasha Berchimas",
+    "birth_date": "2008-02-22",
+    "nationality": "United States",
+    "position": "FW",
+    "height_cm": 172,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1000273-1771611212.jpg"
+  },
+  {
+    "player_id": "p0062",
+    "name": "Nuno Santos",
+    "birth_date": "1999-03-02",
+    "nationality": "Portugal",
+    "position": "MF",
+    "height_cm": 178,
+    "weight_kg": 73.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/367468-1771236644.jpg"
+  },
+  {
+    "player_id": "p0063",
+    "name": "Pablo Sisniega",
+    "birth_date": "1995-07-07",
+    "nationality": "Mexico",
+    "position": "GK",
+    "height_cm": 190,
+    "weight_kg": 79.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/351477-1771754981.jpg"
+  },
+  {
+    "player_id": "p0064",
+    "name": "Patrick Agyemang",
+    "birth_date": "2000-11-07",
+    "nationality": "United States",
+    "position": "FW",
+    "height_cm": 193,
+    "weight_kg": 88.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1089574-1740509246.jpg"
+  },
+  {
+    "player_id": "p0065",
+    "name": "Pep Biel",
+    "birth_date": "1996-09-05",
+    "nationality": "Spain",
+    "position": "MF",
+    "height_cm": 168,
+    "weight_kg": 62.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/263804-1771611253.jpg"
+  },
+  {
+    "player_id": "p0066",
+    "name": "Quinn McNeill",
+    "birth_date": "1998-08-30",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 180,
+    "weight_kg": 70.5,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1002272-1651511541.jpg"
+  },
+  {
+    "player_id": "p0067",
+    "name": "Rodolfo Aloko",
+    "birth_date": "2006-12-26",
+    "nationality": "Benin",
+    "position": "MF",
+    "height_cm": 173,
+    "weight_kg": 63.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1111922-1778845677.jpg"
+  },
+  {
+    "player_id": "p0068",
+    "name": "Scott Arfield",
+    "birth_date": "1988-11-01",
+    "nationality": "Canada",
+    "position": "MF",
+    "height_cm": 178,
+    "weight_kg": 69.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/55291-1709368059.jpg"
+  },
+  {
+    "player_id": "p0069",
+    "name": "Sergio Ruiz",
+    "birth_date": "1994-12-16",
+    "nationality": "Spain",
+    "position": "MF",
+    "height_cm": 171,
+    "weight_kg": 68.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/394694-1646522962.jpg"
+  },
+  {
+    "player_id": "p0070",
+    "name": "Souleyman Doumbia",
+    "birth_date": "1996-09-24",
+    "nationality": "Ivory Coast",
+    "position": "DF",
+    "height_cm": 178,
+    "weight_kg": 73.0,
+    "photo_url": "https://r2.thesportsdb.com/images/media/player/cutout/0ptiqs1766482286.png"
+  },
+  {
+    "player_id": "p0071",
+    "name": "Tim Ream",
+    "birth_date": "1987-10-05",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 185,
+    "weight_kg": 79.4,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/145466-1771611843.jpg"
+  },
+  {
+    "player_id": "p0072",
+    "name": "Tyger Smalls",
+    "birth_date": "2002-09-18",
+    "nationality": "England",
+    "position": "FW",
+    "height_cm": 185,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1214953-1771611932.jpg"
+  },
+  {
+    "player_id": "p0073",
+    "name": "Vinicius Mello",
+    "birth_date": "2002-08-19",
+    "nationality": "Brazil",
+    "position": "FW",
+    "height_cm": 180,
+    "weight_kg": 83.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/815677-1678037955.jpg"
+  },
+  {
+    "player_id": "p0074",
+    "name": "Wilfried Zaha",
+    "birth_date": "1992-11-10",
+    "nationality": "Ivory Coast",
+    "position": "MF",
+    "height_cm": 180,
+    "weight_kg": 66.2,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/145988-1771612319.jpg"
+  },
+  {
+    "player_id": "p0075",
+    "name": "Will Cleary",
+    "birth_date": "2003-02-17",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 188,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1516900-1778845652.jpg"
+  },
+  {
+    "player_id": "p0076",
+    "name": "Yordy Reyna",
+    "birth_date": "1993-09-17",
+    "nationality": "Peru",
+    "position": "FW",
+    "height_cm": 170,
+    "weight_kg": 68.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/200779-1753107243.png"
+  },
+  {
+    "player_id": "p0077",
+    "name": "Adrián Zendejas",
+    "birth_date": "1995-08-30",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 195,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/384129-1771862104.jpg"
+  },
+  {
+    "player_id": "p0078",
+    "name": "Russell Shealy",
+    "birth_date": "1999-09-26",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 185,
+    "weight_kg": 93.9,
+    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Russell%20Shealy%20of%20Atlanta%20United%202%20warming%20up%20before%20a%20match%20vs%20FC%20Cincinnati%20at%20Nippert%20Stadium%20on%205%20May%202018.jpg"
+  },
+  {
+    "player_id": "p0079",
+    "name": "Chituru Odunze",
+    "birth_date": "2002-10-14",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 200,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/627198-1740509804.jpg"
+  },
+  {
+    "player_id": "p0080",
+    "name": "Nicholas Holliday",
+    "birth_date": "2006-01-17",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 185,
+    "weight_kg": 77.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/790704-1684583612.jpg"
+  },
+  {
+    "player_id": "p0081",
+    "name": "JahLane Forbes",
+    "birth_date": "2002-02-05",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 183,
+    "weight_kg": 68.9,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/654135-1740509634.jpg"
+  },
+  {
+    "player_id": "p0082",
+    "name": "Isaac Walker",
+    "birth_date": "2000-07-03",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 193,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1115454-1774702320.jpg"
+  },
+  {
+    "player_id": "p0083",
+    "name": "Brian Carmona Romero",
+    "birth_date": "2006-05-11",
+    "nationality": "United States",
+    "position": "MF",
+    "height_cm": 174,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1000274-1784310762.jpg"
+  },
+  {
+    "player_id": "p0084",
+    "name": "David Poreba",
+    "birth_date": "2002-12-01",
+    "nationality": null,
+    "position": "MF",
+    "height_cm": 180,
+    "weight_kg": 77.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/986794-1740682253.jpg"
+  },
+  {
+    "player_id": "p0085",
+    "name": "Tyler Miller",
+    "birth_date": "1993-03-12",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 193,
+    "weight_kg": 87.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/353479-1774702251.jpg"
+  },
+  {
+    "player_id": "p0086",
+    "name": "Drake Callender",
+    "birth_date": "1997-10-07",
+    "nationality": "United States",
+    "position": "GK",
+    "height_cm": 188,
+    "weight_kg": 87.1,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/723561-1771697138.jpg"
+  },
+  {
+    "player_id": "p0087",
+    "name": "Hugo Mbongue",
+    "birth_date": "2004-07-27",
+    "nationality": "Canada",
+    "position": "FW",
+    "height_cm": 179,
+    "weight_kg": 85.0,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/895650-1740819649.jpg"
+  },
+  {
+    "player_id": "p0088",
+    "name": "Mikah Thomas",
+    "birth_date": "2005-02-21",
+    "nationality": "United States",
+    "position": "DF",
+    "height_cm": 188,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1379255-1771611975.jpg"
+  },
+  {
+    "player_id": "p0089",
+    "name": "Andrew Johnson",
+    "birth_date": "2004-02-03",
+    "nationality": "Saint Vincent and the Grenadines",
+    "position": "DF",
+    "height_cm": 188,
+    "weight_kg": null,
+    "photo_url": "https://img.a.transfermarkt.technology/portrait/big/1305202-1774702495.jpg"
+  }
+]
