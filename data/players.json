@@ -2208,11 +2208,11 @@
           "source": "espn",
           "phase": "after",
           "espn": {
-            "apps": 21,
-            "starts": 21,
+            "apps": 22,
+            "starts": 22,
             "goals": 2,
             "assists": 0,
-            "minutes": 1890
+            "minutes": 1980
           }
         },
         {
@@ -5716,7 +5716,7 @@
         "height_m": "187",
         "nationality": "United Kingdom",
         "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Walkes%20-%202017-09-10.jpg",
-        "position": "defender",
+        "position": "full-back",
         "height": "6.0'2.0\"",
         "weight": "181.0 lb",
         "current_team": "_Deceased Soccer"
@@ -5734,7 +5734,7 @@
           "height_m": "187",
           "nationality": "United Kingdom",
           "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Walkes%20-%202017-09-10.jpg",
-          "position": "defender"
+          "position": "full-back"
         },
         "thesportsdb": {
           "birth_date": "1997-02-08",
@@ -12383,11 +12383,11 @@
           "source": "espn",
           "phase": "after",
           "espn": {
-            "apps": 14,
-            "starts": 13,
+            "apps": 15,
+            "starts": 14,
             "goals": 0,
             "assists": 0,
-            "minutes": 1080
+            "minutes": 1159
           }
         }
       ],
@@ -26404,7 +26404,7 @@
         "wikidata": {
           "birth_date": "2004-08-09",
           "height_m": "1.83",
-          "nationality": "Israel",
+          "nationality": "Benin",
           "photo_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NCFC%20vs%20Charlotte%20%282025%20US%20Open%20Cup%29%20044%20%28cropped%29.jpg",
           "position": "forward"
         },
@@ -54734,10 +54734,10 @@
           "source": "wikipedia",
           "phase": "after",
           "wikipedia": {
-            "apps": 8,
-            "goals": 2,
-            "total_apps": 13,
-            "total_goals": 3
+            "apps": 25,
+            "goals": 9,
+            "total_apps": 34,
+            "total_goals": 12
           }
         },
         {
@@ -54753,6 +54753,20 @@
             "goals": 2,
             "assists": 0,
             "minutes": 429
+          }
+        },
+        {
+          "season": 2026,
+          "season_label": "2026–27",
+          "team": "Al Jazira",
+          "league": "UAE Pro League",
+          "source": "wikipedia",
+          "phase": "after",
+          "wikipedia": {
+            "apps": 10,
+            "goals": 7,
+            "total_apps": 23,
+            "total_goals": 12
           }
         }
       ],

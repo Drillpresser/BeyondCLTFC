@@ -12101,22 +12101,22 @@
         "yellow_cards": 5
       },
       {
-        "apps": 14,
+        "apps": 15,
         "assists": 0,
         "clean_sheets": 0,
         "goals": 0,
-        "goals_conceded": 23,
+        "goals_conceded": 24,
         "league": "Belgian Pro League",
         "league_slug": "bel.1",
-        "minutes": 1080,
+        "minutes": 1159,
         "red_cards": 0,
         "saves": 0,
         "season": 2026,
         "season_label": "2026-27 Belgian Pro League",
         "season_type": "regular",
-        "shots": 5,
+        "shots": 6,
         "shots_on_target": 0,
-        "starts": 13,
+        "starts": 14,
         "sub_ins": 1,
         "team": "KV Kortrijk",
         "yellow_cards": 4
@@ -16411,14 +16411,14 @@
       "citizenship": "Brazil",
       "dateOfBirth": "1997-06-11T07:00Z",
       "defaultLeague": {
-        "id": "20221",
-        "name": "UEFA Conference League Qualifying",
-        "slug": "uefa.europa.conf_qual"
+        "id": "11088",
+        "name": "Brazilian Serie C",
+        "slug": "bra.3"
       },
       "defaultTeam": {
-        "abbreviation": "ARD",
-        "displayName": "Arda",
-        "id": "21003"
+        "abbreviation": "STC",
+        "displayName": "Santa Cruz",
+        "id": "4929"
       },
       "firstName": "Andre",
       "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/230239.png",
@@ -28600,14 +28600,14 @@
         "yellow_cards": 0
       },
       {
-        "apps": 21,
+        "apps": 22,
         "assists": 0,
         "clean_sheets": 7,
         "goals": 2,
-        "goals_conceded": 22,
+        "goals_conceded": 23,
         "league": "English League Championship",
         "league_slug": "eng.2",
-        "minutes": 1890,
+        "minutes": 1980,
         "red_cards": 0,
         "saves": 0,
         "season": 2026,
@@ -28615,7 +28615,7 @@
         "season_type": "regular",
         "shots": 18,
         "shots_on_target": 7,
-        "starts": 21,
+        "starts": 22,
         "sub_ins": 0,
         "team": "Middlesbrough",
         "yellow_cards": 1
@@ -35456,7 +35456,7 @@
     },
     "id": "405394",
     "profile": {
-      "age": 19,
+      "age": 20,
       "citizenship": "Benin",
       "dateOfBirth": "2006-12-26T08:00Z",
       "defaultLeague": {

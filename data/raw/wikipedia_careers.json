@@ -7199,10 +7199,20 @@
       "year": 2025,
       "club": "Al Jazira",
       "division": "UAE Pro League",
-      "league_apps": 8,
-      "league_goals": 2,
-      "total_apps": 13,
-      "total_goals": 3
+      "league_apps": 25,
+      "league_goals": 9,
+      "total_apps": 34,
+      "total_goals": 12
+    },
+    {
+      "season": "2026–27",
+      "year": 2026,
+      "club": "Al Jazira",
+      "division": "UAE Pro League",
+      "league_apps": 10,
+      "league_goals": 7,
+      "total_apps": 23,
+      "total_goals": 12
     }
   ],
   "Wilfried Zaha": [
