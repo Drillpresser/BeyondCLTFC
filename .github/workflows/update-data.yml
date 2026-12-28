@@ -131,6 +131,7 @@ jobs:
         run: |
           python table_players_asa.py
           python table_players_espn.py
+          python table_player_seasons_espn.py
           python table_players_apifootball.py
           python table_players_wikipedia.py
           python table_players_transfermarkt.py

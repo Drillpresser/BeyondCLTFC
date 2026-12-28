@@ -55,6 +55,7 @@ required build_players.py
 # Staging tables (data/tables/) for the piece-by-piece rebuild.
 optional table_players_asa.py
 optional table_players_espn.py
+optional table_player_seasons_espn.py
 optional table_players_apifootball.py
 optional table_players_wikipedia.py
 optional table_players_transfermarkt.py

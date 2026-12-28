@@ -63,6 +63,16 @@ STAT_MAP = {
     "saves": "saves",
     "cleanSheet": "clean_sheets",
     "goalsConceded": "goals_conceded",
+    "secondYellow": "second_yellow_cards",
+    "foulsCommitted": "fouls_committed",
+    "foulsSuffered": "fouls_suffered",
+    "duelsWon": "duels_won",
+    "duelsLost": "duels_lost",
+    "touches": "touches",
+    "accuratePasses": "accurate_passes",
+    "inaccuratePasses": "inaccurate_passes",
+    "shotsOffTarget": "shots_off_target",
+    "totalTackles": "tackles",
 }
 
 # ESPN season type ids seen in statistics refs (types/{n}).
@@ -241,8 +251,11 @@ def season_rows(athlete_id: str, birth_date: str | None = None) -> list[dict]:
                 continue  # exhibition, not a club season
             if stats.get("minutes", 0) < 0:
                 stats["minutes"] = None  # ESPN feed glitch
+            stage_doc = get_ref(ref.split("/teams/")[0].split("/athletes/")[0])
             rows.append(
                 {
+                    "stage": stage_doc.get("name"),
+                    "national": bool(team.get("isNational")),
                     "season": int(year),
                     "season_label": season_doc.get("displayName"),
                     "season_type": SEASON_TYPES.get(stype, stype),
