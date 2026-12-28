@@ -1,7 +1,7 @@
 """Transfermarkt's season stats table from data/raw/transfermarkt_stats.json.
 
 One row per player, season, club, competition and stage (national teams and
-friendlies are left out). "X Playoffs" / "X Cup Playoffs" is competition X,
+friendlies are left out, as are rows with no season). "X Playoffs" / "X Cup Playoffs" is competition X,
 stage "playoffs". Keyed by transfermarkt_id. Zeros are null.
 """
 from __future__ import annotations
@@ -22,7 +22,7 @@ def build(raw: dict, national: set[str]) -> list[dict]:
     out = []
     for pid, rows in raw.items():
         for r in rows:
-            if "riendl" in r["competition"] or plain(r["club"]) in national:
+            if r["season"] == "-" or "riendl" in r["competition"] or plain(r["club"]) in national:
                 continue
             name = PLAYOFFS.sub("", r["competition"])
             stage = "playoffs" if name != r["competition"] else "regular" if name in with_playoffs else None

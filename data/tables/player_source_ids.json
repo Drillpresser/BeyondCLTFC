@@ -3361,6 +3361,13 @@
   },
   {
     "player_id": "p0070",
+    "source": "transfermarkt",
+    "source_player_id": "296356",
+    "match_method": "manual",
+    "verified": true
+  },
+  {
+    "player_id": "p0070",
     "source": "wikidata",
     "source_player_id": "Q27829252",
     "match_method": "match:name",
@@ -3708,6 +3715,13 @@
     "source_player_id": "34243198",
     "match_method": "search:dob+name",
     "verified": false
+  },
+  {
+    "player_id": "p0078",
+    "source": "transfermarkt",
+    "source_player_id": "583372",
+    "match_method": "manual",
+    "verified": true
   },
   {
     "player_id": "p0078",

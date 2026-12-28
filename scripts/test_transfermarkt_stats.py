@@ -52,7 +52,8 @@ class Table(unittest.TestCase):
         raw = {"7": [{**base, "competition": "MLS"}, {**base, "competition": "MLS Cup Playoffs"},
                      {**base, "competition": "US Open Cup"}, {**base, "competition": "Euro", "club": "Poland U21"},
                      {**base, "competition": "Club Friendlies"},
-                     {"season": "2021", "club": "Charlotte FC", "competition": "MLS"}]}
+                     {"season": "2021", "club": "Charlotte FC", "competition": "MLS"},
+                     {**base, "season": "-", "competition": "U23 Cup"}]}
         out = table.build(raw, {"Poland"})
         self.assertEqual([(r["competition"], r["stage"]) for r in out],
                          [("MLS", "regular"), ("MLS", "playoffs"), ("US Open Cup", None)])
