@@ -1,0 +1,6094 @@
+{
+  "02b29014": [
+    {
+      "season": "2024-25",
+      "team": "Everton",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 144,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Everton",
+      "competition": "Premier League",
+      "apps": 33,
+      "minutes": 2564,
+      "goals": 3,
+      "assists": 2
+    },
+    {
+      "season": "2025-26",
+      "team": "Neom",
+      "competition": "Pro League",
+      "apps": 13,
+      "minutes": 1033,
+      "goals": 0,
+      "assists": 4
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 3,
+      "minutes": 39,
+      "goals": 1,
+      "assists": 0
+    }
+  ],
+  "033672ed": [
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 96,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 173,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 23,
+      "minutes": 895,
+      "goals": 4,
+      "assists": 2
+    }
+  ],
+  "078b2c07": [
+    {
+      "season": "2020",
+      "team": "Nashville SC",
+      "competition": "MLS",
+      "apps": 18,
+      "minutes": 701,
+      "goals": 4,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Nashville SC",
+      "competition": "MLS",
+      "apps": 12,
+      "minutes": 373,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 209,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 27,
+      "minutes": 1417,
+      "goals": 7,
+      "assists": 1
+    },
+    {
+      "season": "2022-23",
+      "team": "Guadalajara",
+      "competition": "Liga MX",
+      "apps": 12,
+      "minutes": 521,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2023-24",
+      "team": "Guadalajara",
+      "competition": "Liga MX",
+      "apps": 5,
+      "minutes": 69,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Atlanta Utd",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 166,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Atlanta Utd",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 134,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Atlanta Utd",
+      "competition": "MLS",
+      "apps": 27,
+      "minutes": 1359,
+      "goals": 7,
+      "assists": 3
+    }
+  ],
+  "105d36b6": [
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 13,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "North Carolina",
+      "competition": "USL Champ",
+      "apps": 5,
+      "minutes": 221,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Fwd Madison",
+      "competition": "USL League One",
+      "apps": 13,
+      "minutes": 367,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "LV Lights FC",
+      "competition": "USL Champ",
+      "apps": 2,
+      "minutes": 10,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "1339039e": [
+    {
+      "season": "2022-23",
+      "team": "Celtic",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 217,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Celtic",
+      "competition": "Premiership",
+      "apps": 34,
+      "minutes": 1469,
+      "goals": 10,
+      "assists": 5
+    },
+    {
+      "season": "2023-24",
+      "team": "Celtic",
+      "competition": "Premiership",
+      "apps": 9,
+      "minutes": 438,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 24,
+      "minutes": 1637,
+      "goals": 7,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 87,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 188,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 32,
+      "minutes": 1481,
+      "goals": 5,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 83,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 116,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 27,
+      "minutes": 1443,
+      "goals": 10,
+      "assists": 5
+    }
+  ],
+  "1c341b14": [
+    {
+      "season": "2024",
+      "team": "D.C. United",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 224,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "D.C. United",
+      "competition": "MLS",
+      "apps": 2,
+      "minutes": 121,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "D.C. United",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 243,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "D.C. United",
+      "competition": "MLS",
+      "apps": 32,
+      "minutes": 2698,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 22,
+      "minutes": 1399,
+      "goals": 2,
+      "assists": 4
+    }
+  ],
+  "1c59240b": [
+    {
+      "season": "2022-23",
+      "team": "FC Copenhagen",
+      "competition": "Danish Superliga",
+      "apps": 7,
+      "minutes": 605,
+      "goals": 5,
+      "assists": 3
+    },
+    {
+      "season": "2022-23",
+      "team": "Olympiacos",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 392,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2022-23",
+      "team": "Olympiacos",
+      "competition": "Super League",
+      "apps": 30,
+      "minutes": 2238,
+      "goals": 9,
+      "assists": 2
+    },
+    {
+      "season": "2023-24",
+      "team": "Augsburg",
+      "competition": "Bundesliga",
+      "apps": 11,
+      "minutes": 285,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Olympiacos",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 73,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Olympiacos",
+      "competition": "Super League",
+      "apps": 13,
+      "minutes": 579,
+      "goals": 1,
+      "assists": 3
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 613,
+      "goals": 2,
+      "assists": 3
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 16,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 112,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 2006,
+      "goals": 10,
+      "assists": 11
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 152,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 34,
+      "minutes": 2978,
+      "goals": 13,
+      "assists": 10
+    }
+  ],
+  "1e78e7c5": [
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 38,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 15,
+      "minutes": 225,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 127,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 104,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 14,
+      "minutes": 157,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 156,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 108,
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 19,
+      "minutes": 284,
+      "goals": 0,
+      "assists": 2
+    }
+  ],
+  "1f423a54": [
+    {
+      "season": "2020-21",
+      "team": "Las Palmas",
+      "competition": "La Liga 2",
+      "apps": 37,
+      "minutes": 3089,
+      "goals": 5,
+      "assists": 6
+    },
+    {
+      "season": "2021-22",
+      "team": "Las Palmas",
+      "competition": "La Liga 2",
+      "apps": 6,
+      "minutes": 426,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 18,
+      "minutes": 723,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2022-23",
+      "team": "Granada",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 18,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Granada",
+      "competition": "La Liga 2",
+      "apps": 19,
+      "minutes": 979,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2023-24",
+      "team": "Granada",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 16,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2023-24",
+      "team": "Granada",
+      "competition": "La Liga",
+      "apps": 35,
+      "minutes": 2494,
+      "goals": 0,
+      "assists": 4
+    }
+  ],
+  "23c75879": [
+    {
+      "season": "2024",
+      "team": "NE Revolution",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 283,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "NE Revolution",
+      "competition": "MLS",
+      "apps": 17,
+      "minutes": 1388,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "St. Louis City",
+      "competition": "MLS",
+      "apps": 8,
+      "minutes": 675,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "St. Louis City",
+      "competition": "MLS",
+      "apps": 17,
+      "minutes": 1374,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 75,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 18,
+      "minutes": 1620,
+      "goals": 2,
+      "assists": 0
+    }
+  ],
+  "2569bc7b": [
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 2,
+      "minutes": 10,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 30,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 1,
+      "minutes": 6,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "28b40c9c": [
+    {
+      "season": "2022-23",
+      "team": "Fulham",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Fulham",
+      "competition": "Premier League",
+      "apps": 33,
+      "minutes": 2897,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Fulham",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 218,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Fulham",
+      "competition": "Premier League",
+      "apps": 18,
+      "minutes": 1503,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 795,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 37,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 27,
+      "minutes": 2203,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 21,
+      "minutes": 1844,
+      "goals": 0,
+      "assists": 1
+    }
+  ],
+  "2a9b1a97": [
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 11,
+      "minutes": 664,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "USL League One",
+      "apps": 13,
+      "minutes": 1127,
+      "goals": 1,
+      "assists": 2
+    }
+  ],
+  "2af71023": [
+    {
+      "season": "2020",
+      "team": "D.C. United",
+      "competition": "MLS",
+      "apps": 21,
+      "minutes": 1582,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "D.C. United",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 1531,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 174,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 23,
+      "minutes": 1716,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 80,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 191,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Saprissa",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Saprissa",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 179,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "2b16cb1a": [
+    {
+      "season": "2024-25",
+      "team": "Fenerbahçe",
+      "competition": "International cups",
+      "apps": 7,
+      "minutes": 382,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Fenerbahçe",
+      "competition": "Süper Lig",
+      "apps": 20,
+      "minutes": 1201,
+      "goals": 4,
+      "assists": 3
+    },
+    {
+      "season": "2025-26",
+      "team": "América",
+      "competition": "Liga MX",
+      "apps": 15,
+      "minutes": 800,
+      "goals": 3,
+      "assists": 2
+    },
+    {
+      "season": "2025-26",
+      "team": "Lens",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 155,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Lens",
+      "competition": "Ligue 1",
+      "apps": 10,
+      "minutes": 410,
+      "goals": 3,
+      "assists": 3
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 19,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 14,
+      "minutes": 1075,
+      "goals": 2,
+      "assists": 4
+    }
+  ],
+  "39523553": [
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 1,
+      "minutes": 1,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 208,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 20,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 15,
+      "minutes": 800,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Rhode Island FC",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 204,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Rhode Island FC",
+      "competition": "USL Champ",
+      "apps": 28,
+      "minutes": 1961,
+      "goals": 3,
+      "assists": 4
+    }
+  ],
+  "41723204": [
+    {
+      "season": "2020-21",
+      "team": "PAOK",
+      "competition": "International cups",
+      "apps": 6,
+      "minutes": 219,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2020-21",
+      "team": "PAOK",
+      "competition": "Super League",
+      "apps": 35,
+      "minutes": 1861,
+      "goals": 11,
+      "assists": 6
+    },
+    {
+      "season": "2021-22",
+      "team": "PAOK",
+      "competition": "International cups",
+      "apps": 6,
+      "minutes": 273,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2021-22",
+      "team": "PAOK",
+      "competition": "Super League",
+      "apps": 16,
+      "minutes": 744,
+      "goals": 4,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 30,
+      "minutes": 2458,
+      "goals": 10,
+      "assists": 4
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 145,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 477,
+      "goals": 2,
+      "assists": 2
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 2416,
+      "goals": 12,
+      "assists": 4
+    },
+    {
+      "season": "2023-24",
+      "team": "Hellas Verona",
+      "competition": "Serie A",
+      "apps": 15,
+      "minutes": 504,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 125,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 10,
+      "minutes": 530,
+      "goals": 6,
+      "assists": 2
+    },
+    {
+      "season": "2024-25",
+      "team": "Panathinaikos",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 252,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Panathinaikos",
+      "competition": "Super League",
+      "apps": 11,
+      "minutes": 751,
+      "goals": 3,
+      "assists": 3
+    },
+    {
+      "season": "2025-26",
+      "team": "Panathinaikos",
+      "competition": "International cups",
+      "apps": 11,
+      "minutes": 492,
+      "goals": 4,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Panathinaikos",
+      "competition": "Super League",
+      "apps": 25,
+      "minutes": 1305,
+      "goals": 5,
+      "assists": 1
+    }
+  ],
+  "488c230c": [
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 135,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 78,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 13,
+      "minutes": 817,
+      "goals": 1,
+      "assists": 1
+    }
+  ],
+  "495945ef": [
+    {
+      "season": "2021-22",
+      "team": "Burnley",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 167,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2021-22",
+      "team": "Burnley",
+      "competition": "Premier League",
+      "apps": 27,
+      "minutes": 2287,
+      "goals": 0,
+      "assists": 3
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 24,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 479,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 29,
+      "minutes": 2527,
+      "goals": 3,
+      "assists": 2
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 33,
+      "minutes": 2970,
+      "goals": 2,
+      "assists": 5
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 151,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 32,
+      "minutes": 2880,
+      "goals": 1,
+      "assists": 4
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 258,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 2607,
+      "goals": 3,
+      "assists": 6
+    }
+  ],
+  "4c6409cf": [
+    {
+      "season": "2021",
+      "team": "Internacional",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 39,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Internacional",
+      "competition": "Série A",
+      "apps": 8,
+      "minutes": 100,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 3,
+      "minutes": 57,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Čukarički",
+      "competition": "SuperLiga",
+      "apps": 13,
+      "minutes": 745,
+      "goals": 6,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Čukarički",
+      "competition": "SuperLiga",
+      "apps": 8,
+      "minutes": 515,
+      "goals": 5,
+      "assists": 2
+    }
+  ],
+  "4ca4f601": [
+    {
+      "season": "2021-22",
+      "team": "Toulouse",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 221,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021-22",
+      "team": "Toulouse",
+      "competition": "Ligue 2",
+      "apps": 27,
+      "minutes": 1648,
+      "goals": 3,
+      "assists": 3
+    },
+    {
+      "season": "2022-23",
+      "team": "Toulouse",
+      "competition": "Domestic cups",
+      "apps": 5,
+      "minutes": 333,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Toulouse",
+      "competition": "Ligue 1",
+      "apps": 30,
+      "minutes": 1809,
+      "goals": 4,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 76,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 481,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 18,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 20,
+      "minutes": 918,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2024-25",
+      "team": "Kortrijk",
+      "competition": "Pro League",
+      "apps": 25,
+      "minutes": 1507,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2025-26",
+      "team": "Kortrijk",
+      "competition": "Pro League B",
+      "apps": 28,
+      "minutes": 2158,
+      "goals": 2,
+      "assists": 4
+    }
+  ],
+  "4d095331": [
+    {
+      "season": "2022-23",
+      "team": "Caen",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 210,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Caen",
+      "competition": "Ligue 2",
+      "apps": 28,
+      "minutes": 1756,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Caen",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 6,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Caen",
+      "competition": "Ligue 2",
+      "apps": 2,
+      "minutes": 74,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 28,
+      "minutes": 1781,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 188,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 146,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 25,
+      "minutes": 1152,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 137,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 204,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 1650,
+      "goals": 0,
+      "assists": 2
+    }
+  ],
+  "4fd77159": [
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 27,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 499,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 12,
+      "minutes": 1044,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 30,
+      "minutes": 2681,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 23,
+      "minutes": 1798,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 8,
+      "minutes": 570,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "5358009d": [
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 186,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 379,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 13,
+      "minutes": 644,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "PAS Giannina",
+      "competition": "Super League",
+      "apps": 6,
+      "minutes": 498,
+      "goals": 1,
+      "assists": 0
+    }
+  ],
+  "53e360bb": [
+    {
+      "season": "2020-21",
+      "team": "Gorica",
+      "competition": "1. HNL",
+      "apps": 14,
+      "minutes": 1260,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2020-21",
+      "team": "Ludogorets",
+      "competition": "First League",
+      "apps": 9,
+      "minutes": 810,
+      "clean_sheets": 4
+    },
+    {
+      "season": "2021-22",
+      "team": "Ludogorets",
+      "competition": "First League",
+      "apps": 10,
+      "minutes": 900,
+      "clean_sheets": 4
+    },
+    {
+      "season": "2021-22",
+      "team": "Ludogorets",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 360,
+      "goals_conceded": 7,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 3,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 2790,
+      "goals_conceded": 48,
+      "clean_sheets": 7
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals_conceded": 1,
+      "clean_sheets": 2
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 510,
+      "goals_conceded": 8,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 24,
+      "minutes": 2160,
+      "goals_conceded": 33,
+      "clean_sheets": 6
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 1,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 34,
+      "minutes": 3060,
+      "goals_conceded": 37,
+      "clean_sheets": 12
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 4,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 32,
+      "minutes": 2880,
+      "goals_conceded": 44,
+      "clean_sheets": 12
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 34,
+      "minutes": 3060,
+      "goals_conceded": 51,
+      "clean_sheets": 7
+    }
+  ],
+  "546c2c25": [
+    {
+      "season": "2020-21",
+      "team": "Nürnberg",
+      "competition": "Jr. U19 Bundesliga",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 1
+    },
+    {
+      "season": "2021",
+      "team": "Charlotte",
+      "competition": "USL Champ",
+      "apps": 19,
+      "minutes": 962,
+      "goals": 0,
+      "assists": 4
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 5,
+      "minutes": 85,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "FC Tulsa",
+      "competition": "USL Champ",
+      "apps": 12,
+      "minutes": 668,
+      "goals": 0,
+      "assists": 1
+    }
+  ],
+  "550557e1": [
+    {
+      "season": "2020",
+      "team": "LAFC",
+      "competition": "MLS",
+      "apps": 14,
+      "minutes": 1260,
+      "goals_conceded": 23,
+      "clean_sheets": 2
+    },
+    {
+      "season": "2021",
+      "team": "LAFC",
+      "competition": "MLS",
+      "apps": 8,
+      "minutes": 720,
+      "goals_conceded": 10,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 2,
+      "minutes": 180,
+      "goals_conceded": 2,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 3,
+      "minutes": 270,
+      "goals_conceded": 7,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2024",
+      "team": "San Antonio FC",
+      "competition": "USL Champ",
+      "apps": 22,
+      "minutes": 1971,
+      "goals_conceded": 29,
+      "clean_sheets": 5
+    },
+    {
+      "season": "2025",
+      "team": "San Diego FC",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals_conceded": 5,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2025",
+      "team": "San Diego FC",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 360,
+      "goals_conceded": 3,
+      "clean_sheets": 1
+    }
+  ],
+  "569362ab": [
+    {
+      "season": "2023-24",
+      "team": "Newcastle Jets",
+      "competition": "A-League",
+      "apps": 20,
+      "minutes": 490,
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Adelaide United",
+      "competition": "A-League",
+      "apps": 26,
+      "minutes": 1561,
+      "goals": 13,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 6,
+      "minutes": 40,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 126,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 162,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 24,
+      "minutes": 432,
+      "goals": 3,
+      "assists": 0
+    }
+  ],
+  "5c6051ad": [
+    {
+      "season": "2020",
+      "team": "Nacional",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2020",
+      "team": "Nacional",
+      "competition": "Primera División",
+      "apps": 23,
+      "minutes": 1990,
+      "goals": 0
+    },
+    {
+      "season": "2021",
+      "team": "Nacional",
+      "competition": "International cups",
+      "apps": 7,
+      "minutes": 570,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Nacional",
+      "competition": "Primera División",
+      "apps": 13,
+      "minutes": 1106,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 25,
+      "minutes": 2063,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 6,
+      "minutes": 354,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Deportivo Cali",
+      "competition": "Liga DIMAYOR",
+      "apps": 20,
+      "minutes": 1133,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "5ea43134": [
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 3,
+      "minutes": 23,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 43,
+      "goals": 1,
+      "assists": 0
+    }
+  ],
+  "604300bc": [
+    {
+      "season": "2024",
+      "team": "Crown Legacy",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 59,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 1,
+      "minutes": 1,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "63d989ca": [
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 79,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 7,
+      "minutes": 460,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Rio Ave",
+      "competition": "Primeira Liga",
+      "apps": 5,
+      "minutes": 274,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025-26",
+      "team": "Radomiak",
+      "competition": "Ekstraklasa",
+      "apps": 16,
+      "minutes": 966,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Gwangju FC",
+      "competition": "K League",
+      "apps": 19,
+      "minutes": 1555,
+      "goals": 0,
+      "assists": 2
+    }
+  ],
+  "65bf5126": [
+    {
+      "season": "2024-25",
+      "team": "Šibenik",
+      "competition": "HNL",
+      "apps": 32,
+      "minutes": 2788,
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 27,
+      "minutes": 2134,
+      "goals": 2,
+      "assists": 0
+    }
+  ],
+  "6a2dfa5e": [
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 32,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 20,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 1,
+      "minutes": 3,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 45,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "USL League One",
+      "apps": 4,
+      "minutes": 33,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "6e98c19f": [
+    {
+      "season": "2020",
+      "team": "LDU Quito",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 217,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2020",
+      "team": "LDU Quito",
+      "competition": "Serie A",
+      "apps": 25,
+      "minutes": 1514,
+      "goals": 2,
+      "assists": 2
+    },
+    {
+      "season": "2021",
+      "team": "LDU Quito",
+      "competition": "International cups",
+      "apps": 10,
+      "minutes": 827,
+      "goals": 2,
+      "assists": 2
+    },
+    {
+      "season": "2021",
+      "team": "LDU Quito",
+      "competition": "Serie A",
+      "apps": 28,
+      "minutes": 1801,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 161,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 20,
+      "minutes": 1019,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Independiente",
+      "competition": "International cups",
+      "apps": 8,
+      "minutes": 464,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Independiente",
+      "competition": "Serie A",
+      "apps": 23,
+      "minutes": 1426,
+      "goals": 3,
+      "assists": 3
+    },
+    {
+      "season": "2024",
+      "team": "Independiente",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 135,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Independiente",
+      "competition": "Serie A",
+      "apps": 6,
+      "minutes": 184,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "León",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 179,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "6f546721": [
+    {
+      "season": "2022-23",
+      "team": "Čukarički",
+      "competition": "SuperLiga",
+      "apps": 16,
+      "minutes": 590,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 83,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 14,
+      "minutes": 500,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 87,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 89,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 99,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Seattle Sounders",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 24,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Seattle Sounders",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 134,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "6fc57554": [
+    {
+      "season": "2020-21",
+      "team": "Boavista",
+      "competition": "Primeira Liga",
+      "apps": 29,
+      "minutes": 1743,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2021-22",
+      "team": "Paços Ferreira",
+      "competition": "Primeira Liga",
+      "apps": 31,
+      "minutes": 2327,
+      "goals": 5,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 159,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 5,
+      "minutes": 218,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Vit. Guimarães",
+      "competition": "Primeira Liga",
+      "apps": 27,
+      "minutes": 959,
+      "goals": 2,
+      "assists": 4
+    },
+    {
+      "season": "2024-25",
+      "team": "Vit. Guimarães",
+      "competition": "International cups",
+      "apps": 8,
+      "minutes": 491,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Vit. Guimarães",
+      "competition": "Primeira Liga",
+      "apps": 33,
+      "minutes": 1907,
+      "goals": 3,
+      "assists": 4
+    }
+  ],
+  "7505f7f1": [
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 127,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 28,
+      "minutes": 896,
+      "goals": 3,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 205,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 5,
+      "minutes": 24,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Varaždin",
+      "competition": "HNL",
+      "apps": 31,
+      "minutes": 2063,
+      "goals": 6,
+      "assists": 2
+    },
+    {
+      "season": "2026-27",
+      "team": "Varaždin",
+      "competition": "HNL",
+      "apps": 17,
+      "minutes": 1328,
+      "goals": 4,
+      "assists": 1
+    }
+  ],
+  "758de7b4": [
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 20,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 13,
+      "minutes": 633,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 210,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 29,
+      "minutes": 1489,
+      "goals": 4,
+      "assists": 3
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 166,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 33,
+      "minutes": 2453,
+      "goals": 6,
+      "assists": 2
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 240,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 107,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 34,
+      "minutes": 1712,
+      "goals": 6,
+      "assists": 3
+    },
+    {
+      "season": "2026",
+      "team": "Athletico–PR",
+      "competition": "Série A",
+      "apps": 13,
+      "minutes": 722,
+      "goals": 5,
+      "assists": 3
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 43,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 17,
+      "minutes": 993,
+      "goals": 3,
+      "assists": 4
+    }
+  ],
+  "7827a6b3": [
+    {
+      "season": "2024",
+      "team": "D.C. United",
+      "competition": "MLS",
+      "apps": 5,
+      "minutes": 450,
+      "goals_conceded": 15,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Bolton",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals_conceded": 8,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Bolton",
+      "competition": "League One",
+      "apps": 3,
+      "minutes": 270,
+      "goals_conceded": 4,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals_conceded": 2,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals_conceded": 1,
+      "clean_sheets": 2
+    }
+  ],
+  "7d8ede09": [
+    {
+      "season": "2020",
+      "team": "Columbus Crew",
+      "competition": "MLS",
+      "apps": 21,
+      "minutes": 1796,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2021",
+      "team": "Columbus Crew",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 189,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2021",
+      "team": "Columbus Crew",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 1814,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 286,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 21,
+      "minutes": 1306,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 45,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 111,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 15,
+      "minutes": 951,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Michigan Stars",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 89,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "7efffe65": [
+    {
+      "season": "2020",
+      "team": "Fort Lauderdale",
+      "competition": "USL League One",
+      "apps": 3,
+      "minutes": 215,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2020",
+      "team": "Inter Miami",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 187,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Inter Miami",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 2022,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 171,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 13,
+      "minutes": 856,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "NE Revolution",
+      "competition": "MLS",
+      "apps": 8,
+      "minutes": 379,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "NE Revolution",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "NE Revolution",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 488,
+      "goals": 0,
+      "assists": 1
+    }
+  ],
+  "7fd42a85": [
+    {
+      "season": "2022",
+      "team": "Portland Timbers",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 2,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2022",
+      "team": "Portland Timbers",
+      "competition": "MLS",
+      "apps": 2,
+      "minutes": 180,
+      "goals_conceded": 3,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2023",
+      "team": "Portland Timbers",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 4,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2023",
+      "team": "Portland Timbers",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 0,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2023",
+      "team": "Portland Timbers",
+      "competition": "MLS",
+      "apps": 19,
+      "minutes": 1710,
+      "goals_conceded": 29,
+      "clean_sheets": 6
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 0,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 240,
+      "goals_conceded": 4,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals_conceded": 2,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 2,
+      "minutes": 180,
+      "goals_conceded": 2,
+      "clean_sheets": 1
+    }
+  ],
+  "8084b4ec": [
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 17,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 2,
+      "minutes": 17,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "83cb6e59": [
+    {
+      "season": "2020",
+      "team": "Sporting KC",
+      "competition": "MLS",
+      "apps": 12,
+      "minutes": 1060,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2020",
+      "team": "Sporting KC II",
+      "competition": "USL Champ",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Sporting KC",
+      "competition": "MLS",
+      "apps": 14,
+      "minutes": 919,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Sporting KC II",
+      "competition": "USL Champ",
+      "apps": 3,
+      "minutes": 238,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 14,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 1669,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 215,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 478,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 21,
+      "minutes": 1305,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 88,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 7,
+      "minutes": 303,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "New Mexico Utd",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "New Mexico Utd",
+      "competition": "USL Champ",
+      "apps": 29,
+      "minutes": 1960,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2026",
+      "team": "Orange County",
+      "competition": "USL Champ",
+      "apps": 7,
+      "minutes": 480,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "8a062bba": [
+    {
+      "season": "2020",
+      "team": "Atlanta Utd",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2020",
+      "team": "Atlanta Utd",
+      "competition": "MLS",
+      "apps": 17,
+      "minutes": 1336,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Atlanta Utd",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Atlanta Utd",
+      "competition": "MLS",
+      "apps": 33,
+      "minutes": 2773,
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 23,
+      "minutes": 1806,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "8a6f47ca": [
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 62,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 3,
+      "minutes": 36,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Čukarički",
+      "competition": "SuperLiga",
+      "apps": 8,
+      "minutes": 504,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Rhode Island FC",
+      "competition": "USL Champ",
+      "apps": 6,
+      "minutes": 344,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "San Diego FC",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "San Diego FC",
+      "competition": "MLS",
+      "apps": 7,
+      "minutes": 196,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "B'ham Legion",
+      "competition": "USL Champ",
+      "apps": 9,
+      "minutes": 689,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Rhode Island FC",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 98,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Rhode Island FC",
+      "competition": "USL Champ",
+      "apps": 8,
+      "minutes": 545,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "8b6bfc53": [
+    {
+      "season": "2022-23",
+      "team": "Swansea City",
+      "competition": "Championship",
+      "apps": 23,
+      "minutes": 946,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2023-24",
+      "team": "Swansea City",
+      "competition": "Championship",
+      "apps": 44,
+      "minutes": 3222,
+      "goals": 7,
+      "assists": 6
+    },
+    {
+      "season": "2023-24",
+      "team": "Swansea City",
+      "competition": "Domestic cups",
+      "apps": 4,
+      "minutes": 90,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 49,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Coventry City",
+      "competition": "Championship",
+      "apps": 8,
+      "minutes": 79,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Plymouth Argyle",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 165,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Plymouth Argyle",
+      "competition": "League One",
+      "apps": 22,
+      "minutes": 830,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "8c395868": [
+    {
+      "season": "2020",
+      "team": "Colorado Rapids",
+      "competition": "MLS",
+      "apps": 15,
+      "minutes": 1028,
+      "goals": 4,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Colorado Rapids",
+      "competition": "MLS",
+      "apps": 32,
+      "minutes": 1429,
+      "goals": 4,
+      "assists": 2
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 98,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 21,
+      "minutes": 844,
+      "goals": 6,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Colorado Rapids",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 19,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Colorado Rapids",
+      "competition": "MLS",
+      "apps": 8,
+      "minutes": 216,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 5,
+      "minutes": 192,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Arda",
+      "competition": "First League",
+      "apps": 6,
+      "minutes": 160,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "8ef72983": [
+    {
+      "season": "2020-21",
+      "team": "Hannover 96",
+      "competition": "2. Bundesliga",
+      "apps": 1,
+      "minutes": 6,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Austin FC",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 212,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 173,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 24,
+      "minutes": 1073,
+      "goals": 1,
+      "assists": 4
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 166,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 18,
+      "minutes": 738,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Houston",
+      "competition": "MLS",
+      "apps": 11,
+      "minutes": 154,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Nashville SC",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 115,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Nashville SC",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 124,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "LV Lights FC",
+      "competition": "USL Champ",
+      "apps": 8,
+      "minutes": 304,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "New Mexico Utd",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "New Mexico Utd",
+      "competition": "USL Champ",
+      "apps": 14,
+      "minutes": 515,
+      "goals": 2,
+      "assists": 3
+    }
+  ],
+  "93c92d6c": [
+    {
+      "season": "2020",
+      "team": "Nashville SC",
+      "competition": "MLS",
+      "apps": 18,
+      "minutes": 909,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2021",
+      "team": "Houston",
+      "competition": "MLS",
+      "apps": 20,
+      "minutes": 1128,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 154,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 16,
+      "minutes": 944,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 64,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 28,
+      "minutes": 1847,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Columbus Crew",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 208,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Columbus Crew",
+      "competition": "MLS",
+      "apps": 20,
+      "minutes": 477,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Columbus Crew",
+      "competition": "MLS",
+      "apps": 3,
+      "minutes": 5,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "99a6142d": [
+    {
+      "season": "2020",
+      "team": "Tacoma",
+      "competition": "USL Champ",
+      "apps": 11,
+      "minutes": 554,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 3,
+      "minutes": 19,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "USL League One",
+      "apps": 13,
+      "minutes": 1030,
+      "goals": 3,
+      "assists": 4
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 204,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 56,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Loudoun United",
+      "competition": "USL Champ",
+      "apps": 6,
+      "minutes": 539,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Orange County",
+      "competition": "USL Champ",
+      "apps": 14,
+      "minutes": 928,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2025",
+      "team": "Orange County",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Orange County",
+      "competition": "USL Champ",
+      "apps": 29,
+      "minutes": 2230,
+      "goals": 3,
+      "assists": 8
+    }
+  ],
+  "9d83969b": [
+    {
+      "season": "2021-22",
+      "team": "Rodez AF",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021-22",
+      "team": "Rodez AF",
+      "competition": "Ligue 2",
+      "apps": 33,
+      "minutes": 2550,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 6,
+      "minutes": 540,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2022-23",
+      "team": "Rodez AF",
+      "competition": "Ligue 2",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 140,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 390,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 29,
+      "minutes": 2565,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 32,
+      "minutes": 2880,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 33,
+      "minutes": 2899,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Middlesbrough",
+      "competition": "Championship",
+      "apps": 21,
+      "minutes": 1826,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Middlesbrough",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026-27",
+      "team": "Middlesbrough",
+      "competition": "Championship",
+      "apps": 21,
+      "minutes": 1890,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2026-27",
+      "team": "Middlesbrough",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 166,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "9daeac61": [
+    {
+      "season": "2023-24",
+      "team": "Standard Liège",
+      "competition": "Pro League",
+      "apps": 11,
+      "minutes": 829,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Standard Liège",
+      "competition": "Pro League",
+      "apps": 10,
+      "minutes": 186,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 11,
+      "minutes": 600,
+      "goals": 0,
+      "assists": 1
+    }
+  ],
+  "a105d46a": [
+    {
+      "season": "2023-24",
+      "team": "Nottingham",
+      "competition": "Domestic cups",
+      "apps": 6,
+      "minutes": 291,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Nottingham",
+      "competition": "Jr. PL2",
+      "apps": 2,
+      "minutes": 105,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023-24",
+      "team": "Nottingham",
+      "competition": "Premier League",
+      "apps": 23,
+      "minutes": 1459,
+      "goals": 1,
+      "assists": 3
+    },
+    {
+      "season": "2024-25",
+      "team": "Nottingham",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 300,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Nottingham",
+      "competition": "Premier League",
+      "apps": 4,
+      "minutes": 137,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 3,
+      "minutes": 118,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 22,
+      "minutes": 1513,
+      "goals": 1,
+      "assists": 3
+    }
+  ],
+  "a31a5f0c": [
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 117,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 44,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 136,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 11,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 30,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 110,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 1,
+      "minutes": 1,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Orange County",
+      "competition": "USL Champ",
+      "apps": 11,
+      "minutes": 394,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Sac Republic",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 92,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Sac Republic",
+      "competition": "USL Champ",
+      "apps": 3,
+      "minutes": 44,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "a535dbc6": [
+    {
+      "season": "2021",
+      "team": "Racing Club",
+      "competition": "Domestic cups",
+      "apps": 15,
+      "minutes": 1255,
+      "goals": 3,
+      "assists": 1
+    },
+    {
+      "season": "2021",
+      "team": "Racing Club",
+      "competition": "International cups",
+      "apps": 7,
+      "minutes": 453,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2021",
+      "team": "Racing Club",
+      "competition": "Liga Argentina",
+      "apps": 23,
+      "minutes": 1617,
+      "goals": 4,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Racing Club",
+      "competition": "Domestic cups",
+      "apps": 15,
+      "minutes": 959,
+      "goals": 8,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Racing Club",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 311,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Racing Club",
+      "competition": "Liga Argentina",
+      "apps": 25,
+      "minutes": 2142,
+      "goals": 11,
+      "assists": 4
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 153,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 1982,
+      "goals": 6,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 495,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Rosario Central",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 294,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Rosario Central",
+      "competition": "Liga Argentina",
+      "apps": 22,
+      "minutes": 1422,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2025",
+      "team": "Rosario Central",
+      "competition": "Liga Argentina",
+      "apps": 29,
+      "minutes": 1603,
+      "goals": 3,
+      "assists": 3
+    },
+    {
+      "season": "2026",
+      "team": "Rosario Central",
+      "competition": "International cups",
+      "apps": 8,
+      "minutes": 429,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Rosario Central",
+      "competition": "Liga Argentina",
+      "apps": 28,
+      "minutes": 1675,
+      "goals": 5,
+      "assists": 2
+    }
+  ],
+  "a67a09fb": [
+    {
+      "season": "2020-21",
+      "team": "Leicester City",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 106,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2020-21",
+      "team": "Leicester City",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 305,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2020-21",
+      "team": "Leicester City",
+      "competition": "Premier League",
+      "apps": 9,
+      "minutes": 702,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Charlotte",
+      "competition": "USL Champ",
+      "apps": 15,
+      "minutes": 1335,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 36,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 1943,
+      "goals": 3,
+      "assists": 0
+    }
+  ],
+  "a6cfe54e": [
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 15,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "aabac768": [
+    {
+      "season": "2022-23",
+      "team": "Leicester City",
+      "competition": "Jr. PL2 — Div. 1",
+      "apps": 20,
+      "minutes": 1800,
+      "clean_sheets": 4
+    },
+    {
+      "season": "2024",
+      "team": "Crown Legacy",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 1,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2026",
+      "team": "Phoenix Rising",
+      "competition": "USL Champ",
+      "apps": 7,
+      "minutes": 630,
+      "goals_conceded": 12,
+      "clean_sheets": 0
+    }
+  ],
+  "ae34c71d": [
+    {
+      "season": "2021",
+      "team": "Real Salt Lake",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 1397,
+      "goals": 2,
+      "assists": 5
+    },
+    {
+      "season": "2022",
+      "team": "Real Salt Lake",
+      "competition": "MLS",
+      "apps": 33,
+      "minutes": 2276,
+      "goals": 3,
+      "assists": 6
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 89,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 237,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 25,
+      "minutes": 1331,
+      "goals": 4,
+      "assists": 4
+    },
+    {
+      "season": "2023",
+      "team": "Real Salt Lake",
+      "competition": "MLS",
+      "apps": 6,
+      "minutes": 184,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Michigan Stars",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 185,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Des Moines Menace",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 64,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "b1313ec4": [
+    {
+      "season": "2021-22",
+      "team": "Rangers",
+      "competition": "International cups",
+      "apps": 12,
+      "minutes": 439,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021-22",
+      "team": "Rangers",
+      "competition": "Premiership",
+      "apps": 29,
+      "minutes": 1608,
+      "goals": 4,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Rangers",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 267,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Rangers",
+      "competition": "Premiership",
+      "apps": 31,
+      "minutes": 1056,
+      "goals": 5,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 330,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 13,
+      "minutes": 415,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 14,
+      "minutes": 381,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Bolton",
+      "competition": "Domestic cups",
+      "apps": 4,
+      "minutes": 255,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Bolton",
+      "competition": "League One",
+      "apps": 12,
+      "minutes": 312,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Falkirk",
+      "competition": "Championship",
+      "apps": 13,
+      "minutes": 857,
+      "goals": 9,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Falkirk",
+      "competition": "Premiership",
+      "apps": 15,
+      "minutes": 485,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Livingston",
+      "competition": "Premiership",
+      "apps": 8,
+      "minutes": 351,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "b2bc3b1f": [
+    {
+      "season": "2023-24",
+      "team": "Galatasaray",
+      "competition": "International cups",
+      "apps": 8,
+      "minutes": 435,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2023-24",
+      "team": "Galatasaray",
+      "competition": "Süper Lig",
+      "apps": 30,
+      "minutes": 1437,
+      "goals": 9,
+      "assists": 3
+    },
+    {
+      "season": "2024-25",
+      "team": "Lyon",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 43,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Lyon",
+      "competition": "Ligue 1",
+      "apps": 4,
+      "minutes": 73,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 175,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 2737,
+      "goals": 10,
+      "assists": 5
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 13,
+      "minutes": 1161,
+      "goals": 3,
+      "assists": 1
+    }
+  ],
+  "b40424f1": [
+    {
+      "season": "2022",
+      "team": "Orlando City",
+      "competition": "Domestic cups",
+      "apps": 6,
+      "minutes": 541,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Orlando City",
+      "competition": "MLS",
+      "apps": 34,
+      "minutes": 2559,
+      "goals": 5,
+      "assists": 4
+    },
+    {
+      "season": "2023",
+      "team": "Coritiba",
+      "competition": "Série A",
+      "apps": 6,
+      "minutes": 298,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Orlando City",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 256,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 21,
+      "minutes": 1023,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Houston",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Houston",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Houston",
+      "competition": "MLS",
+      "apps": 19,
+      "minutes": 973,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "São Bernardo",
+      "competition": "Série B",
+      "apps": 2,
+      "minutes": 49,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "b9459f85": [
+    {
+      "season": "2023",
+      "team": "Toronto FC",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 109,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Toronto FC",
+      "competition": "MLS",
+      "apps": 22,
+      "minutes": 1148,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "CF Montréal",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 650,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Toronto FC",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 40,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Toronto FC",
+      "competition": "MLS",
+      "apps": 22,
+      "minutes": 1035,
+      "goals": 1,
+      "assists": 3
+    },
+    {
+      "season": "2025",
+      "team": "CF Montréal",
+      "competition": "MLS",
+      "apps": 6,
+      "minutes": 230,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 240,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 250,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 24,
+      "minutes": 1797,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2026",
+      "team": "RB New York",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 155,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "RB New York",
+      "competition": "MLS",
+      "apps": 30,
+      "minutes": 1778,
+      "goals": 1,
+      "assists": 0
+    }
+  ],
+  "bc307884": [
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 152,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 28,
+      "minutes": 1645,
+      "goals": 3,
+      "assists": 6
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 176,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 17,
+      "minutes": 906,
+      "goals": 3,
+      "assists": 2
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 55,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 6,
+      "minutes": 194,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "TB Rowdies",
+      "competition": "USL Champ",
+      "apps": 9,
+      "minutes": 476,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Philadelphia",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 25,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Philadelphia",
+      "competition": "MLS",
+      "apps": 7,
+      "minutes": 321,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Philadelphia",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 135,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Philadelphia",
+      "competition": "MLS",
+      "apps": 14,
+      "minutes": 641,
+      "goals": 1,
+      "assists": 0
+    }
+  ],
+  "bd4460b1": [
+    {
+      "season": "2020",
+      "team": "Chicago Fire",
+      "competition": "MLS",
+      "apps": 10,
+      "minutes": 280,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Charlotte",
+      "competition": "USL Champ",
+      "apps": 31,
+      "minutes": 2665,
+      "goals": 1,
+      "assists": 3
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 155,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 34,
+      "minutes": 2812,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 233,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 510,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 32,
+      "minutes": 2590,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 25,
+      "minutes": 1734,
+      "goals": 1,
+      "assists": 5
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 87,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 125,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 2325,
+      "goals": 2,
+      "assists": 3
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 72,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 169,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 1010,
+      "goals": 1,
+      "assists": 0
+    }
+  ],
+  "bd4e3824": [
+    {
+      "season": "2020-21",
+      "team": "Derby County",
+      "competition": "Championship",
+      "apps": 41,
+      "minutes": 2681,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2020-21",
+      "team": "Lech Poznań",
+      "competition": "Ekstraklasa",
+      "apps": 2,
+      "minutes": 150,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021-22",
+      "team": "Derby County",
+      "competition": "Championship",
+      "apps": 17,
+      "minutes": 963,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2021-22",
+      "team": "Derby County",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 164,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 146,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 19,
+      "minutes": 1151,
+      "goals": 0,
+      "assists": 3
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 63,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 369,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 25,
+      "minutes": 1378,
+      "goals": 2,
+      "assists": 5
+    },
+    {
+      "season": "2023-24",
+      "team": "Granada",
+      "competition": "La Liga",
+      "apps": 11,
+      "minutes": 571,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Granada",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 135,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024-25",
+      "team": "Granada",
+      "competition": "La Liga 2",
+      "apps": 17,
+      "minutes": 655,
+      "goals": 0,
+      "assists": 1
+    }
+  ],
+  "bd8ddbd6": [
+    {
+      "season": "2020",
+      "team": "Independiente",
+      "competition": "International cups",
+      "apps": 8,
+      "minutes": 506,
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "season": "2020",
+      "team": "Independiente",
+      "competition": "Serie A",
+      "apps": 21,
+      "minutes": 1155,
+      "goals": 7,
+      "assists": 3
+    },
+    {
+      "season": "2020",
+      "team": "Sporting Cristal",
+      "competition": "Liga 1",
+      "apps": 1,
+      "minutes": 78,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2021",
+      "team": "Independiente",
+      "competition": "International cups",
+      "apps": 5,
+      "minutes": 329,
+      "goals": 3,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Independiente",
+      "competition": "Serie A",
+      "apps": 11,
+      "minutes": 674,
+      "goals": 5,
+      "assists": 3
+    },
+    {
+      "season": "2021-22",
+      "team": "Tijuana",
+      "competition": "Liga MX",
+      "apps": 17,
+      "minutes": 795,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 153,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 15,
+      "minutes": 642,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2022",
+      "team": "Defensa",
+      "competition": "Liga Argentina",
+      "apps": 7,
+      "minutes": 275,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2023",
+      "team": "Barcelona",
+      "competition": "International cups",
+      "apps": 6,
+      "minutes": 330,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Barcelona",
+      "competition": "Serie A",
+      "apps": 25,
+      "minutes": 1293,
+      "goals": 2,
+      "assists": 2
+    },
+    {
+      "season": "2024",
+      "team": "Sport Recife",
+      "competition": "Série B",
+      "apps": 30,
+      "minutes": 1851,
+      "goals": 4,
+      "assists": 4
+    }
+  ],
+  "befd4784": [
+    {
+      "season": "2021-22",
+      "team": "Stal Mielec",
+      "competition": "Ekstraklasa",
+      "apps": 1,
+      "minutes": 13,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Stal Mielec",
+      "competition": "Ekstraklasa",
+      "apps": 1,
+      "minutes": 30,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Chicago Fire II",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 270,
+      "goals": 2,
+      "assists": 1
+    }
+  ],
+  "bf547c54": [
+    {
+      "season": "2021",
+      "team": "Portland Timbers",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 93,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Portland Timbers",
+      "competition": "MLS",
+      "apps": 27,
+      "minutes": 1808,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Portland Timbers",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Portland Timbers",
+      "competition": "MLS",
+      "apps": 30,
+      "minutes": 2255,
+      "goals": 6,
+      "assists": 2
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 57,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 17,
+      "minutes": 1353,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 2,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 4,
+      "minutes": 199,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 203,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 170,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 8,
+      "minutes": 427,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Wellington",
+      "competition": "A-League",
+      "apps": 14,
+      "minutes": 1072,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2026-27",
+      "team": "Wellington",
+      "competition": "A-League",
+      "apps": 8,
+      "minutes": 706,
+      "goals": 1,
+      "assists": 0
+    }
+  ],
+  "c09ddc5e": [
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 114,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 1,
+      "minutes": 56,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "USL League One",
+      "apps": 19,
+      "minutes": 1600,
+      "goals": 1,
+      "assists": 2
+    },
+    {
+      "season": "2023",
+      "team": "Loudoun United",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 271,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Loudoun United",
+      "competition": "USL Champ",
+      "apps": 25,
+      "minutes": 2179,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2024",
+      "team": "CS Switchbacks",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 45,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "CS Switchbacks",
+      "competition": "USL Champ",
+      "apps": 25,
+      "minutes": 1979,
+      "goals": 0,
+      "assists": 2
+    }
+  ],
+  "c4041fbc": [
+    {
+      "season": "2020-21",
+      "team": "Derby County",
+      "competition": "Championship",
+      "apps": 41,
+      "minutes": 3463,
+      "goals": 0,
+      "assists": 4
+    },
+    {
+      "season": "2020-21",
+      "team": "Wigan Athletic",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021-22",
+      "team": "Derby County",
+      "competition": "Championship",
+      "apps": 41,
+      "minutes": 3663,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 5,
+      "minutes": 290,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 3,
+      "minutes": 109,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 420,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 2599,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 2790,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 157,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 17,
+      "minutes": 1527,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 192,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 30,
+      "minutes": 2355,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "c76b161b": [
+    {
+      "season": "2020",
+      "team": "Atlético Mineiro",
+      "competition": "Série A",
+      "apps": 28,
+      "minutes": 1562,
+      "goals": 3,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Atlético Mineiro",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 49,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021",
+      "team": "Atlético Mineiro",
+      "competition": "Série A",
+      "apps": 5,
+      "minutes": 128,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 14,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 10,
+      "minutes": 782,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Talleres–C",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 194,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2022",
+      "team": "Talleres–C",
+      "competition": "Liga Argentina",
+      "apps": 15,
+      "minutes": 972,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Atlético Mineiro",
+      "competition": "Série A",
+      "apps": 18,
+      "minutes": 840,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Talleres–C",
+      "competition": "Liga Argentina",
+      "apps": 19,
+      "minutes": 1038,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Atlético Mineiro",
+      "competition": "International cups",
+      "apps": 12,
+      "minutes": 962,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Atlético Mineiro",
+      "competition": "Série A",
+      "apps": 22,
+      "minutes": 1631,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "d52cd2a0": [
+    {
+      "season": "2021",
+      "team": "El Paso",
+      "competition": "USL Champ",
+      "apps": 3,
+      "minutes": 270,
+      "goals_conceded": 0,
+      "clean_sheets": 3
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "USL League One",
+      "apps": 23,
+      "minutes": 2070,
+      "goals_conceded": 27,
+      "clean_sheets": 6
+    },
+    {
+      "season": "2023",
+      "team": "Miami FC",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals_conceded": 2,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2023",
+      "team": "Miami FC",
+      "competition": "USL Champ",
+      "apps": 22,
+      "minutes": 1980,
+      "goals_conceded": 27,
+      "clean_sheets": 5
+    },
+    {
+      "season": "2024",
+      "team": "Skövde",
+      "competition": "Superettan",
+      "apps": 27,
+      "minutes": 2430,
+      "clean_sheets": 27
+    }
+  ],
+  "d75f3980": [
+    {
+      "season": "2021-22",
+      "team": "Brest",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 96,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2021-22",
+      "team": "Brest",
+      "competition": "Ligue 1",
+      "apps": 15,
+      "minutes": 878,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2022-23",
+      "team": "Brest",
+      "competition": "Ligue 1",
+      "apps": 6,
+      "minutes": 300,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2022-23",
+      "team": "Schalke 04",
+      "competition": "Bundesliga",
+      "apps": 11,
+      "minutes": 676,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 9,
+      "minutes": 608,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 101,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 26,
+      "minutes": 2129,
+      "goals": 0,
+      "assists": 4
+    },
+    {
+      "season": "2025",
+      "team": "AIK Stockholm",
+      "competition": "Allsvenskan",
+      "apps": 8,
+      "minutes": 321,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025-26",
+      "team": "Atromitos",
+      "competition": "Super League",
+      "apps": 30,
+      "minutes": 2393,
+      "goals": 0,
+      "assists": 4
+    }
+  ],
+  "d987142b": [
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 10,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 4,
+      "minutes": 110,
+      "goals": 2,
+      "assists": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 12,
+      "minutes": 191,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 97,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 31,
+      "minutes": 1838,
+      "goals": 10,
+      "assists": 3
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 121,
+      "goals": 2,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 16,
+      "minutes": 1224,
+      "goals": 6,
+      "assists": 1
+    },
+    {
+      "season": "2025-26",
+      "team": "Derby County",
+      "competition": "Championship",
+      "apps": 37,
+      "minutes": 2740,
+      "goals": 10,
+      "assists": 3
+    },
+    {
+      "season": "2025-26",
+      "team": "Derby County",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 18,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026-27",
+      "team": "Derby County",
+      "competition": "Championship",
+      "apps": 3,
+      "minutes": 122,
+      "goals": 0,
+      "assists": 0
+    }
+  ],
+  "dd97f441": [
+    {
+      "season": "2024",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 1,
+      "minutes": 18,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 77,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 2,
+      "minutes": 124,
+      "goals": 1,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 30,
+      "minutes": 1810,
+      "goals": 11,
+      "assists": 3
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 24,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 108,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 33,
+      "minutes": 2488,
+      "goals": 15,
+      "assists": 5
+    }
+  ],
+  "df4fe2b7": [
+    {
+      "season": "2024",
+      "team": "San Antonio FC",
+      "competition": "USL Champ",
+      "apps": 21,
+      "minutes": 522,
+      "goals": 3,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Lexington SC",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 45,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Lexington SC",
+      "competition": "USL Champ",
+      "apps": 6,
+      "minutes": 41,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Vancouver FC",
+      "competition": "CanPL",
+      "apps": 12,
+      "minutes": 894,
+      "goals": 6,
+      "assists": 2
+    }
+  ],
+  "e0364352": [
+    {
+      "season": "2023",
+      "team": "Portland Timbers",
+      "competition": "MLS",
+      "apps": 6,
+      "minutes": 529,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024",
+      "team": "Portland Timbers",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 141,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2024",
+      "team": "Portland Timbers",
+      "competition": "MLS",
+      "apps": 28,
+      "minutes": 1068,
+      "goals": 2,
+      "assists": 2
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 205,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 178,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 24,
+      "minutes": 681,
+      "goals": 0,
+      "assists": 1
+    }
+  ],
+  "e75f9dba": [
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 210,
+      "goals_conceded": 2,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 2,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2023",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 7,
+      "minutes": 630,
+      "goals_conceded": 12,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2024",
+      "team": "LV Lights FC",
+      "competition": "USL Champ",
+      "apps": 2,
+      "minutes": 180,
+      "goals_conceded": 3,
+      "clean_sheets": 1
+    }
+  ],
+  "e9241b40": [
+    {
+      "season": "2024-25",
+      "team": "Celta Vigo",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 28,
+      "goals": 0,
+      "assists": 1
+    },
+    {
+      "season": "2024-25",
+      "team": "Celta Vigo",
+      "competition": "La Liga",
+      "apps": 1,
+      "minutes": 4,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "San Diego FC",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 196,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2025",
+      "team": "San Diego FC",
+      "competition": "MLS",
+      "apps": 30,
+      "minutes": 2116,
+      "goals": 5,
+      "assists": 1
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 180,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "International cups",
+      "apps": 3,
+      "minutes": 134,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2026",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 30,
+      "minutes": 1213,
+      "goals": 0,
+      "assists": 2
+    }
+  ],
+  "eec316d9": [
+    {
+      "season": "2020",
+      "team": "D.C. United",
+      "competition": "MLS",
+      "apps": 5,
+      "minutes": 236,
+      "goals": 0,
+      "assists": 0
+    },
+    {
+      "season": "2020",
+      "team": "Vancouver",
+      "competition": "MLS",
+      "apps": 8,
+      "minutes": 397,
+      "goals": 1,
+      "assists": 1
+    },
+    {
+      "season": "2021",
+      "team": "D.C. United",
+      "competition": "MLS",
+      "apps": 18,
+      "minutes": 941,
+      "goals": 4,
+      "assists": 1
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "Domestic cups",
+      "apps": 2,
+      "minutes": 134,
+      "goals": 1,
+      "assists": 3
+    },
+    {
+      "season": "2022",
+      "team": "Charlotte",
+      "competition": "MLS",
+      "apps": 19,
+      "minutes": 845,
+      "goals": 3,
+      "assists": 3
+    },
+    {
+      "season": "2022-23",
+      "team": "Torpedo Moskva",
+      "competition": "RPL",
+      "apps": 12,
+      "minutes": 855,
+      "goals": 1,
+      "assists": 2
+    }
+  ],
+  "f5605252": [
+    {
+      "season": "2022",
+      "team": "North Carolina",
+      "competition": "USL League One",
+      "apps": 8,
+      "minutes": 720,
+      "goals_conceded": 15,
+      "clean_sheets": 1
+    },
+    {
+      "season": "2023",
+      "team": "North Carolina",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 120,
+      "goals_conceded": 2,
+      "clean_sheets": 0
+    },
+    {
+      "season": "2023",
+      "team": "North Carolina",
+      "competition": "USL League One",
+      "apps": 13,
+      "minutes": 1170,
+      "goals_conceded": 16,
+      "clean_sheets": 3
+    },
+    {
+      "season": "2026",
+      "team": "Carolina Core",
+      "competition": "Domestic cups",
+      "apps": 1,
+      "minutes": 90,
+      "goals_conceded": 2,
+      "clean_sheets": 0
+    }
+  ]
+}

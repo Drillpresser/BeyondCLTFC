@@ -5,18 +5,14 @@ national teams and friendlies are left out).
 
 - season: "2024", or "2024-25" for split-year competitions.
 - stage: "regular" or "playoffs" in leagues; null in cups, whose rounds are summed.
-- A stat ESPN does not send is null.
+- A stat ESPN does not send, or sends as 0, is null (season_table.py).
 - Keyed by espn_id only; data/tables/player_source_ids.json links it to our player_id.
 
 Writes data/tables/player_seasons_espn.json (sorted, byte-stable).
 """
 from __future__ import annotations
 
-import json
-import re
-
-import config
-from table_players_asa import TABLES_DIR
+import season_table
 
 STATS = (
     "apps", "starts", "minutes", "yellow_cards", "red_cards", "second_yellow_cards",
@@ -28,10 +24,7 @@ REGULAR = "Regular Season"
 
 
 def season_of(row: dict) -> str:
-    m = re.match(r"(\d{4})(?:[-/](\d{2}))?\b", row.get("season_label") or "")
-    if not m:
-        return str(row["season"])
-    return f"{m[1]}-{m[2]}" if m[2] else m[1]
+    return season_table.split_season(row.get("season_label")) or str(row["season"])
 
 
 def build(raw: dict) -> list[dict]:
@@ -59,19 +52,17 @@ def build(raw: dict) -> list[dict]:
         for s in STATS:
             if r.get(s) is not None:
                 row[s] = (row[s] or 0) + r[s]
+    rows = [season_table.row(STATS, r, **{k: v for k, v in r.items() if k not in STATS})
+            for r in out.values()]
     return sorted(
-        out.values(),
+        rows,
         key=lambda r: (int(r["espn_id"]), r["season"], r["competition"],
                        r["stage"] == "playoffs", r["team"] or ""),
     )
 
 
 def main() -> None:
-    rows = build(json.loads((config.RAW_DIR / "espn.json").read_text(encoding="utf-8")))
-    TABLES_DIR.mkdir(parents=True, exist_ok=True)
-    path = TABLES_DIR / "player_seasons_espn.json"
-    path.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"  wrote {path.relative_to(config.ROOT)} ({len(rows)} rows)")
+    season_table.write("espn", build(season_table.load_raw("espn.json")))
 
 
 if __name__ == "__main__":
