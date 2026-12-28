@@ -136,6 +136,7 @@ jobs:
           python table_player_seasons_apifootball.py
           python table_player_seasons_wikipedia.py
           python table_player_seasons_fbref.py
+          python table_player_seasons_transfermarkt.py
           python table_players_apifootball.py
           python table_players_wikipedia.py
           python table_players_transfermarkt.py

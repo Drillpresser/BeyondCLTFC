@@ -60,6 +60,7 @@ optional table_player_seasons_asa.py
 optional table_player_seasons_apifootball.py
 optional table_player_seasons_wikipedia.py
 optional table_player_seasons_fbref.py
+optional table_player_seasons_transfermarkt.py
 optional table_players_apifootball.py
 optional table_players_wikipedia.py
 optional table_players_transfermarkt.py
